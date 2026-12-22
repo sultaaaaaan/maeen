@@ -1,0 +1,73 @@
+/* ============ أساسيات ============ */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
+body {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: var(--t-body);
+  line-height: 1.55;
+  color: var(--label);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100dvh;
+  overflow-x: clip;
+  transition: background-color var(--d-med) var(--spring), color var(--d-med) var(--spring);
+}
+img, svg { display: block; max-width: 100%; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; background: none; border: 0; padding: 0; }
+a { color: inherit; text-decoration: none; }
+h1, h2, h3, h4, p { margin: 0; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+::selection { background: var(--tint-soft); }
+
+:focus { outline: none; }
+:focus-visible { outline: 3px solid var(--tint); outline-offset: 2px; border-radius: 10px; }
+.main:focus, .main:focus-visible { outline: none; }
+
+.visually-hidden {
+  position: absolute !important; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
+}
+.skip-link {
+  position: fixed; inset-inline-start: var(--s-4); top: -100px; z-index: 100;
+  background: var(--tint); color: var(--on-tint); padding: var(--s-2) var(--s-4); border-radius: var(--r-pill); font-weight: 600;
+}
+.skip-link:focus { top: var(--s-4); }
+
+/* ============ التخطيط ============ */
+.app { min-height: 100dvh; }
+.main {
+  width: 100%;
+  max-width: var(--page-max);
+  margin-inline: auto;
+  padding: calc(env(safe-area-inset-top) + 56px) var(--gutter) calc(120px + env(safe-area-inset-bottom));
+}
+@media (min-width: 700px) { :root { --gutter: 32px; } }
+
+.section { margin-top: var(--s-8); }
+.section-head {
+  display: flex; align-items: baseline; justify-content: space-between; gap: var(--s-4);
+  margin-bottom: var(--s-3); padding-inline: var(--s-1);
+}
+.section-title { font-size: var(--t-title2); font-weight: 700; }
+.section-link { font-size: var(--t-callout); color: var(--tint-text); }
+
+/* العنوان الكبير (Large Title) — ينطوي في شريط التنقل عند التمرير */
+.large-title { padding: var(--s-2) var(--s-1) var(--s-5); }
+.large-title h1 { font-size: var(--t-large); font-weight: 800; line-height: 1.25; }
+.large-title p { margin-top: var(--s-1); color: var(--label-2); font-size: var(--t-subhead); }
+
+.grid { display: grid; gap: var(--s-4); }
+.grid-cards { grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); }
+
+.muted { color: var(--label-2); }
+.num { font-variant-numeric: tabular-nums; }
+
+/* انتقال الصفحات: دفع خفيف كما في iOS */
+.view { animation: view-in var(--d-slow) var(--spring) both; }
+.view[data-dir="back"] { animation-name: view-back; }
+@keyframes view-in { from { opacity: 0; transform: translateX(-28px); } to { opacity: 1; transform: none; } }
+@keyframes view-back { from { opacity: 0; transform: translateX(28px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .view { animation: none; } }
+:root[data-motion="reduce"] .view { animation: none; }

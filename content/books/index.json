@@ -1,0 +1,4 @@
+{
+  "_note": "فهرس الكتب. كل كتاب له مجلد باسم معرّفه يحتوي book.json ومجلد sections. انظر docs/CONTENT-FORMAT.md",
+  "books": ["project-guide"]
+}

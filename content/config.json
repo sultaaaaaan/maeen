@@ -1,0 +1,12 @@
+{
+  "siteName": "مَعين",
+  "siteTagline": "مشاريع وأدوات معرفية لطلبة العلم الشرعي",
+  "thmanyahFont": true,
+  "showDemoContent": true,
+  "version": "0.8.0",
+  "siteVerse": {
+    "text": "قُلْ أَرَأَيْتُمْ إِنْ أَصْبَحَ مَاؤُكُمْ غَوْرًا فَمَنْ يَأْتِيكُمْ بِمَاءٍ مَعِينٍ",
+    "ref": "الملك: 30",
+    "source": "نص المصحف (الرسم الإملائي)، tanzil/quran-simple عبر api.alquran.cloud/v1/ayah/67:30/quran-simple"
+  }
+}

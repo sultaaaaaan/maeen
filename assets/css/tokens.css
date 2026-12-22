@@ -1,0 +1,108 @@
+/* ============================================================
+   نظام التصميم — على نهج iOS 27
+   ألوان النظام، سلم الخطوط الديناميكي، الزجاج السائل القابل للضبط.
+   ============================================================ */
+:root {
+  /* الخطوط */
+  --font-ui: "Plex Arabic", system-ui, -apple-system, sans-serif;
+  --font-display: var(--font-ui);
+  --font-text: "Naskh Text", serif;
+  --font-quran: "Quran", "Naskh Text", serif;
+
+  /* سلم الخطوط (Dynamic Type) — px مقابل pt في iOS */
+  --t-large: 2.125rem;   /* 34 Large Title */
+  --t-title1: 1.75rem;   /* 28 */
+  --t-title2: 1.375rem;  /* 22 */
+  --t-title3: 1.25rem;   /* 20 */
+  --t-headline: 1.0625rem; /* 17 semibold */
+  --t-body: 1.0625rem;   /* 17 */
+  --t-callout: 1rem;     /* 16 */
+  --t-subhead: 0.9375rem; /* 15 */
+  --t-footnote: 0.8125rem; /* 13 */
+  --t-caption: 0.75rem;  /* 12 */
+
+  /* القراءة (يضبطها المستخدم) */
+  --read-size: 1.1875rem;
+  --read-leading: 2;
+  --read-measure: 40rem;
+
+  /* المسافات — شبكة 4 */
+  --s-1: 4px; --s-2: 8px; --s-3: 12px; --s-4: 16px; --s-5: 20px; --s-6: 24px;
+  --s-8: 32px; --s-10: 40px; --s-12: 48px; --s-16: 64px;
+  --gutter: 20px;
+
+  /* الحواف — موحّدة ومتحدة المركز كما في iOS 27 */
+  --r-row: 12px;
+  --r-group: 26px;
+  --r-card: 28px;
+  --r-pill: 999px;
+
+  /* الحركة — نوابض iOS */
+  --spring: cubic-bezier(0.32, 0.72, 0, 1);
+  --bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --d-fast: 160ms; --d-med: 320ms; --d-slow: 500ms;
+
+  --page-max: 62rem;
+  --hairline: 0.5px;
+
+  /* شفافية الزجاج: 0 = شفاف تمامًا، 1 = معتم (منزلق iOS 27) */
+  --glass-opacity: 0.5;
+
+  /* ---------- الفاتح ---------- */
+  color-scheme: light;
+  --bg: #f2f2f7;               /* systemGroupedBackground */
+  --bg-2: #ffffff;             /* secondarySystemGroupedBackground */
+  --bg-3: #f2f2f7;
+  --fill: rgba(120, 120, 128, 0.12);
+  --fill-2: rgba(120, 120, 128, 0.2);
+  --label: #000000;
+  --label-2: #6c6c70;          /* secondaryLabel بتباين مرتفع ≥ 4.5 */
+  --label-3: #8e8e93;          /* للزخرفة والعناصر غير النصية فقط */
+  --separator: rgba(60, 60, 67, 0.29);
+  --tint: #007aff;             /* systemBlue */
+  --tint-text: #0062cc;        /* للنصوص الصغيرة على الأبيض (تباين AA) */
+  --tint-strong: #0062cc;      /* خلفية الأزرار الممتلئة: نص أبيض بتباين ≥ 4.5 */
+  --tint-soft: rgba(0, 122, 255, 0.12);
+  --on-tint: #ffffff;
+  --blue: #007aff; --red: #ff3b30; --red-text: #d70015;
+  --orange: #ff9500; --green: #34c759; --indigo: #5856d6; --teal: #30b0c7; --purple: #af52de; --pink: #ff2d55; --gray: #8e8e93;
+  --mark: rgba(255, 204, 0, 0.38);
+  --summary-bg: rgba(88, 86, 214, 0.08);
+  --summary-ink: #4b49b8;
+  --glass-tint: 255, 255, 255;
+  --glass-rim: rgba(255, 255, 255, 0.75);
+  --glass-edge: rgba(0, 0, 0, 0.06);
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.04), 0 6px 20px rgba(0, 0, 0, 0.05);
+  --shadow-float: 0 10px 34px rgba(0, 0, 0, 0.12), 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #000000;
+  --bg-2: #1c1c1e;
+  --bg-3: #2c2c2e;
+  --fill: rgba(118, 118, 128, 0.24);
+  --fill-2: rgba(118, 118, 128, 0.36);
+  --label: #ffffff;
+  --label-2: #98989f;
+  --label-3: #636366;
+  --separator: rgba(84, 84, 88, 0.65);
+  --tint: #0a84ff;
+  --tint-text: #409cff;
+  --tint-strong: #0068d9;
+  --tint-soft: rgba(10, 132, 255, 0.2);
+  --blue: #0a84ff; --red: #ff453a; --red-text: #ff6961;
+  --orange: #ff9f0a; --green: #30d158; --indigo: #5e5ce6; --teal: #40c8e0; --purple: #bf5af2; --pink: #ff375f; --gray: #8e8e93;
+  --mark: rgba(255, 214, 10, 0.32);
+  --summary-bg: rgba(94, 92, 230, 0.16);
+  --summary-ink: #a5a4ff;
+  --glass-tint: 30, 30, 32;
+  --glass-rim: rgba(255, 255, 255, 0.14);
+  --glass-edge: rgba(0, 0, 0, 0.5);
+  --shadow-card: none;
+  --shadow-float: 0 10px 34px rgba(0, 0, 0, 0.5), 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+@media (prefers-reduced-motion: reduce) { :root { --d-fast: 0ms; --d-med: 0ms; --d-slow: 0ms; } }
+:root[data-motion="reduce"] { --d-fast: 0ms; --d-med: 0ms; --d-slow: 0ms; }
+@media (prefers-reduced-transparency: reduce) { :root { --glass-opacity: 1; } }

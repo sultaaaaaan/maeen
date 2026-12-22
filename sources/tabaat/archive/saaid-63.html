@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دليلك إلى أفضل الطبعات لأمهات الكتب</title>
+  <!-- Bootstrap RTL أولاً -->
+  <link rel="stylesheet" href="/css/bootstrap.rtl.min.css">
+  <style>
+    a {
+      word-break: break-word;
+      overflow-wrap: anywhere;
+    }
+    body { 
+      font-size: 1.05em;
+      line-height: 1.25em;
+      font-family: 'Arabic Transparent', Arial, Helvetica;
+      background: #f9f9f9;
+      color: #555;
+    }
+    .gcse-search { margin-top: 0 !important; padding-top: 0 !important; }
+    .gsc-control-cse { padding: 0 !important; margin: 0 !important; }
+    .blf { color: #004080; text-decoration: none; }
+    .blf:hover { text-decoration: underline; color: #000; }
+    footer { background: #eee; text-align: center; padding: 10px; margin-top: 20px; }
+
+    @media print {
+      .print-header {
+        display: block !important;
+      }
+      header, footer, nav, .related, .btn, .no-print {
+        display: none !important;
+      }
+      main {
+        width: 100% !important;
+        box-shadow: none !important;
+      }
+    }
+    .ticker-container {
+        background-color: #f9f9f9;
+        border: 1px solid #ccc;
+        overflow: hidden;
+        white-space: nowrap;
+        direction: rtl;
+        padding: 10px;
+        margin-bottom: 15px;
+        position: relative;
+    }
+
+    .ticker-content {
+        display: inline-block;
+        padding-right: 100%;
+        animation: scrollTicker 50s linear infinite;
+    }
+
+    .ticker-content:hover {
+        animation-play-state: paused;
+    }
+
+    .ticker-content a {
+        color: #336497;
+        text-decoration: none;
+        font-size: 14px;
+        margin-left: 30px;
+    }
+
+    @keyframes scrollTicker {
+        0% {
+            transform: translateX(100%);
+        }
+        100% {
+            transform: translateX(-100%);
+        }
+    }
+  </style>
+
+  <script src="/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+  <div class="print-header d-none">
+    <h3 style="text-align: center; margin-bottom: 30px;">
+      شبكة صيد الفوائد الإسلامية<br>
+      <small>www.saaid.org</small>
+    </h3>
+  </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      const links = document.querySelectorAll(".article-body a, .article-body u, .article-body ins");
+      links.forEach(el => {
+        el.style.textDecoration = "none";
+      });
+
+      const underlines = document.querySelectorAll(".article-body u, .article-body ins");
+      underlines.forEach(el => {
+        const parent = el.parentNode;
+        while (el.firstChild) parent.insertBefore(el.firstChild, el);
+        parent.removeChild(el);
+      });
+    });
+  </script>
+
+  <header>
+
+<!-- ✅ روابط مصورة - لأجهزة سطح المكتب فقط -->
+<div class="d-none d-lg-block text-center">
+  <img
+    src="/img3/IMG_0917.PNG"
+    alt="خريطة روابط صيد الفوائد"
+    usemap="#site-map"
+    style="width: 1112px; height: auto; display: block; margin: auto;"
+  >
+
+  <map name="site-map">
+    <area alt="الرئيسية" href="https://saaid.org/" shape="rect" coords="760,102,940,187">
+    <area alt="المكتبة" href="https://saaid.org/book/index.php" shape="rect" coords="550,102,750,187">
+    <area alt="اتصل بنا" href="https://saaid.org/contact.php" shape="rect" coords="385,102,540,187" target="_blank">
+    <area alt="البحث" href="https://saaid.org/bahth/search.html" shape="rect" coords="185,102,370,187">
+  </map>
+</div>
+
+  <!-- ✅ قائمة الجوال فقط -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light border-top border-bottom d-block d-lg-none">
+    <div class="container-fluid">
+      <a href="/">
+        <img class="w-100" src="https://saaid.org/img3/Banner11.jpeg" alt="Banner">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-expanded="false" aria-label="عرض القائمة">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mobileMenu">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="/">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="/mohamed/">اعرف نبيك</a></li>
+          <li class="nav-item"><a class="nav-link" href="/Warathah/">العلماء وطلبة العلم</a></li>
+          <li class="nav-item"><a class="nav-link" href="/afkar/">أفكار دعوية</a></li>
+          <li class="nav-item"><a class="nav-link" href="/fawaed/">فوائد وفرائد</a></li>
+          <li class="nav-item"><a class="nav-link" href="/book/">مكتبة صيد الفوائد</a></li>
+          <li class="nav-item"><a class="nav-link" href="/Anshatah/">الأنشطة الدعوية</a></li>
+          <li class="nav-item"><a class="nav-link" href="/aldawah/">زاد الداعية</a></li>
+          <li class="nav-item"><a class="nav-link" href="/alminbar/">زاد الخطيب</a></li>
+          <li class="nav-item"><a class="nav-link" href="/3rod/">العروض الدعوية</a></li>
+          <li class="nav-item"><a class="nav-link" href="/female/">للنساء فقط</a></li>
+          <li class="nav-item"><a class="nav-link" href="/daeyat/">ملتقى الداعيات</a></li>
+          <li class="nav-item"><a class="nav-link" href="/rasael/">رسائل دعوية</a></li>
+          <li class="nav-item"><a class="nav-link" href="/arabic/">مقالات</a></li>
+          <li class="nav-item"><a class="nav-link" href="/wahat/">واحة الأدب</a></li>
+          <li class="nav-item"><a class="nav-link" href="/Minute/">منوعات</a></li>
+          <li class="nav-item"><a class="nav-link" href="/mktarat/">مختارات</a></li>
+          <li class="nav-item"><a class="nav-link" href="/bahoth/">بحوث علمية</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ✅ محرك البحث يظل ظاهرًا للجميع -->
+   <!--<div class="container my-3">
+    <script async src="https://cse.google.com/cse.js?cx=4437b2c35696f4864"></script>
+  <div class="gcse-search"></div>
+  </div>-->
+</header>
+
+<div class="container-fluid mt-3" style="width: 100%;">
+  <div class="row" style="margin: 0;">
+
+    <!-- ✅ العمود الأيمن (القائمة الجانبية الرئيسية) -->
+          <aside class="d-none d-md-block col-md-2">
+
+        <div class="sidebar-section mb-4">
+          <img class="w-100" src="/img3/IMG_0941.PNG" alt="رأس القائمة">
+          <div class="p-2" style="background: url('/img3/IMG_0907.PNG');">
+            <ul class="list-unstyled m-0">
+              <li><a class="blf" href="/mohamed/index.htm">اعرف نبيك</a></li>
+              <li><a class="blf" href="/book/index.php">مكتبة صيد الفوائد</a></li>
+              <li><a class="blf" href="/afkar/index.htm">أفكار دعوية</a></li>
+              <li><a class="blf" href="/daeyat/index.htm">ملتقى الداعيات</a></li>
+              <li><a class="blf" href="/Warathah/index.htm">العلماء وطلبة العلم</a></li>
+              <li><a class="blf" href="/female/index.htm">للنساء فقط</a></li>
+              <li><a class="blf" href="/fawaed/index.htm">فوائد وفرائد</a></li>
+              <li><a class="blf" href="/rasael/index.htm">رسائل دعوية</a></li>
+              <li><a class="blf" href="/arabic/index.htm">مقالات</a></li>
+              <li><a class="blf" href="/Minute/index.htm">منوعات</a></li>
+              <li><a class="blf" href="/twitter/index.htm">تغريدات</a></li>
+              <li><a class="blf" href="/wahat/index.htm">واحة الأدب</a></li>
+              <li><a class="blf" href="/mktarat/alzawaj/index.htm">البيت السعيد</a></li>
+              <li><a class="blf" href="/tarbiah/index.htm">تربية الأبناء</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="sidebar-section mb-4">
+          <img class="w-100" src="/img3/IMG_0939.PNG" alt="رأس القائمة">
+          <div class="p-2" style="background: url('/img3/IMG_0907.PNG');">
+            <ul class="list-unstyled m-0">
+              <li><a class="blf" href="/Anshatah/dorah/index.htm">الدورات العلمية</a></li>
+              <li><a class="blf" href="/Anshatah/dole/index.htm">تفعيل العمل الخيري</a></li>
+              <li><a class="blf" href="/Anshatah/m/index.htm">المسابقات الثقافية</a></li>
+              <li><a class="blf" href="/Anshatah/mk/index.htm">المخيمات الدعوية</a></li>
+              <li><a class="blf" href="/Anshatah/matsh/index.htm">الألعاب الحركية والذهنية</a></li>
+              <li><a class="blf" href="/Anshatah/r/index.htm">الرحلات الدعوية</a></li>
+              <li><a class="blf" href="/Quran/index.htm">حلقات تحفيظ القرآن</a></li>
+              <li><a class="blf" href="/afkar/shabab/index.htm">الدعوة في المنتديات</a></li>
+              <li><a class="blf" href="/islam/index.htm">ساهم في نشر الإسلام</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="sidebar-section mb-4">
+          <img class="w-100" src="/img3/IMG_0940.PNG" alt="رأس القائمة">
+          <div class="p-2" style="background: url('/img3/IMG_0907.PNG');">
+            <ul class="list-unstyled m-0">
+              <li><a class="blf" href="/gesah/index.htm">قصص مؤثرة</a></li>
+              <li><a class="blf" href="/flash/index.htm">الفلاش الدعوي</a></li>
+              <li><a class="blf" href="/video/index.htm">الفيديو الدعوي</a></li>
+              <li><a class="blf" href="/jwal/index.htm">الجوال الدعوي</a></li>
+              <li><a class="blf" href="/Anshatah/maarid/index.htm">المعارض الدعوية</a></li>
+              <li><a class="blf" href="/PowerPoint/index.htm">الباوربوينت الدعوية</a></li>
+              <li><a class="blf" href="/mktarat/abahiah/index.htm">المواقع الإباحية وأثرها</a></li>
+              <li><a class="blf" href="/mktarat/thekra/index.htm">وقفة تأمل ومحاسبة</a></li>
+              <li><a class="blf" href="/mktarat/m/index.htm">يا روادَ منتديات الحوار</a></li>
+              <li><a class="blf" href="/rasael/r39.htm">الشرح الفقهي المصور</a></li>
+              <li><a class="blf" href="/Mktb/">مكتبة الصور</a></li>
+            </ul>
+          </div>
+        </div>
+
+      </aside>
+      <!-- منطقة المحتوى الرئيسية -->
+    <main class="col-md-10 col-12">
+      <div class="content article-body p-3 bg-white shadow-sm border rounded">
+        
+        <!-- ENCODING: UTF-8 -->
+
+
+<center><table width="98%" border="0" cellspacing="0" cellpadding="5">
+	<tr><td height="10">
+	<tr><td height="10">
+    <p align="center" dir="rtl"><font size="5" color="#0000FF">دليلك إلى أفضل 
+	الطبعات لأمهات الكتب</font><tr><td height="10">
+	<p align="left" dir="rtl">
+    <tr><td height="10">
+	<p dir="rtl">
+  <font face="Times New Roman" size="4" color="#800000">محمد عبدالله ال سنه</font><tr><td height="10" dir="rtl">
+      <font size="4"></td</tr>
+      </font>
+  <p align="center" style="line-height: 200%">
+  <font size="4">&nbsp;<br>
+	بسم الله الرحمن الرحيم</font></p>
+		<p dir="rtl" style="line-height: 200%"><font size="4">اللهم اهدنا وسددنا<br>
+		الحمد لله , والصلاة والسلام على رسول الله : أما بعد :<br>
+		فقد جمعت أفضل الطبعات والتحقيقات لأمهات الكتب التي يحتاجها كل طالب علم 
+		وكل مثقف, وقد رتبتها على الترتيب المعروف عند الفقهاء , اسأل الله عزوجل 
+		أن ينفع بها ..<br>
+		<font color="#FF0000"><br>
+		• كتب التفسير وعلومه :</font><br>
+		1. تفسير ابن كثير..تحقيق السلامة , نشر دار طيبة.<br>
+		2. تفسير الطبري.. تحقيق التركي , نشر دار عالم الكتب. <br>
+		3. تفسير البغوي.. تحقيق عثمان ضميرية وآخرون , طبعة دار طيبة. <br>
+		4. تفسير القرطبي .. تحقيق التركي, نشر مؤسسة الرسالة .<br>
+		5. تفسير السيوطي .. تحقيق التركي , نشر دار هجر .<br>
+		6. تفسير الشوكاني .. تحقيق عبدالرحمن العميرة , طبعة دار الوفاء.<br>
+		7. تفسير زاد المسير لابن الجوزي .. طبعة المكتب الاسلامي .<br>
+		8. تفسير أضواء البيان للشنقيطي .. طبعة دار عالم الفوائد بإشراف بكر أبو 
+		زيد.<br>
+		9. تفسير السعدي .. طبعة دار ابن الجوزي.<br>
+		10. تفسير توفيق الرحمن للمبارك .. طبعة دار العاصمة.<br>
+		11. تفسير الجلالين.. طبعة دار السلام .<br>
+		12. التفسير والمفسرون للذهبي .. طبعة مكتبة وهبة أو دار الأرقم .<br>
+		13. الإتقان في علوم القرآن للسيوطي .. تحقيق مصطفى ديب البغاء أو طبعة 
+		مجمع الملك فهد لطباعة المصحف الشريف .<br>
+		14. مناهل العرفان في علوم القرآن للزرقاني .. دراسة وتقويم خالد السبت .<br>
+		15. البرهان في علوم القرآن للزركشي..تحقيق( يوسف المرعشلي و جمال الذهبي و 
+		إبراهيم الكردي) أو(محمد أبو الفضل إبراهيم).<br>
+		16. التبيان في علوم القرآن لابن القيم – تحقيق عبدالله سالم البطاطي أو 
+		بشير عيون.<br>
+		17. آداب حملة القرآن للنووي .. تحقيق محمد شادي عربش, نشر دار المنهاج .<br>
+		18. مجموع آثار الشنقيطي .. بإشراف بكر أبو زيد, نشر دار عالم الفوائد.<br>
+		19. قصص الأنبياء لابن كثير .. تحقيق سليم الهلالي, نشر مكتبة الرشد.<br>
+		20. الناسخ والمنسوخ للنحاس .. تحقيق سليمان اللاحم<br>
+		21. الناسخ والمنسوخ لابن سلام .. تحقيق محمد المديفر.<br>
+		<font color="#FF0000"><br>
+		• كتب الحديث وعلومه :</font><br>
+		1- صحيح البخاري ..(الطبعة الأميرية) تحقيق و إشراف : محمد زهير الناصر.<br>
+		2- صحيح مسلم.. (تحقيق محمد فؤاد عبد الباقي) أو (نظر الفاريابي) .<br>
+		3- سنن أبي داود.. (تحقيق الدعاس) أو (محمد عوامة ).<br>
+		4- سنن النسائي.. ترقيم عبدالفتاح أبو غدة. <br>
+		5- سنن الترمذي.. تحقيق بشار عواد.<br>
+		6- سنن ابن ماجه.. (تحقيق بشار عواد) أو (محمد فؤاد عبدالباقي)<br>
+		7- مسند الأمام أحمد.. تحقيق شعيب الأرنؤوط وجماعه, نشر مؤسسة الرسالة.<br>
+		8- موطأ مالك.. (تحقيق بشار عواد ) أو (سليم الهلالي). <br>
+		9- سنن الدارمي .. تحقيق حسن سليم أسد.<br>
+		10- سنن الدارقطني .. طبعة الرسالة .<br>
+		11- صحيح ابن خزيمة .. طبعة الأعظمي .<br>
+		12- المصنف لعبدالرزاق .. طبعة الأعظمي .<br>
+		13- المصنف لابن شيبة .. تحقيق محمد اللحيدان وحمد الجمعة أو تحقيق محمد 
+		عوامة .<br>
+		14- مشكل الآثار للطحاوي .. طبعة الرسالة .<br>
+		15- مختصر صحيح البخاري للزبيدي .. تحقيق وإشراف : علي بن حسن الحلبي .<br>
+		16- مختصر صحيح مسلم للمنذري.. تحقيق الألباني.<br>
+		17- فتح الباري لابن حجر.. تحقيق نظر الفاريابي نشر دار طيبة .<br>
+		18- فتح الباري لابن رجب.. تحقيق طارق عوض الله نشر ابن الجوزي.<br>
+		19- عمدة القارئ للعيني.. الطبعة المنيرية.<br>
+		20- شرح مسلم للنووي.. طبعة المعرفة لمأمون شيحا.<br>
+		21- فتح الملهم شرح صحيح مسلم للعثماني ..طبعة السلام .<br>
+		22- الجامع بين الصحيحين للشامي ..طبعة المكتب الإسلامي .<br>
+		23- عون المعبود شرح سنن أبي داوود للعظيم آبادي.الطبعة الهندية 
+		-4ج-)أو(الطبعة السلفية -13 ج-).<br>
+		24- تحفة الأخوذي شرح سنن الترمذي للمباركفوري.(الطبعة الهندية 
+		-5ج-)أو(الطبعة السلفية -11 ج-).<br>
+		25- بلوغ المرام لابن حجر .. (تحقيق سمير الزهيري ) أو (طارق عوض الله ).<br>
+		26- سبل السلام شرح بلوغ المرام للصنعاني.. (تحقيق محمد صبحي حلاق, نشر ابن 
+		الجوزي.).<br>
+		27- توضيح الأحكام شرح بلوغ المرام للبسام.. طبعة دار الميمان.<br>
+		28- عمدة الأحكام للمقدسي..( تحقيق نظر الفاريابي .نشر دار طيبة)أو(تحقيق 
+		سمير الزهيري).<br>
+		29- إحكام الأحكام شرح عمدة الأحكام لابن دقيق العيد .. تحقيق أحمد شاكر 
+		وحامد الفقي .<br>
+		30- الإعلام بفوائد عمدة الأحكام لابن الملقن.. (تحقيق عبدالعزيز المشيقح) 
+		. نشر دار العاصمة.<br>
+		31- رياض الصالحين للنووي .. طبعة المكتب الإسلامي أو مؤسسة الرسالة. <br>
+		32- الأذكار للنووي..(تحقيق سليم الهلالي) أو ( عبدالقادر الأرناؤوط ). <br>
+		33- الكلم الطيب لابن تيمية.. تحقيق الألباني .<br>
+		34- الوابل الصيب لابن القيم ..(تحقيق سليم الهلالي ) أو (عبدالرحمن قائد 
+		بإشراف الشيخ بكر أبو زيد رحمه الله ) <br>
+		35- الترغيب والترهيب للمنذري .. (تحقيق الالباني) أو ( مستو والعطار 
+		وبديوي).<br>
+		36- جامع العلوم والحكم .. تحقيق طارق عوض الله , نشر دار ابن الجوزي 
+		أوتحقيق إبراهيم باجس وشعيب الأرناؤوط.<br>
+		37- المنتقى لمجد ابن تيمية .. ( تحقيق محمد صبحي حلاق ) أو (طارق عوض الله 
+		) .<br>
+		38- نيل الأوطار للشوكاني .. .. ( تحقيق محمد صبحي حلاق )أو (طارق عوض 
+		الله)<br>
+		39- ألفية العراقي .. طبعة دار المنهاج بإشراف الشيخ عبدالكريم الخضير.<br>
+		40- فتح المغيث شرح ألفية العراقي للسخاوي ..( تحقيق عبدالكريم الخضير 
+		ومحمد آل فهيد )أو( علي بن حسن ).<br>
+		41- الأدب المفرد للبخاري.. (تحقيق محمد الألباني ) أو (محمد فؤاد 
+		عبدالباقي ) <br>
+		42- ألفية السيوطي .. تحقيق أحمد شاكر<br>
+		43- تدريب الراوي للسيوطي .. تحقيق (طارق عوض الله ) أو (نظر الفاريابي ).<br>
+		44- تيسير مصطلح الحديث للطحان ..طبعة مكتبة المعارف.<br>
+		45- تهذيب الكمال للمزي .. طبعة بشار عواد .<br>
+		46- تهذيب التهذيب لابن حجر ..طبعة الرسالة .<br>
+		47- تقريب التهذيب لابن حجر .. طبعة الرسالة.<br>
+		48- التلخيص الحبير لابن حجر .. تحقيق محمد عمر موسى .<br>
+		50- السلسلة الصحيحة والضعيفة للالباني..طبعة المكتب الأسلامي.<br>
+		<font color="#FF0000"><br>
+		• كتب الفقه وأصوله:</font><br>
+		1. العمدة لابن قدامة .. الطبعة التي عليها حاشية البسام .<br>
+		2. المقنع لابن قدامة .. تحقيق محمود الارناؤوط وياسين الخطيب.<br>
+		3. الكافي لابن قدامة .. تحقيق التركي.<br>
+		4. المغني لابن قدامة .. تحقيق التركي والحلو , نشر دار عالم الكتب .<br>
+		5. العدة شرح العمدة للمقدسي .. تحقيق التركي, نشر مؤسسة الرسالة .<br>
+		6. الزاد المستقنع للحجاوي ..( تحقيق عبدالرحمن العسكر , نشر دار الوطن)أو 
+		(تحقيق محمد الهبدان).<br>
+		7. الروض المربع للبهوتي .. تحقيق المشيقح وآخرون (نشر الوطن ) .<br>
+		8. الحاشية على الروض المربع للقاسم .. نشر دار القاسم.<br>
+		9. الشرح الممتع لابن عثيمين.. طبعة دار ابن الجوزي.<br>
+		10. فقه السنة لسيد سابق .. طبعة مؤسسة الرسالة .<br>
+		11. منار السبيل لابن ضويان ..( تحقيق زهير الشاويش, نشر المكتب الاسلامي) 
+		أو( العباسي) أو( الفاريابي, نشر دار طيبة)<br>
+		12. المجموع للنووي .. طبعة مكتبة الإرشاد أو دار عالم الكتب.<br>
+		13. روضة الطالبين للنووي .. تحقيق زهير الشاويش, نشر المكتب الاسلامي <br>
+		14. الأم للشافعي .. تحقيق د.رفعت عبدالمطلب , نشر دار الوفا .<br>
+		15. المحلى لابن حزم .. طبعة دار الجيل تحقيق أحمد شاكر.<br>
+		16. بداية المجتهد ونهاية المقتصد لابن رشيد.. طبعة بتحقيق الحلاق أو طبعة 
+		دار السعادة.<br>
+		17. بدائع الصنائع للكاساني.. طبعة دار المعرفة أو طبعة الكتب العلمية.<br>
+		18. أخصر المختصرات لابن بلبان .. تحقيق محمد العجمي .<br>
+		19. الفروع لابن مفلح .. تحقيق التركي .<br>
+		20. السيل الجرار للشوكاني .. تحقيق محمد صبحي حلاق ..<br>
+		21. روضة الناظر لابن قدامة .. تحقيق عبدالكريم النملة.<br>
+		22. الموفقات للشاطبي .. تحقيق مشهور حسن آل سلمان.<br>
+		23. إعلام الموقفين لابن القيم .. تحقيق مشهور حسن آل سلمان .<br>
+		24. القواعد الفقهية لابن رجب .. تحقيق مشهور حسن آل سلمان .<br>
+		25. كشاف القناع للبههوتي.. طبعة وزارة العدل أو دار عالم الكتب.<br>
+		<font color="#FF0000"><br>
+		• كتب العقيدة والفرق:</font><br>
+		1. السنة لـ بن أبي عاصم ..( تحقيق باسم الجوابرة) أو( تحقيق الالباني) <br>
+		2. السنة للإمام عبدالله أحمد بن حنبل .. تحقيق محمد سعيد القحطاني &quot; يوجد 
+		تعقيبات على هذا التحقيق لسمير المالكي &quot;<br>
+		3. السنة للخلال .. تحقيق د.عطية الزهراني.<br>
+		4. الإبانة عن أصول الديانة للأشعري .. طبعة جامعة الإمام .<br>
+		5. التوحيد لابن خزيمة .. تحقيق عبدالعزيز الشهوان أو تحقيق سمير الزهيري .<br>
+		6. التوحيد لابن مندة .. تحقيق علي محمد الفقيهي<br>
+		7. الإبانة عن شريعة الفرقة الناجية لابن بطة الحنفي .. طبعة دار الراية 
+		تحقيق مجموعة من المشايخ.<br>
+		8. الإيمان لابن أبن شيبة .. تحقيق الالباني، نشر المكتب الاسلامي.<br>
+		9. الرد على الجهمية والزنادقة لأحمد بن حنبل .. تحقيق علي سامي النشار و 
+		د.عمار جمعي الطالبي.<br>
+		10. الرد على الجهمية لأبي سعيد الدرامي ...( تحقيق زهير الشاويش) أو( 
+		تحقيق بدر عبد الله البدر) .<br>
+		11. الجامع لشعب الإيمان للبيهقي .. تحقيق عبدالعلي في( 20) مجلد, نشر 
+		الرشد .<br>
+		12. الأسماء والصفات للبيهقي .. تحقيق محمد محب الدين أبوزيد.<br>
+		13. الشريعة للآجري .. تحقيق د.عبدالله الدميجي.<br>
+		14. شرح أصول اعتقاد أهل السنة والجماعة للألكائي .. تحقيق أحمد سعد حمدان 
+		الغامدي , نشر دار طيبة .<br>
+		15. الإستقامة لابن تيمية .. تحقيق محمد رشاد سالم .<br>
+		16. العبودية لابن تيمية .. تحقيق عبدالرحمن الباني .<br>
+		17. قاعدة جليلة في التوسل والوسيلة لابن تيمية .. تحقيق عبدالقادر 
+		الارنائووط<br>
+		18. الصارم المسلول على شاتم الرسول لابن تيمية .. تحقيق محمد حلواني ومحمد 
+		شودري .<br>
+		19. الجواب الصحيح لمن بدل دين المسيح لابن تيمية .. تحقيق علي حسن ناصر و 
+		عبدالعزيز العسكروحمدان الحمدن ,دار طيبة.<br>
+		20. العقيدة الواسطية لابن تيمية ..( تحقيق أحمد شاكر)أو (أشرف عبدالمقصود 
+		, نشر دار أضواء السلف). <br>
+		21. التدمرية لابن تيمية .. تحقيق د. محمد عودة السعوي.<br>
+		22. الفتوى الحموية لابن تيمية .. تحقيق حمد عبدالمحسن التو يجري , نشر دار 
+		الصميعي.<br>
+		23. تلبيس الجهمية لابن تيمية .. تحقيق مجموعة من المشايخ , نشر مجمع الملك 
+		فهد لطباعة المصحف الشريف.<br>
+		24. الإيمان لابن تيمية .. تحقيق الألباني , نشر المكتب الإسلامي.<br>
+		25. منهاج السنة النبوية لابن تيمية .. د.محمد رشاد سالم.<br>
+		26. درء تعارض العقل والنقل لابن تيمية ... تحقيق د.محمد رشاد سالم.<br>
+		27. اقتضاء الصراط المستقيم لابن تيمية .. تحقيق د.ناصر العقل, نشر دار 
+		الفضيلة .<br>
+		28. الفرقان بين أولياء الرحمن وأولياء الشيطان لابن تيمية .. تحقيق 
+		د.عبدالرحمن اليحي.<br>
+		29. العلو للعلي العظيم للذهبي .. تحقيق عبدالله البراك , نشر دار الوطن.<br>
+		30. الإعتصام للشاطبي .. (تحقيق محمد الشقير وسعد حميد وهشام العيني ) أو ( 
+		تحقيق مشهور بن حسن آل سلمان)<br>
+		31. الصواعق المرسلة على الجهمية والمعطلة لابن القيم ..تحقيق علي الدخيل 
+		الله , نشر دار العاصمة.<br>
+		32. هداية الحيارى في أجوبة اليهود والنصارى لابن القيم .. طبعة دار عالم 
+		الفوائد.<br>
+		33. الكافية الشافية لابن القيم .. (طبعة دار علم الفرائد )أو (تحقيق علي 
+		الحلبي , نشر دار ابن الجوزي) أو (عبدالله العمير , نشر دارابن خزيمة)<br>
+		34. إغاثة اللهفان من مصائد الشيطان لابن القيم .. بتخريج الألباني., نشر 
+		دار ابن الجوزي.<br>
+		35. جلاء الإفهام لابن القيم .. تحقيق مشهور بن حسن آل سلمان, نشر دار ابن 
+		الجوزي.<br>
+		36. شرح العقيدة الطحاوية لابن أبي العز .. تحقيق عبدالله التركي و شعيب 
+		الاناؤوط, نشر مؤسسة الرسالة .<br>
+		37. كتاب التوحيد لمحمد بن عبدالوهاب .. (تحقيق أحمد شاكر)أو(عبدالقادر 
+		الأرناؤوط ,نشر دار السلام).<br>
+		38. تيسير العزيز الحميد سليمان عبدالله ... تحقيق زهير الشاويش, نشر 
+		المكتب الاسلامي .<br>
+		39. فتح المجيد لعبدالرحمن بن حسن .. تحقيق الوليد الفريان.<br>
+		40. قرة عيون الموحدين لعبدالرحمن بن حسن .. تحقيق الوليد الفريان.<br>
+		41. فتح الله الحميد المجيد لحامد محمد حسن .. تحقيق وتعليق بكر أبو زيد.<br>
+		42. كشف الشبهات لمحمد بن عبدالوهاب .. تحقيق عبدالله القحطاني, نشر دار 
+		الصميعي.<br>
+		43. سلم الوصول لحافظ الحكمي.. (تحقيق عبدالله بن فيصل الراجحي, نشر مكتبة 
+		الراجحي )أو (علوي السقاف, نشر دار ابن الجوزي) <br>
+		44. معارج القبول لشرح سلم الوصول لحافظ الحكمي .. تحقيق محمد صبي حلاق, 
+		نشر دار ابن الجوزي.<br>
+		45. الدرر السنية .. طبعة بإشراف دار القاسم .<br>
+		46. مقالات الإسلاميين للأشعري.. تحقيق محمد محي الدين عبد الحميد .<br>
+		47. الملل والنحل للشهرستاني .. تحقيق سيد الكيلاني.<br>
+		48. الفصل في الملل والأهواء والنحل لابن الحزم ..طبعة دار الجيل.<br>
+		49. إظهار الحق لرحمة الله الهندي .. طبعة دار الأفتاء.<br>
+		<font color="#FF0000"><br>
+		• كتب التاريخ والتراجم والسيرة:</font><br>
+		1. زاد المعاد لابن القيم .. طبعة مؤسسة الرسالة .(ومختصره)<br>
+		2. تاريخ الإسلام للذهبي .. طبعة بشار عواد أو التدمري .<br>
+		3. تاريخ الأمم والملوك للطبري .. طبعة دار ابن كثير بإشراف محمد صبحي 
+		حلاق.<br>
+		4. البداية والنهاية لابن كثير .. تحقيق التركي.<br>
+		5. سير أعلام النبلاء للذهبي .. طبعة مؤسسة الرسالة .<br>
+		6. التاريخ الإسلامي لمحمود شاكر .. طبعة المكتب الإسلامي.<br>
+		7. علماء نجد خلال ثمانية قرون للبسام .. طبعة دار العاصمة .<br>
+		8. مقدمة ابن خلدون .. طبعة الوافي .<br>
+		9. الإصابة في تمييز الصحابة لابن حجر .. تحقيق التركي .<br>
+		10. صفة الصفوة لابن الجوزي .. طبعة دار النفائس.<br>
+		11. نزهة الفضلاء لمحمد الشريف.. طبعة الأندلس الخضراء .<br>
+		<font color="#FF0000"><br>
+		• كتب اللغة والنحو والأدب :</font><br>
+		1. القاموس المحيط للفيروز آبادي .. طبعة مؤسسة الرسالة.<br>
+		2. لسان العرب لابن منظور .. طبعة دار المعارف.<br>
+		3. مختار الصحاح للرازي .. طبعة الزواوي.<br>
+		4. النهاية في غريب الحديث لابن الأثير – طبعة دار ابن الجوزي.<br>
+		5. قطر الندى وشذورالذهب كلاهما لابن هشام مع شرح وتحقيق محمد محي الدين 
+		عبدالحميد عليهما.<br>
+		<font color="#FF0000"><br>
+		• كتب عامة :</font><br>
+		1. الآداب الشرعية لابن مفلح .. تحقيق شعيب الأرناؤوط وعمر القيام<br>
+		2. فتاوى شيخ الإسلام .. طبعة بإشراف القاسم أو طبعة مجمع الملك فهد لطباعة 
+		المصحف .<br>
+		3. فتاوى محمد بن إبراهيم .. طبعة مصرية.<br>
+		4. فتاوى اللجنة الدائمة .. طبعة دار المؤيد . <br>
+		5. فتاوى ابن باز..طبعة أصداء المجتمع.<br>
+		6. فتاوى الشيخ ابن عثيمين .. طبعة دار الثريا.<br>
+		7. الفتح الرباني للشوكاني.. تحقيق محمد صبحي حلاق.<br>
+		8. مجموع آثار ابن تيمية .. بإشراف بكر أبو زيد دار عالم الفوائد.<br>
+		9. مجموع أثار ابن القيم .. بإشراف بكر أبو زيد دار عالم الفوائد .<br>
+		10. مجموع كتب عطية سالم .. طبعة دار الجوهرة .<br>
+		11. جامع بيان العلم وفضله لابن عبدالبر.. تحقيق أبي الأشبال الزهيري, نشر 
+		دار ابن الجوزي .<br>
+		12. مختصر منهاج القاصرين لابن قدامه ..تحقيق زهير الشاويش) أو (تحقيق 
+		الارناؤوط, نشر دار البيان) .<br>
+		<br>
+		جمعها<br>
+		محمد عبدالله ال سنه<br>
+		aboomar1428@hotmail.com<br>
+		<br>
+&nbsp;</font></p></table>      </div>
+
+      <div class="container my-4">
+  <div class="row text-center g-3">
+
+    <!-- زر الطباعة (تحديث باستخدام window.print()) -->
+    <div class="col-md-3 col-6">
+      <button onclick="window.print();" class="btn btn-outline-secondary w-100">
+        🖨️ طباعة الصفحة
+      </button>
+    </div>
+
+    <!-- زر واتساب -->
+    <div class="col-md-3 col-6">
+      <a class="btn btn-outline-success w-100"
+         href="https://wa.me/?text=ألق نظرة على هذا الرابط: https%3A%2F%2Fsaaid.org%2Fmktarat%2Falalm%2F63.htm"
+         target="_blank">
+        📲 مشاركة واتساب
+      </a>
+    </div>
+
+    <!-- زر تويتر -->
+    <div class="col-md-3 col-6">
+      <a class="btn btn-outline-primary w-100"
+         href="https://twitter.com/intent/tweet?url=https%3A%2F%2Fsaaid.org%2Fmktarat%2Falalm%2F63.htm&text=رابط مفيد من صيد الفوائد"
+         target="_blank">
+        🐦 مشاركة تويتر
+      </a>
+    </div>
+
+    <!-- إرسال لصديق -->
+    <div class="col-md-3 col-6">
+      <a href="#"
+         onclick="window.open('https://saaid.org/glblstf.php?site_url=%2Fmktarat%2Falalm%2F63.htm','popup','width=400,height=100'); return false;"
+         class="btn btn-outline-dark w-100">
+        📧 إرسال لصديق
+      </a>
+    </div>
+
+  </div>
+</div>
+
+
+              <div class="related mt-4">
+          <h5 class="text-primary">📌 روابط ذات صلة</h5>
+          <div class="p-2 bg-light border rounded">
+            <!-- ENCODING: UTF-8 -->
+
+<li><font size="4"><a class="blf" href="http://saaid.net/mktarat/alalm/0.htm">مقدمة الموسوعة</a></font></li>
+<li><font size="4"><a class="blf" href="http://saaid.net/mktarat/alalm/t.htm">منهجية الطلب</a></font></li>
+<li><font size="4"><a class="blf" href="http://saaid.net/mktarat/alalm/r.htm">القراءة</a></font></li>
+<li><font size="4"><a class="blf" href="http://saaid.net/mktarat/alalm/f.htm">دراسة الفنون</a></font></li>
+<li><font size="4"><a class="blf" href="http://saaid.net/mktarat/alalm/h.htm">الحفظ</a></font></li>
+<li><font size="4"><a class="blf" href="http://saaid.net/mktarat/alalm/a.htm">أدب الحوار والخلاف</a></font></li>
+<li><font size="4"><a class="blf" href="http://saaid.net/mktarat/alalm/m.htm">متفرقات</a></font></li>
+<li><font size="4"><a class="blf" href="http://saaid.net/book/index.php">المكتبة</a></font></li>
+<li><a class="blf" href="http://saaid.net/afkar/index.htm"><font size="4">الأفكار الدعوية</font></a></li>
+<li><font size="4"><a class="blf" href="http://saaid.net/mktarat/alalm/index.htm">الموسوعة</a></font></li>
+          </div>
+        </div>
+          </main>
+
+    
+  <footer class="text-center mt-4">
+    <img class="w-100" src="/img3/IMG_0885.PNG" alt="Footer">
+  </footer>
+
+  </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,3874 @@
+{
+  "_note": "دليل الطبعات: بيانات كل طبعة وما قيل فيها، منسوبًا إلى قائله مع رابطه. لا نرجّح طبعة؛ نعرض ما وجدناه. الاقتباس الحرفي قصير ويُنسب، وما سواه تلخيص بلفظنا.",
+  "books": [
+    {
+      "id": "b01",
+      "n": 1,
+      "title": "كتاب التوحيد",
+      "author": "محمد بن عبد الوهاب",
+      "fanRaw": "العقيدة",
+      "fans": [
+        "العقيدة"
+      ],
+      "recommendedBy": [
+        "a",
+        "b",
+        "c"
+      ],
+      "editions": [
+        {
+          "id": "shakir",
+          "label": "تحقيق أحمد شاكر",
+          "editors": "أحمد شاكر"
+        },
+        {
+          "id": "arnaut-salam",
+          "label": "تحقيق عبدالقادر الأرناؤوط، دار السلام",
+          "editors": "عبدالقادر الأرناؤوط",
+          "publisher": "دار السلام"
+        },
+        {
+          "id": "ashraf-shami",
+          "label": "تحقيق أشرف عبدالمقصود، مكتبة الشامي بالإسكندرية (بتعليقات ابن باز وياسر برهامي)",
+          "editors": "أشرف عبدالمقصود",
+          "publisher": "مكتبة الشامي"
+        },
+        {
+          "id": "shaya-sumaii",
+          "label": "تحقيق الشايع، دار الصميعي",
+          "editors": "الشايع",
+          "publisher": "دار الصميعي"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "shakir",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "كتاب التوحيد لمحمد بن عبدالوهاب .. (تحقيق أحمد شاكر)أو(عبدالقادر الأرناؤوط ,نشر دار السلام).",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "arnaut-salam",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "كتاب التوحيد لمحمد بن عبدالوهاب .. (تحقيق أحمد شاكر)أو(عبدالقادر الأرناؤوط ,نشر دار السلام).",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "ashraf-shami",
+          "stance": "recommend",
+          "who": "عمر رحال",
+          "source": "ahl-hadith",
+          "post": 322,
+          "thread": "31617/31069",
+          "date": "06 - 04 - 05, 09:14 ص",
+          "line": "مكتبة الشامي",
+          "url": "https://al-maktaba.org/book/31617/31069"
+        },
+        {
+          "edition": "shaya-sumaii",
+          "stance": "recommend",
+          "who": "وكيع الكويتي",
+          "source": "ahl-hadith",
+          "post": 841,
+          "thread": "31617/37938",
+          "date": "27 - 05 - 07, 03:01 م",
+          "line": "الصميعي بتحقيق الأخ الشايع",
+          "url": "https://al-maktaba.org/book/31617/37938"
+        }
+      ],
+      "researched": "2026-12-13",
+      "matn": true
+    },
+    {
+      "id": "b02",
+      "n": 2,
+      "title": "العقيدة الواسطية",
+      "author": "ابن تيمية",
+      "fanRaw": "العقيدة",
+      "fans": [
+        "العقيدة"
+      ],
+      "recommendedBy": [
+        "a",
+        "b",
+        "c"
+      ],
+      "editions": [
+        {
+          "id": "shakir",
+          "label": "تحقيق أحمد شاكر",
+          "editors": "أحمد شاكر"
+        },
+        {
+          "id": "ashraf-adwa",
+          "label": "تحقيق أشرف عبدالمقصود، دار أضواء السلف",
+          "editors": "أشرف عبدالمقصود",
+          "publisher": "دار أضواء السلف"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "shakir",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "العقيدة الواسطية لابن تيمية ..( تحقيق أحمد شاكر)أو (أشرف عبدالمقصود , نشر دار أضواء السلف).",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "ashraf-adwa",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "العقيدة الواسطية لابن تيمية ..( تحقيق أحمد شاكر)أو (أشرف عبدالمقصود , نشر دار أضواء السلف).",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "ashraf-adwa",
+          "stance": "recommend",
+          "who": "الشيخ عبدالكريم الخضير",
+          "source": "ahl-hadith",
+          "post": 298,
+          "thread": "31617/30730",
+          "date": "21 - 02 - 05, 01:51 م",
+          "line": "أضواء السلف",
+          "url": "https://al-maktaba.org/book/31617/30730"
+        },
+        {
+          "edition": "ashraf-adwa",
+          "stance": "recommend",
+          "who": "عبد الرحمن السديس",
+          "source": "ahl-hadith",
+          "post": 1495,
+          "thread": "31617/46990",
+          "date": "12 - 10 - 10, 09:06 م",
+          "line": "أشرف عبد المقصود",
+          "url": "https://al-maktaba.org/book/31617/46990"
+        }
+      ],
+      "researched": "2026-12-13",
+      "matn": true
+    },
+    {
+      "id": "b03",
+      "n": 3,
+      "title": "ثلاثة الأصول",
+      "author": "محمد بن عبد الوهاب",
+      "fanRaw": "العقيدة",
+      "fans": [
+        "العقيدة"
+      ],
+      "recommendedBy": [
+        "b",
+        "c"
+      ],
+      "editions": [],
+      "opinions": [],
+      "matn": true,
+      "searched": "2026-12-14"
+    },
+    {
+      "id": "b04",
+      "n": 4,
+      "title": "القواعد الأربع",
+      "author": "محمد بن عبد الوهاب",
+      "fanRaw": "العقيدة",
+      "fans": [
+        "العقيدة"
+      ],
+      "recommendedBy": [
+        "b"
+      ],
+      "editions": [],
+      "opinions": [],
+      "matn": true,
+      "searched": "2026-12-14"
+    },
+    {
+      "id": "b05",
+      "n": 5,
+      "title": "كشف الشبهات",
+      "author": "محمد بن عبد الوهاب",
+      "fanRaw": "العقيدة",
+      "fans": [
+        "العقيدة"
+      ],
+      "recommendedBy": [
+        "c"
+      ],
+      "editions": [
+        {
+          "id": "qahtani-sumaii",
+          "label": "تحقيق عبدالله القحطاني، دار الصميعي",
+          "editors": "عبدالله القحطاني",
+          "publisher": "دار الصميعي"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "qahtani-sumaii",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "كشف الشبهات لمحمد بن عبدالوهاب .. تحقيق عبدالله القحطاني, نشر دار الصميعي.",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        }
+      ],
+      "researched": "2026-12-13",
+      "matn": true
+    },
+    {
+      "id": "b06",
+      "n": 6,
+      "title": "الفتوى الحموية الكبرى",
+      "author": "ابن تيمية",
+      "fanRaw": "العقيدة",
+      "fans": [
+        "العقيدة"
+      ],
+      "recommendedBy": [
+        "b"
+      ],
+      "editions": [
+        {
+          "id": "tuwaijri-sumaii",
+          "label": "تحقيق حمد عبدالمحسن التويجري، دار الصميعي",
+          "editors": "حمد عبدالمحسن التويجري",
+          "publisher": "دار الصميعي"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "tuwaijri-sumaii",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "الفتوى الحموية لابن تيمية .. تحقيق حمد عبدالمحسن التو يجري , نشر دار الصميعي.",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        }
+      ],
+      "researched": "2026-12-13"
+    },
+    {
+      "id": "b07",
+      "n": 7,
+      "title": "الرسالة التدمرية",
+      "author": "ابن تيمية",
+      "fanRaw": "العقيدة",
+      "fans": [
+        "العقيدة"
+      ],
+      "recommendedBy": [
+        "b"
+      ],
+      "editions": [
+        {
+          "id": "saawi",
+          "label": "تحقيق د. محمد عودة السعوي",
+          "editors": "محمد عودة السعوي"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "saawi",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "التدمرية لابن تيمية .. تحقيق د. محمد عودة السعوي.",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        }
+      ],
+      "researched": "2026-12-13"
+    },
+    {
+      "id": "b08",
+      "n": 8,
+      "title": "العقيدة الطحاوية",
+      "author": "أبو جعفر الطحاوي",
+      "fanRaw": "العقيدة",
+      "fans": [
+        "العقيدة"
+      ],
+      "recommendedBy": [
+        "b"
+      ],
+      "editions": [
+        {
+          "id": "ibnhazm-binbaz",
+          "label": "طبعة دار ابن حزم مع تعليقات الشيخ ابن باز",
+          "publisher": "دار ابن حزم"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "ibnhazm-binbaz",
+          "stance": "recommend",
+          "who": "أبو محمد القحطاني",
+          "source": "ahl-hadith",
+          "post": 684,
+          "thread": "31617/36817",
+          "date": "06 - 02 - 07, 01:18 م",
+          "line": "دار ابن حزم مع تعليقات الشيخ ابن باز",
+          "url": "https://al-maktaba.org/book/31617/36817"
+        }
+      ],
+      "researched": "2026-12-13",
+      "matn": true
+    },
+    {
+      "id": "b09",
+      "n": 9,
+      "title": "مقدمة رسالة ابن أبي زيد القيرواني",
+      "author": "ابن أبي زيد القيرواني",
+      "fanRaw": "العقيدة",
+      "fans": [
+        "العقيدة"
+      ],
+      "recommendedBy": [
+        "b"
+      ],
+      "editions": [],
+      "opinions": [],
+      "matn": true,
+      "searched": "2026-12-14"
+    },
+    {
+      "id": "b10",
+      "n": 10,
+      "title": "شرح السنة",
+      "author": "إسماعيل المزني",
+      "fanRaw": "العقيدة",
+      "fans": [
+        "العقيدة"
+      ],
+      "recommendedBy": [
+        "b"
+      ],
+      "editions": [],
+      "opinions": [],
+      "searched": "2026-12-14"
+    },
+    {
+      "id": "b11",
+      "n": 11,
+      "title": "عقيدة السلف وأصحاب الحديث",
+      "author": "أبو عثمان الصابوني",
+      "fanRaw": "العقيدة",
+      "fans": [
+        "العقيدة"
+      ],
+      "recommendedBy": [
+        "b"
+      ],
+      "editions": [],
+      "opinions": [],
+      "searched": "2026-12-14"
+    },
+    {
+      "id": "b12",
+      "n": 12,
+      "title": "تفسير القرآن العظيم",
+      "author": "ابن كثير",
+      "fanRaw": "التفسير",
+      "fans": [
+        "التفسير"
+      ],
+      "recommendedBy": [
+        "a"
+      ],
+      "editions": [
+        {
+          "id": "salama-tayba",
+          "label": "تحقيق السلامة، دار طيبة",
+          "editors": "السلامة",
+          "publisher": "دار طيبة",
+          "notes": [
+            "رُشّحت طبعتها الثانية خاصة."
+          ]
+        },
+        {
+          "id": "shaab",
+          "label": "طبعة دار الشعب",
+          "publisher": "دار الشعب",
+          "notes": [
+            "طُبعت عن النسخة الأزهرية، وتنقصها زيادات أضافها ابن كثير لاحقًا."
+          ]
+        },
+        {
+          "id": "awlad-shaykh",
+          "label": "طبعة مكتبة أولاد الشيخ (15 جزءًا)",
+          "publisher": "مكتبة أولاد الشيخ، مصر"
+        },
+        {
+          "id": "athar",
+          "label": "طبعة دار الآثار (7 مجلدات)",
+          "publisher": "دار الآثار"
+        },
+        {
+          "id": "banna",
+          "label": "تحقيق محمد إبراهيم البنا",
+          "editors": "محمد إبراهيم البنا"
+        },
+        {
+          "id": "huwaini-jawzi",
+          "label": "تحقيق الحويني، دار ابن الجوزي",
+          "editors": "الحويني",
+          "publisher": "دار ابن الجوزي"
+        },
+        {
+          "id": "mahdi",
+          "label": "تحقيق عبدالرزاق المهدي، دار الكتاب العربي",
+          "editors": "عبدالرزاق المهدي",
+          "publisher": "دار الكتاب العربي"
+        },
+        {
+          "id": "rayyan",
+          "label": "طبعة الريان",
+          "publisher": "مؤسسة الريان"
+        },
+        {
+          "id": "awlad-shaykh-new",
+          "label": "الطبعة الجديدة لمكتبة أولاد الشيخ",
+          "publisher": "مكتبة أولاد الشيخ"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "salama-tayba",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "تفسير ابن كثير..تحقيق السلامة , نشر دار طيبة.",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "shaab",
+          "stance": "recommend",
+          "who": "الشيخ عبدالكريم الخضير",
+          "source": "khudair-alukah",
+          "line": "لكن من أفضل الطبعات طبعة الشَّعب",
+          "url": "https://majles.alukah.net/archive/index.php/t-106338.html"
+        },
+        {
+          "edition": "awlad-shaykh",
+          "stance": "recommend",
+          "who": "الشيخ عبدالكريم الخضير",
+          "source": "khudair-alukah",
+          "line": "مكتبة أولاد الشيخ بمصر هذه طبعة جيدة",
+          "url": "https://majles.alukah.net/archive/index.php/t-106338.html"
+        },
+        {
+          "edition": "salama-tayba",
+          "stance": "recommend",
+          "who": "الشيخ عبدالكريم الخضير",
+          "source": "khudair-alukah",
+          "line": "وطبعة السَّلامة الطَّبعة الثَّانية أفضل من الأُولى",
+          "url": "https://majles.alukah.net/archive/index.php/t-106338.html"
+        },
+        {
+          "edition": "salama-tayba",
+          "stance": "recommend",
+          "who": "ابو عمر الطائفي",
+          "source": "ahl-hadith",
+          "post": 14,
+          "thread": "31616/3242",
+          "date": "09 - 07 - 07, 01:18 ص",
+          "line": "دار طيبة تحقيق سامي السلامة",
+          "url": "https://al-maktaba.org/book/31616/3242"
+        },
+        {
+          "edition": "salama-tayba",
+          "stance": "recommend",
+          "who": "أبو الحسن الأثري",
+          "source": "ahl-hadith",
+          "post": 453,
+          "thread": "31617/33362",
+          "date": "16 - 12 - 05, 11:56 م",
+          "line": "طبعة دار طيبة بتحقيق السلامة",
+          "url": "https://al-maktaba.org/book/31617/33362"
+        },
+        {
+          "edition": "salama-tayba",
+          "stance": "recommend",
+          "who": "أبو الفرج المنصوري",
+          "source": "ahl-hadith",
+          "post": 642,
+          "thread": "31617/36438",
+          "date": "11 - 01 - 07, 04:23 م",
+          "line": "طبعة طيبة",
+          "url": "https://al-maktaba.org/book/31617/36438"
+        },
+        {
+          "edition": "salama-tayba",
+          "stance": "recommend",
+          "who": "أبو رشيد",
+          "source": "ahl-hadith",
+          "post": 865,
+          "thread": "31617/38110",
+          "date": "22 - 06 - 07, 06:32 م",
+          "line": "وهي طبعة جيدة",
+          "url": "https://al-maktaba.org/book/31617/38110"
+        },
+        {
+          "edition": "athar",
+          "stance": "recommend",
+          "who": "فلاح حسن البغدادي",
+          "source": "ahl-hadith",
+          "post": 16,
+          "thread": "31616/3242",
+          "date": "08 - 04 - 10, 11:46 م",
+          "line": "دار الآثار",
+          "url": "https://al-maktaba.org/book/31616/3242"
+        },
+        {
+          "edition": "awlad-shaykh",
+          "stance": "recommend",
+          "who": "أبو المقداد",
+          "source": "ahl-hadith",
+          "post": 18,
+          "thread": "31616/6207",
+          "date": "19 - 08 - 08, 06:06 ص",
+          "line": "تخريجاتها طيبة",
+          "url": "https://al-maktaba.org/book/31616/6207"
+        },
+        {
+          "edition": "awlad-shaykh",
+          "stance": "recommend",
+          "who": "ابو سعد الحميّد",
+          "source": "ahl-hadith",
+          "post": 381,
+          "thread": "31617/32262",
+          "date": "03 - 09 - 05, 02:47 ص",
+          "line": "هي أفضل طبعة",
+          "url": "https://al-maktaba.org/book/31617/32262"
+        },
+        {
+          "edition": "awlad-shaykh",
+          "stance": "recommend",
+          "who": "أبوعبدالرحمن الدرعمي",
+          "source": "ahl-hadith",
+          "post": 379,
+          "thread": "31617/32262",
+          "date": "02 - 09 - 05, 09:46 م",
+          "line": "طبعة أراها جيدة",
+          "url": "https://al-maktaba.org/book/31617/32262"
+        },
+        {
+          "edition": "awlad-shaykh",
+          "stance": "recommend",
+          "who": "أبو جنة الأثري",
+          "source": "ahl-hadith",
+          "post": 760,
+          "thread": "31617/37288",
+          "date": "28 - 03 - 07, 10:56 م",
+          "line": "أفضل الطبعات إلى الآن",
+          "url": "https://al-maktaba.org/book/31617/37288"
+        },
+        {
+          "edition": "awlad-shaykh",
+          "stance": "recommend",
+          "who": "أبو رشيد",
+          "source": "ahl-hadith",
+          "post": 865,
+          "thread": "31617/38110",
+          "date": "22 - 06 - 07, 06:32 م",
+          "line": "إن وجدت الأولى فعليك بها",
+          "url": "https://al-maktaba.org/book/31617/38110"
+        },
+        {
+          "edition": "awlad-shaykh",
+          "stance": "recommend",
+          "who": "متأمل",
+          "source": "ahl-hadith",
+          "post": 190,
+          "thread": "31617/28429",
+          "date": "13 - 02 - 04, 02:57 م",
+          "line": "ثم طبعة اولاد الشيخ",
+          "url": "https://al-maktaba.org/book/31617/28429"
+        },
+        {
+          "edition": "awlad-shaykh",
+          "stance": "recommend",
+          "who": "أحمد اليوسف",
+          "source": "ahl-hadith",
+          "post": 530,
+          "thread": "31617/34768",
+          "date": "20 - 03 - 06, 12:07 ص",
+          "line": "تعتبر أفضل الطبعات",
+          "url": "https://al-maktaba.org/book/31617/34768"
+        },
+        {
+          "edition": "awlad-shaykh",
+          "stance": "recommend",
+          "who": "أحمد بن العبد",
+          "source": "ahl-hadith",
+          "post": 1336,
+          "thread": "31617/44499",
+          "date": "07 - 01 - 10, 02:03 ص",
+          "line": "والقديمة أفضل",
+          "url": "https://al-maktaba.org/book/31617/44499"
+        },
+        {
+          "edition": "banna",
+          "stance": "recommend",
+          "who": "ابو بكر المرعى",
+          "source": "ahl-hadith",
+          "post": 450,
+          "thread": "31617/33362",
+          "date": "15 - 12 - 05, 07:54 م",
+          "line": "محمد ابراهيم البنا",
+          "url": "https://al-maktaba.org/book/31617/33362"
+        },
+        {
+          "edition": "huwaini-jawzi",
+          "stance": "recommend",
+          "who": "الشيخ د. خالد بن عثمان السبت",
+          "source": "ahl-hadith",
+          "post": 491,
+          "thread": "31617/34401",
+          "date": "21 - 02 - 06, 06:16 م",
+          "line": "أثنى عليها الشيخ",
+          "url": "https://al-maktaba.org/book/31617/34401"
+        },
+        {
+          "edition": "mahdi",
+          "stance": "recommend",
+          "who": "متأمل",
+          "source": "ahl-hadith",
+          "post": 190,
+          "thread": "31617/28429",
+          "date": "13 - 02 - 04, 02:57 م",
+          "line": "عبد الرزاق المهدى",
+          "url": "https://al-maktaba.org/book/31617/28429"
+        },
+        {
+          "edition": "rayyan",
+          "stance": "recommend",
+          "who": "محمد بن يحيى",
+          "source": "ahl-hadith",
+          "post": 817,
+          "thread": "31617/37699",
+          "date": "14 - 10 - 09, 01:07 ص",
+          "line": "طبعة الريان",
+          "url": "https://al-maktaba.org/book/31617/37699"
+        },
+        {
+          "edition": "awlad-shaykh-new",
+          "stance": "recommend",
+          "who": "محمد العطواني",
+          "source": "ahl-hadith",
+          "post": 1326,
+          "thread": "31617/44499",
+          "date": "05 - 11 - 09, 07:41 ص",
+          "line": "هي طبعة جيدة وقيمة",
+          "url": "https://al-maktaba.org/book/31617/44499"
+        },
+        {
+          "edition": "awlad-shaykh-new",
+          "stance": "recommend",
+          "who": "السيد المنصورى",
+          "source": "ahl-hadith",
+          "post": 1327,
+          "thread": "31617/44499",
+          "date": "06 - 11 - 09, 08:15 م",
+          "line": "هى طبعه جيده",
+          "url": "https://al-maktaba.org/book/31617/44499"
+        },
+        {
+          "edition": "awlad-shaykh-new",
+          "stance": "criticize",
+          "who": "أحمد بن العبد",
+          "source": "ahl-hadith",
+          "post": 1336,
+          "thread": "31617/44499",
+          "date": "07 - 01 - 10, 02:03 ص",
+          "line": "كفى بهذه الطبعة إجحافا",
+          "url": "https://al-maktaba.org/book/31617/44499"
+        },
+        {
+          "edition": "awlad-shaykh-new",
+          "stance": "criticize",
+          "who": "القرشي",
+          "source": "ahl-hadith",
+          "post": 1337,
+          "thread": "31617/44499",
+          "date": "28 - 04 - 10, 11:20 م",
+          "line": "هذه الطبعة غير متقنة",
+          "url": "https://al-maktaba.org/book/31617/44499"
+        }
+      ],
+      "researched": "2026-12-13"
+    },
+    {
+      "id": "b13",
+      "n": 13,
+      "title": "تيسير العلي القدير لاختصار تفسير ابن كثير",
+      "author": "محمد نسيب الرفاعي (المختصر)",
+      "fanRaw": "التفسير",
+      "fans": [
+        "التفسير"
+      ],
+      "recommendedBy": [
+        "c"
+      ],
+      "editions": [
+        {
+          "id": "maarif",
+          "label": "طبعة مكتبة المعارف (4 مجلدات)",
+          "publisher": "مكتبة المعارف"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "maarif",
+          "stance": "recommend",
+          "who": "أبو عبدالله الفوزان",
+          "source": "saaid-fawzan-350",
+          "line": "تيسير العلي القدير للرفاعي ( ط. مكتبة المعارف 4ج )",
+          "url": "https://saaid.org/book/14/5814.doc"
+        }
+      ],
+      "researched": "2026-12-14"
+    },
+    {
+      "id": "b14",
+      "n": 14,
+      "title": "تفسير الجلالين",
+      "author": "جلال الدين المحلي وجلال الدين السيوطي",
+      "fanRaw": "التفسير",
+      "fans": [
+        "التفسير"
+      ],
+      "recommendedBy": [
+        "c"
+      ],
+      "editions": [
+        {
+          "id": "salam",
+          "label": "طبعة دار السلام",
+          "publisher": "دار السلام"
+        },
+        {
+          "id": "shakir-maarif",
+          "label": "تحقيق أحمد شاكر، مطبعة المعارف بمصر (مجلدان)",
+          "editors": "أحمد شاكر",
+          "publisher": "مطبعة المعارف، مصر"
+        },
+        {
+          "id": "mubarakfuri",
+          "label": "طبعة الصفي المباركفوري",
+          "editors": "الصفي المباركفوري"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "salam",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "تفسير الجلالين.. طبعة دار السلام .",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "shakir-maarif",
+          "stance": "recommend",
+          "who": "الشيخ عبدالكريم الخضير",
+          "source": "khudair-alukah",
+          "line": "هذه أفضل الطبعات عندي لمن وجدها",
+          "url": "https://majles.alukah.net/archive/index.php/t-106338.html"
+        },
+        {
+          "edition": "mubarakfuri",
+          "stance": "recommend",
+          "who": "الشيخ عبدالكريم الخضير",
+          "source": "khudair-alukah",
+          "line": "ولعل من أفضل الطبعات الجديدة طبعة الصفي المباركفوري",
+          "url": "https://majles.alukah.net/archive/index.php/t-106338.html"
+        }
+      ],
+      "researched": "2026-12-13"
+    },
+    {
+      "id": "b15",
+      "n": 15,
+      "title": "بلوغ المرام من أدلة الأحكام",
+      "author": "ابن حجر العسقلاني",
+      "fanRaw": "الحديث",
+      "fans": [
+        "الحديث"
+      ],
+      "recommendedBy": [
+        "a",
+        "c"
+      ],
+      "editions": [
+        {
+          "id": "zuhairi",
+          "label": "تحقيق سمير الزهيري",
+          "editors": "سمير الزهيري"
+        },
+        {
+          "id": "awadallah",
+          "label": "تحقيق طارق عوض الله",
+          "editors": "طارق عوض الله"
+        },
+        {
+          "id": "faqi",
+          "label": "طبعة الشيخ حامد الفقي",
+          "editors": "حامد الفقي"
+        },
+        {
+          "id": "binbaz-imtiyaz",
+          "label": "حاشية الشيخ ابن باز على البلوغ، الطبعة الثانية، دار الامتياز",
+          "publisher": "دار الامتياز"
+        },
+        {
+          "id": "sababiti",
+          "label": "تحقيق عصام الدين السبابطي، دار الحديث بالقاهرة",
+          "editors": "عصام الدين السبابطي",
+          "publisher": "دار الحديث"
+        },
+        {
+          "id": "kutbi",
+          "label": "طبعة الشيخ محمد أمين الكتبي",
+          "editors": "محمد أمين الكتبي"
+        },
+        {
+          "id": "radwan",
+          "label": "طبعة رضوان محمد رضوان",
+          "editors": "رضوان محمد رضوان"
+        },
+        {
+          "id": "hizam",
+          "label": "تحقيق محمد بن حزام، مكتبة ابن تيمية باليمن",
+          "editors": "محمد بن حزام",
+          "publisher": "مكتبة ابن تيمية"
+        },
+        {
+          "id": "halabi",
+          "label": "طبعة مصطفى البابي الحلبي بمصر",
+          "publisher": "مصطفى البابي الحلبي"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "zuhairi",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "بلوغ المرام لابن حجر .. (تحقيق سمير الزهيري ) أو (طارق عوض الله ).",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "awadallah",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "بلوغ المرام لابن حجر .. (تحقيق سمير الزهيري ) أو (طارق عوض الله ).",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "faqi",
+          "stance": "recommend",
+          "who": "صغير المحدثين",
+          "source": "ahl-hadith",
+          "post": 127,
+          "thread": "31617/27305",
+          "date": "29 - 12 - 04, 09:30 م",
+          "line": "وأفضل الطبعات طبعة الفقي",
+          "url": "https://al-maktaba.org/book/31617/27305"
+        },
+        {
+          "edition": "faqi",
+          "stance": "recommend",
+          "who": "الشيخ عبد العزيز السعيد",
+          "source": "ahl-hadith",
+          "post": 127,
+          "thread": "31617/27305",
+          "date": "29 - 12 - 04, 09:30 م",
+          "line": "فقال عيك بنسخة الفقي",
+          "url": "https://al-maktaba.org/book/31617/27305"
+        },
+        {
+          "edition": "faqi",
+          "stance": "recommend",
+          "who": "محمد زياد التكلة",
+          "source": "ahl-hadith",
+          "post": 129,
+          "thread": "31617/27305",
+          "date": "30 - 12 - 04, 05:07 م",
+          "line": "وأتقنها -حتى الآن- طبعة الفقي",
+          "url": "https://al-maktaba.org/book/31617/27305"
+        },
+        {
+          "edition": "faqi",
+          "stance": "recommend",
+          "who": "أبو يوسف العامري",
+          "source": "ahl-hadith",
+          "post": 542,
+          "thread": "31617/34793",
+          "date": "30 - 03 - 06, 03:59 ص",
+          "line": "وهي جيدة في الاجمال",
+          "url": "https://al-maktaba.org/book/31617/34793"
+        },
+        {
+          "edition": "binbaz-imtiyaz",
+          "stance": "recommend",
+          "who": "محمد زياد التكلة",
+          "source": "ahl-hadith",
+          "post": 129,
+          "thread": "31617/27305",
+          "date": "30 - 12 - 04, 05:07 م",
+          "line": "ولعلها أصح الطبعات",
+          "url": "https://al-maktaba.org/book/31617/27305"
+        },
+        {
+          "edition": "zuhairi",
+          "stance": "recommend",
+          "who": "الشيخ عبدالكريم الخضير",
+          "source": "ahl-hadith",
+          "post": 132,
+          "thread": "31617/27305",
+          "date": "27 - 01 - 05, 09:41 ص",
+          "line": "طبعة الزهيري",
+          "url": "https://al-maktaba.org/book/31617/27305"
+        },
+        {
+          "edition": "zuhairi",
+          "stance": "recommend",
+          "who": "الشيخ سليمان العيسى",
+          "source": "ahl-hadith",
+          "post": 218,
+          "thread": "31617/28433",
+          "date": "15 - 02 - 04, 06:16 ص",
+          "line": "يثني كثيراً على نسخة الشيخ سمير الزهيري",
+          "url": "https://al-maktaba.org/book/31617/28433"
+        },
+        {
+          "edition": "zuhairi",
+          "stance": "recommend",
+          "who": "ابن عبد البر",
+          "source": "ahl-hadith",
+          "post": 218,
+          "thread": "31617/28433",
+          "date": "15 - 02 - 04, 06:16 ص",
+          "line": "وهي جيدة في الحقيقة",
+          "url": "https://al-maktaba.org/book/31617/28433"
+        },
+        {
+          "edition": "zuhairi",
+          "stance": "recommend",
+          "who": "حسن بن موسى",
+          "source": "ahl-hadith",
+          "post": 534,
+          "thread": "31617/34793",
+          "date": "21 - 03 - 06, 10:50 م",
+          "line": "من أجود الطبعات",
+          "url": "https://al-maktaba.org/book/31617/34793"
+        },
+        {
+          "edition": "zuhairi",
+          "stance": "criticize",
+          "who": "رمضان عوف",
+          "source": "ahl-hadith",
+          "post": 221,
+          "thread": "31617/28433",
+          "date": "13 - 07 - 05, 12:00 ص",
+          "line": "فلي عليه ملاحظات",
+          "url": "https://al-maktaba.org/book/31617/28433"
+        },
+        {
+          "edition": "awadallah",
+          "stance": "recommend",
+          "who": "الشيخ عبدالكريم الخضير",
+          "source": "ahl-hadith",
+          "post": 228,
+          "thread": "31617/28433",
+          "date": "24 - 12 - 09, 09:34 ص",
+          "line": "طبعة الشيخ طارق عوض الله أو على سمير الزهيري",
+          "url": "https://al-maktaba.org/book/31617/28433"
+        },
+        {
+          "edition": "awadallah",
+          "stance": "recommend",
+          "who": "نياف",
+          "source": "ahl-hadith",
+          "post": 222,
+          "thread": "31617/28433",
+          "date": "13 - 07 - 05, 12:39 ص",
+          "line": "طبعة الشيخ الفاضل طارق عوض الله",
+          "url": "https://al-maktaba.org/book/31617/28433"
+        },
+        {
+          "edition": "awadallah",
+          "stance": "recommend",
+          "who": "أبو الحسن الأثري",
+          "source": "ahl-hadith",
+          "post": 535,
+          "thread": "31617/34793",
+          "date": "21 - 03 - 06, 11:31 م",
+          "line": "طبعة طارق عوض الله",
+          "url": "https://al-maktaba.org/book/31617/34793"
+        },
+        {
+          "edition": "awadallah",
+          "stance": "recommend",
+          "who": "محمد الرابع بن عمر بن موسى",
+          "source": "ahl-hadith",
+          "post": 688,
+          "thread": "31617/36882",
+          "date": "18 - 02 - 07, 08:12 م",
+          "line": "نسخة الشيخ طارق عوض الله أحسن",
+          "url": "https://al-maktaba.org/book/31617/36882"
+        },
+        {
+          "edition": "sababiti",
+          "stance": "recommend",
+          "who": "أبو أحمد اليماني",
+          "source": "ahl-hadith",
+          "post": 213,
+          "thread": "31617/28433",
+          "date": "13 - 02 - 04, 04:40 ص",
+          "line": "عصام الدين سيد السبابطي",
+          "url": "https://al-maktaba.org/book/31617/28433"
+        },
+        {
+          "edition": "sababiti",
+          "stance": "criticize",
+          "who": "الأجهوري",
+          "source": "ahl-hadith",
+          "post": 214,
+          "thread": "31617/28433",
+          "date": "13 - 02 - 04, 11:37 ص",
+          "line": "أسوأ طبعة",
+          "url": "https://al-maktaba.org/book/31617/28433"
+        },
+        {
+          "edition": "kutbi",
+          "stance": "recommend",
+          "who": "أحمد الغويري",
+          "source": "ahl-hadith",
+          "post": 133,
+          "thread": "31617/27305",
+          "date": "21 - 05 - 05, 01:59 ص",
+          "line": "محمد أمين الكتبي",
+          "url": "https://al-maktaba.org/book/31617/27305"
+        },
+        {
+          "edition": "radwan",
+          "stance": "recommend",
+          "who": "أحمد الغويري",
+          "source": "ahl-hadith",
+          "post": 133,
+          "thread": "31617/27305",
+          "date": "21 - 05 - 05, 01:59 ص",
+          "line": "طبعة رضوان محمد رضوان",
+          "url": "https://al-maktaba.org/book/31617/27305"
+        },
+        {
+          "edition": "hizam",
+          "stance": "recommend",
+          "who": "تركي مسفر",
+          "source": "ahl-hadith",
+          "post": 225,
+          "thread": "31617/28433",
+          "date": "13 - 08 - 08, 03:51 م",
+          "line": "وهي الأفضل من حيث التحقيق",
+          "url": "https://al-maktaba.org/book/31617/28433"
+        },
+        {
+          "edition": "halabi",
+          "stance": "recommend",
+          "who": "محمد بن القاضي",
+          "source": "ahl-hadith",
+          "post": 506,
+          "thread": "31617/34719",
+          "date": "17 - 03 - 06, 02:44 ص",
+          "line": "مصطفى البابي الحلبي",
+          "url": "https://al-maktaba.org/book/31617/34719"
+        },
+        {
+          "edition": "zuhairi",
+          "stance": "recommend",
+          "who": "أبو عبدالله الفوزان",
+          "source": "saaid-fawzan-350",
+          "line": "بلوغ المرام ( ط الزهيري )",
+          "url": "https://saaid.org/book/14/5814.doc"
+        },
+        {
+          "edition": "awadallah",
+          "stance": "recommend",
+          "who": "أبو عبدالله الفوزان",
+          "source": "saaid-fawzan-350",
+          "line": "أو(ط.طرق عوض الله)",
+          "url": "https://saaid.org/book/14/5814.doc"
+        }
+      ],
+      "researched": "2026-12-14",
+      "matn": true
+    },
+    {
+      "id": "b16",
+      "n": 16,
+      "title": "عمدة الأحكام",
+      "author": "عبد الغني المقدسي",
+      "fanRaw": "الحديث",
+      "fans": [
+        "الحديث"
+      ],
+      "recommendedBy": [
+        "c"
+      ],
+      "editions": [
+        {
+          "id": "faryabi-tayba",
+          "label": "تحقيق نظر الفاريابي، دار طيبة",
+          "editors": "نظر الفاريابي",
+          "publisher": "دار طيبة"
+        },
+        {
+          "id": "zuhairi",
+          "label": "تحقيق سمير الزهيري",
+          "editors": "سمير الزهيري"
+        },
+        {
+          "id": "arnaut",
+          "label": "تحقيق محمود الأرناؤوط",
+          "editors": "محمود الأرناؤوط"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "faryabi-tayba",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "عمدة الأحكام للمقدسي..( تحقيق نظر الفاريابي .نشر دار طيبة)أو(تحقيق سمير الزهيري).",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "zuhairi",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "عمدة الأحكام للمقدسي..( تحقيق نظر الفاريابي .نشر دار طيبة)أو(تحقيق سمير الزهيري).",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "faryabi-tayba",
+          "stance": "recommend",
+          "who": "عبدالله المزروع",
+          "source": "ahl-hadith",
+          "post": 485,
+          "thread": "31617/34289",
+          "date": "15 - 02 - 06, 11:38 م",
+          "line": "وقد تميزت هذه الطبعة",
+          "url": "https://al-maktaba.org/book/31617/34289"
+        },
+        {
+          "edition": "arnaut",
+          "stance": "recommend",
+          "who": "أبو عبدالله الفوزان",
+          "source": "saaid-fawzan-350",
+          "line": "عمدة الأحكام ( ط الأرناؤوط )",
+          "url": "https://saaid.org/book/14/5814.doc"
+        }
+      ],
+      "researched": "2026-12-14",
+      "matn": true
+    },
+    {
+      "id": "b17",
+      "n": 17,
+      "title": "منتقى الأخبار",
+      "author": "مجد الدين ابن تيمية",
+      "fanRaw": "الحديث",
+      "fans": [
+        "الحديث"
+      ],
+      "recommendedBy": [
+        "c"
+      ],
+      "editions": [
+        {
+          "id": "hallaq",
+          "label": "تحقيق محمد صبحي حلاق",
+          "editors": "محمد صبحي حلاق"
+        },
+        {
+          "id": "awadallah",
+          "label": "تحقيق طارق عوض الله",
+          "editors": "طارق عوض الله"
+        },
+        {
+          "id": "faqi",
+          "label": "طبعة الشيخ حامد الفقي",
+          "editors": "حامد الفقي"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "hallaq",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "المنتقى لمجد ابن تيمية .. ( تحقيق محمد صبحي حلاق ) أو (طارق عوض الله ) .",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "awadallah",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "المنتقى لمجد ابن تيمية .. ( تحقيق محمد صبحي حلاق ) أو (طارق عوض الله ) .",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "faqi",
+          "stance": "recommend",
+          "who": "الشيخ عبدالكريم الخضير",
+          "source": "khudair-alukah",
+          "line": "أفضل طبعة لكتاب المُنتقى للمجد طبعة الشيخ حامد الفقي نفيسة",
+          "url": "https://majles.alukah.net/archive/index.php/t-106338.html"
+        },
+        {
+          "edition": "awadallah",
+          "stance": "recommend",
+          "who": "الشيخ عبدالكريم الخضير",
+          "source": "khudair-alukah",
+          "line": "وطبعة الشيخ طارق عوض الله أيضاً مُعتناً بها",
+          "url": "https://majles.alukah.net/archive/index.php/t-106338.html"
+        },
+        {
+          "edition": "hallaq",
+          "stance": "mention",
+          "who": "الشيخ عبدالكريم الخضير",
+          "source": "khudair-alukah",
+          "line": "وطبع الكتاب أيضاً بتحقيق الشيخ صبحي حسن حلاق",
+          "url": "https://majles.alukah.net/archive/index.php/t-106338.html"
+        }
+      ],
+      "researched": "2026-12-13"
+    },
+    {
+      "id": "b18",
+      "n": 18,
+      "title": "المنظومة البيقونية",
+      "author": "عمر بن محمد البيقوني",
+      "fanRaw": "مصطلح الحديث",
+      "fans": [
+        "مصطلح الحديث"
+      ],
+      "recommendedBy": [
+        "a"
+      ],
+      "editions": [],
+      "opinions": [],
+      "matn": true,
+      "searched": "2026-12-14"
+    },
+    {
+      "id": "b19",
+      "n": 19,
+      "title": "نخبة الفكر",
+      "author": "ابن حجر العسقلاني",
+      "fanRaw": "مصطلح الحديث",
+      "fans": [
+        "مصطلح الحديث"
+      ],
+      "recommendedBy": [
+        "c"
+      ],
+      "editions": [],
+      "opinions": [],
+      "matn": true,
+      "searched": "2026-12-14"
+    },
+    {
+      "id": "b20",
+      "n": 20,
+      "title": "الورقات",
+      "author": "إمام الحرمين الجويني",
+      "fanRaw": "أصول الفقه",
+      "fans": [
+        "أصول الفقه"
+      ],
+      "recommendedBy": [
+        "a",
+        "c"
+      ],
+      "editions": [
+        {
+          "id": "fawzan",
+          "label": "المتن المحقق مع شرح الشيخ عبدالله الفوزان",
+          "editors": "عبدالله الفوزان"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "fawzan",
+          "stance": "recommend",
+          "who": "ابو سعد الحميّد",
+          "source": "ahl-hadith",
+          "post": 370,
+          "thread": "31617/32201",
+          "date": "25 - 08 - 05, 08:25 ص",
+          "line": "هي في الحقيقة جيدة",
+          "url": "https://al-maktaba.org/book/31617/32201"
+        }
+      ],
+      "researched": "2026-12-13",
+      "matn": true
+    },
+    {
+      "id": "b21",
+      "n": 21,
+      "title": "روضة الناظر وجنة المناظر",
+      "author": "ابن قدامة",
+      "fanRaw": "أصول الفقه",
+      "fans": [
+        "أصول الفقه"
+      ],
+      "recommendedBy": [
+        "c"
+      ],
+      "editions": [
+        {
+          "id": "namla",
+          "label": "تحقيق عبدالكريم النملة",
+          "editors": "عبدالكريم النملة"
+        },
+        {
+          "id": "shaaban",
+          "label": "طبعة الشيخ شعبان إسماعيل",
+          "editors": "شعبان إسماعيل"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "namla",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "روضة الناظر لابن قدامة .. تحقيق عبدالكريم النملة.",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "namla",
+          "stance": "recommend",
+          "who": "محمد بن بكر",
+          "source": "ahl-hadith",
+          "post": 41,
+          "thread": "31616/54369",
+          "date": "15 - 08 - 07, 05:25 م",
+          "line": "تحقيق الكدتور النتملة",
+          "url": "https://al-maktaba.org/book/31616/54369"
+        },
+        {
+          "edition": "namla",
+          "stance": "recommend",
+          "who": "أبو المقداد",
+          "source": "ahl-hadith",
+          "post": 925,
+          "thread": "31617/38543",
+          "date": "14 - 08 - 07, 10:19 ص",
+          "line": "طبعة الشيخ الدكتور عبد الكريم النملة",
+          "url": "https://al-maktaba.org/book/31617/38543"
+        },
+        {
+          "edition": "namla",
+          "stance": "recommend",
+          "who": "ابو نوح",
+          "source": "ahl-hadith",
+          "post": 1283,
+          "thread": "31617/43503",
+          "date": "04 - 06 - 09, 11:57 م",
+          "line": "ط النمة",
+          "url": "https://al-maktaba.org/book/31617/43503"
+        },
+        {
+          "edition": "shaaban",
+          "stance": "recommend",
+          "who": "أبو المقداد",
+          "source": "ahl-hadith",
+          "post": 925,
+          "thread": "31617/38543",
+          "date": "14 - 08 - 07, 10:19 ص",
+          "line": "طبعة الشيخ شعبان إسماعيل",
+          "url": "https://al-maktaba.org/book/31617/38543"
+        },
+        {
+          "edition": "namla",
+          "stance": "recommend",
+          "who": "أبو عبدالله الفوزان",
+          "source": "saaid-fawzan-350",
+          "line": "روضة الناظر لابن قدامة ( ط النملة 3ج )",
+          "url": "https://saaid.org/book/14/5814.doc"
+        }
+      ],
+      "researched": "2026-12-14"
+    },
+    {
+      "id": "b22",
+      "n": 22,
+      "title": "زاد المستقنع",
+      "author": "موسى الحجاوي",
+      "fanRaw": "الفقه الحنبلي",
+      "fans": [
+        "الفقه الحنبلي"
+      ],
+      "recommendedBy": [
+        "a",
+        "b"
+      ],
+      "editions": [
+        {
+          "id": "askar-watan",
+          "label": "تحقيق عبدالرحمن العسكر، دار الوطن",
+          "editors": "عبدالرحمن العسكر",
+          "publisher": "دار الوطن"
+        },
+        {
+          "id": "habdan",
+          "label": "تحقيق محمد الهبدان",
+          "editors": "محمد الهبدان"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "askar-watan",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "الزاد المستقنع للحجاوي ..( تحقيق عبدالرحمن العسكر , نشر دار الوطن)أو (تحقيق محمد الهبدان).",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "habdan",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "الزاد المستقنع للحجاوي ..( تحقيق عبدالرحمن العسكر , نشر دار الوطن)أو (تحقيق محمد الهبدان).",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "habdan",
+          "stance": "recommend",
+          "who": "حامد الحنبلي",
+          "source": "ahl-hadith",
+          "post": 178,
+          "thread": "31617/28395",
+          "date": "02 - 02 - 04, 06:46 ص",
+          "line": "طبعة دار ابن خزيمة",
+          "url": "https://al-maktaba.org/book/31617/28395"
+        },
+        {
+          "edition": "habdan",
+          "stance": "recommend",
+          "who": "هلال بن بلال",
+          "source": "ahl-hadith",
+          "post": 180,
+          "thread": "31617/28395",
+          "date": "02 - 02 - 04, 09:18 ص",
+          "line": "بتحقيق الشيخ محمد الهبدان",
+          "url": "https://al-maktaba.org/book/31617/28395"
+        },
+        {
+          "edition": "askar-watan",
+          "stance": "recommend",
+          "who": "عبد البصير",
+          "source": "ahl-hadith",
+          "post": 714,
+          "thread": "31617/37124",
+          "date": "09 - 03 - 07, 09:09 م",
+          "line": "طبعة العسكر الثانية",
+          "url": "https://al-maktaba.org/book/31617/37124"
+        }
+      ],
+      "researched": "2026-12-13",
+      "matn": true
+    },
+    {
+      "id": "b23",
+      "n": 23,
+      "title": "أخصر المختصرات",
+      "author": "ابن بلبان",
+      "fanRaw": "الفقه الحنبلي",
+      "fans": [
+        "الفقه الحنبلي"
+      ],
+      "recommendedBy": [
+        "b"
+      ],
+      "editions": [
+        {
+          "id": "ajmi",
+          "label": "تحقيق محمد العجمي",
+          "editors": "محمد العجمي"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "ajmi",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "أخصر المختصرات لابن بلبان .. تحقيق محمد العجمي .",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "ajmi",
+          "stance": "recommend",
+          "who": "ابن البجلي",
+          "source": "ahl-hadith",
+          "post": 1323,
+          "thread": "31617/44469",
+          "date": "02 - 11 - 09, 10:42 ص",
+          "line": "محمد ناصر العجمي",
+          "url": "https://al-maktaba.org/book/31617/44469"
+        },
+        {
+          "edition": "ajmi",
+          "stance": "recommend",
+          "who": "أبو يوسف السلفى",
+          "source": "ahl-hadith",
+          "post": 1324,
+          "thread": "31617/44469",
+          "date": "02 - 11 - 09, 01:40 م",
+          "line": "نعم صدقت",
+          "url": "https://al-maktaba.org/book/31617/44469"
+        },
+        {
+          "edition": "ajmi",
+          "stance": "recommend",
+          "who": "أبو عبدالله الفوزان",
+          "source": "saaid-fawzan-350",
+          "line": "أخصر المختصرات لابن بلبان (ط العجمي)",
+          "url": "https://saaid.org/book/14/5814.doc"
+        }
+      ],
+      "researched": "2026-12-14",
+      "matn": true
+    },
+    {
+      "id": "b24",
+      "n": 24,
+      "title": "دليل الطالب لنيل المطالب",
+      "author": "مرعي الكرمي",
+      "fanRaw": "الفقه الحنبلي",
+      "fans": [
+        "الفقه الحنبلي"
+      ],
+      "recommendedBy": [
+        "b"
+      ],
+      "editions": [
+        {
+          "id": "faryabi",
+          "label": "طبعة الشيخ نظر الفاريابي",
+          "editors": "نظر الفاريابي"
+        },
+        {
+          "id": "eid",
+          "label": "طبعة الشيخ سلطان العيد",
+          "editors": "سلطان العيد"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "eid",
+          "stance": "recommend",
+          "who": "أبو فهر السلفي",
+          "source": "ahl-hadith",
+          "post": 409,
+          "thread": "31617/33278",
+          "date": "11 - 12 - 05, 04:57 م",
+          "line": "طبعة العيد أفضل",
+          "url": "https://al-maktaba.org/book/31617/33278"
+        },
+        {
+          "edition": "faryabi",
+          "stance": "recommend",
+          "who": "حامد الحنبلي",
+          "source": "ahl-hadith",
+          "post": 411,
+          "thread": "31617/33278",
+          "date": "11 - 12 - 05, 11:52 م",
+          "line": "طبعة الشيخ نظر الفريابي أفضل",
+          "url": "https://al-maktaba.org/book/31617/33278"
+        },
+        {
+          "edition": "faryabi",
+          "stance": "recommend",
+          "who": "الحنبلي السلفي",
+          "source": "ahl-hadith",
+          "post": 413,
+          "thread": "31617/33278",
+          "date": "12 - 12 - 05, 01:30 ص",
+          "line": "طبعة الفريابي أحسن",
+          "url": "https://al-maktaba.org/book/31617/33278"
+        },
+        {
+          "edition": "faryabi",
+          "stance": "recommend",
+          "who": "أبو عبدالله الفوزان",
+          "source": "saaid-fawzan-350",
+          "line": "دليل الطالب ( ط الفريابي )",
+          "url": "https://saaid.org/book/14/5814.doc"
+        }
+      ],
+      "researched": "2026-12-14",
+      "matn": true
+    },
+    {
+      "id": "b25",
+      "n": 25,
+      "title": "عمدة الفقه",
+      "author": "ابن قدامة",
+      "fanRaw": "الفقه الحنبلي",
+      "fans": [
+        "الفقه الحنبلي"
+      ],
+      "recommendedBy": [
+        "c"
+      ],
+      "editions": [
+        {
+          "id": "bassam",
+          "label": "الطبعة التي عليها حاشية البسام"
+        },
+        {
+          "id": "muallimi",
+          "label": "طبعة المعلمي",
+          "editors": "المعلمي"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "bassam",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "العمدة لابن قدامة .. الطبعة التي عليها حاشية البسام .",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "bassam",
+          "stance": "recommend",
+          "who": "أبو عبدالله الفوزان",
+          "source": "saaid-fawzan-350",
+          "line": "عمدة الفقه لابن قدامة ( ط البسام )",
+          "url": "https://saaid.org/book/14/5814.doc"
+        },
+        {
+          "edition": "muallimi",
+          "stance": "recommend",
+          "who": "أبو عبدالله الفوزان",
+          "source": "saaid-fawzan-350",
+          "line": "إن حصلت على (ط. المعلمي) فحسن",
+          "url": "https://saaid.org/book/14/5814.doc"
+        }
+      ],
+      "researched": "2026-12-14",
+      "matn": true
+    },
+    {
+      "id": "b26",
+      "n": 26,
+      "title": "الكافي في فقه الإمام أحمد",
+      "author": "ابن قدامة",
+      "fanRaw": "الفقه الحنبلي",
+      "fans": [
+        "الفقه الحنبلي"
+      ],
+      "recommendedBy": [
+        "b"
+      ],
+      "editions": [
+        {
+          "id": "turki",
+          "label": "تحقيق التركي",
+          "editors": "التركي"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "turki",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "الكافي لابن قدامة .. تحقيق التركي.",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        }
+      ],
+      "researched": "2026-12-13"
+    },
+    {
+      "id": "b27",
+      "n": 27,
+      "title": "المغني",
+      "author": "ابن قدامة",
+      "fanRaw": "الفقه الحنبلي",
+      "fans": [
+        "الفقه الحنبلي"
+      ],
+      "recommendedBy": [
+        "b"
+      ],
+      "editions": [
+        {
+          "id": "turki-helw",
+          "label": "تحقيق التركي والحلو، دار عالم الكتب",
+          "editors": "التركي والحلو",
+          "publisher": "دار عالم الكتب"
+        },
+        {
+          "id": "manar-fikr",
+          "label": "طبعة دار الفكر القديمة، المصوّرة عن طبعة محمد رشيد رضا",
+          "publisher": "دار الفكر"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "turki-helw",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "المغني لابن قدامة .. تحقيق التركي والحلو , نشر دار عالم الكتب .",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "turki-helw",
+          "stance": "recommend",
+          "who": "حامد الحنبلي",
+          "source": "ahl-hadith",
+          "post": 146,
+          "thread": "31617/27733",
+          "date": "12 - 08 - 03, 09:47 م",
+          "line": "أفضل طبعات المغني طبعة هجر",
+          "url": "https://al-maktaba.org/book/31617/27733"
+        },
+        {
+          "edition": "manar-fikr",
+          "stance": "recommend",
+          "who": "حامد الحنبلي",
+          "source": "ahl-hadith",
+          "post": 146,
+          "thread": "31617/27733",
+          "date": "12 - 08 - 03, 09:47 م",
+          "line": "تليها طبعة دار الفكر الطبعة القديمة",
+          "url": "https://al-maktaba.org/book/31617/27733"
+        },
+        {
+          "edition": "turki-helw",
+          "stance": "recommend",
+          "who": "مجدي فياض",
+          "source": "ahl-hadith",
+          "post": 767,
+          "thread": "31617/37404",
+          "date": "28 - 03 - 07, 07:47 ص",
+          "line": "طبعة نفيسة متقنة",
+          "url": "https://al-maktaba.org/book/31617/37404"
+        },
+        {
+          "edition": "turki-helw",
+          "stance": "recommend",
+          "who": "محمد السلفي المكي",
+          "source": "ahl-hadith",
+          "post": 1141,
+          "thread": "31617/40907",
+          "date": "29 - 05 - 08, 11:42 م",
+          "line": "بتحقيق الشيخ التركي والشيخ الحلو",
+          "url": "https://al-maktaba.org/book/31617/40907"
+        },
+        {
+          "edition": "turki-helw",
+          "stance": "recommend",
+          "who": "أبو يوسف النجدي",
+          "source": "ahl-hadith",
+          "post": 1143,
+          "thread": "31617/40907",
+          "date": "30 - 05 - 08, 12:02 ص",
+          "line": "صدقت",
+          "url": "https://al-maktaba.org/book/31617/40907"
+        },
+        {
+          "edition": "turki-helw",
+          "stance": "recommend",
+          "who": "هيثم البخاري",
+          "source": "ahl-hadith",
+          "post": 1144,
+          "thread": "31617/40907",
+          "date": "11 - 08 - 08, 09:36 م",
+          "line": "طبعة دار عالم الكتب",
+          "url": "https://al-maktaba.org/book/31617/40907"
+        },
+        {
+          "edition": "turki-helw",
+          "stance": "recommend",
+          "who": "أبوخالد النجدي",
+          "source": "ahl-hadith",
+          "post": 1391,
+          "thread": "31617/45294",
+          "date": "31 - 01 - 10, 11:42 ص",
+          "line": "تحقيق التركي والحلو",
+          "url": "https://al-maktaba.org/book/31617/45294"
+        },
+        {
+          "edition": "turki-helw",
+          "stance": "recommend",
+          "who": "عبدالرحمن المسلم",
+          "source": "ahl-hadith",
+          "post": 1811,
+          "thread": "31618/36151",
+          "date": "07 - 06 - 09, 11:39 م",
+          "line": "وهي من أفضل الطبعات",
+          "url": "https://al-maktaba.org/book/31618/36151"
+        },
+        {
+          "edition": "turki-helw",
+          "stance": "recommend",
+          "who": "أبو عبدالله الفوزان",
+          "source": "saaid-fawzan-350",
+          "line": "المغني ( 15ج – ط التركي )",
+          "url": "https://saaid.org/book/14/5814.doc"
+        }
+      ],
+      "researched": "2026-12-14"
+    },
+    {
+      "id": "b28",
+      "n": 28,
+      "title": "الإنصاف في معرفة الراجح من الخلاف",
+      "author": "علاء الدين المرداوي",
+      "fanRaw": "الفقه الحنبلي",
+      "fans": [
+        "الفقه الحنبلي"
+      ],
+      "recommendedBy": [
+        "b"
+      ],
+      "editions": [
+        {
+          "id": "turki-hajr",
+          "label": "مع المقنع والشرح الكبير، بإشراف عبدالله التركي، دار هجر",
+          "editors": "عبدالله التركي",
+          "publisher": "دار هجر"
+        },
+        {
+          "id": "faqi",
+          "label": "طبعة الشيخ حامد الفقي (صوّرتها دار إحياء التراث العربي)",
+          "editors": "حامد الفقي"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "turki-hajr",
+          "stance": "recommend",
+          "who": "قاسم القاهري",
+          "source": "ahl-hadith",
+          "post": 400,
+          "thread": "31617/33138",
+          "date": "24 - 11 - 05, 03:43 م",
+          "line": "الصادرة عن دار هجر",
+          "url": "https://al-maktaba.org/book/31617/33138"
+        },
+        {
+          "edition": "turki-hajr",
+          "stance": "recommend",
+          "who": "ابوعبدالله اليافعي",
+          "source": "ahl-hadith",
+          "post": 405,
+          "thread": "31617/33138",
+          "date": "24 - 11 - 05, 10:46 م",
+          "line": "من أفضل الطبعات",
+          "url": "https://al-maktaba.org/book/31617/33138"
+        },
+        {
+          "edition": "faqi",
+          "stance": "recommend",
+          "who": "قاسم القاهري",
+          "source": "ahl-hadith",
+          "post": 400,
+          "thread": "31617/33138",
+          "date": "24 - 11 - 05, 03:43 م",
+          "line": "يليها طبعة الفقي",
+          "url": "https://al-maktaba.org/book/31617/33138"
+        }
+      ],
+      "researched": "2026-12-13"
+    },
+    {
+      "id": "b29",
+      "n": 29,
+      "title": "بداية المبتدي",
+      "author": "برهان الدين المرغيناني",
+      "fanRaw": "الفقه الحنفي",
+      "fans": [
+        "الفقه الحنفي"
+      ],
+      "recommendedBy": [
+        "a",
+        "b"
+      ],
+      "editions": [],
+      "opinions": [],
+      "matn": true,
+      "searched": "2026-12-14"
+    },
+    {
+      "id": "b30",
+      "n": 30,
+      "title": "تحفة الملوك",
+      "author": "زين الدين الرازي",
+      "fanRaw": "الفقه الحنفي",
+      "fans": [
+        "الفقه الحنفي"
+      ],
+      "recommendedBy": [
+        "a"
+      ],
+      "editions": [],
+      "opinions": [],
+      "matn": true,
+      "searched": "2026-12-14"
+    },
+    {
+      "id": "b31",
+      "n": 31,
+      "title": "مختصر القدوري",
+      "author": "أبو الحسين القدوري",
+      "fanRaw": "الفقه الحنفي",
+      "fans": [
+        "الفقه الحنفي"
+      ],
+      "recommendedBy": [
+        "b"
+      ],
+      "editions": [],
+      "opinions": [],
+      "matn": true,
+      "searched": "2026-12-14"
+    },
+    {
+      "id": "b32",
+      "n": 32,
+      "title": "المبسوط",
+      "author": "شمس الأئمة السرخسي",
+      "fanRaw": "الفقه الحنفي",
+      "fans": [
+        "الفقه الحنفي"
+      ],
+      "recommendedBy": [
+        "b"
+      ],
+      "editions": [
+        {
+          "id": "old-egypt",
+          "label": "الطبعة المصرية القديمة (صوّرتها دار المعرفة)"
+        },
+        {
+          "id": "ilmiyya",
+          "label": "طبعة دار الكتب العلمية",
+          "publisher": "دار الكتب العلمية"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "old-egypt",
+          "stance": "recommend",
+          "who": "أبو محمد الإفريقي",
+          "source": "ahl-hadith",
+          "post": 693,
+          "thread": "31617/36980",
+          "date": "25 - 02 - 07, 10:07 م",
+          "line": "فعليك بهذه الطبعة",
+          "url": "https://al-maktaba.org/book/31617/36980"
+        },
+        {
+          "edition": "ilmiyya",
+          "stance": "criticize",
+          "who": "أبو محمد الإفريقي",
+          "source": "ahl-hadith",
+          "post": 699,
+          "thread": "31617/36980",
+          "date": "28 - 02 - 07, 06:59 ص",
+          "line": "آلاف من الأخطاء",
+          "url": "https://al-maktaba.org/book/31617/36980"
+        },
+        {
+          "edition": "old-egypt",
+          "stance": "recommend",
+          "who": "أبو عبدالله الفوزان",
+          "source": "saaid-fawzan-350",
+          "line": "المبسوط للسرخسي (الطبعة المصرية القديمة لدار المعرفة",
+          "url": "https://saaid.org/book/14/5814.doc"
+        }
+      ],
+      "researched": "2026-12-14"
+    },
+    {
+      "id": "b33",
+      "n": 33,
+      "title": "مختصر خليل",
+      "author": "خليل بن إسحاق الجندي",
+      "fanRaw": "الفقه المالكي",
+      "fans": [
+        "الفقه المالكي"
+      ],
+      "recommendedBy": [
+        "a",
+        "b"
+      ],
+      "editions": [
+        {
+          "id": "halabi",
+          "label": "طبعة الحلبي",
+          "publisher": "مصطفى البابي الحلبي"
+        },
+        {
+          "id": "madar",
+          "label": "طبعة دار المدار الإسلامي، بإشراف الطاهر أحمد الزاوي",
+          "publisher": "دار المدار الإسلامي"
+        },
+        {
+          "id": "hattab",
+          "label": "المتن المطبوع أعلى شرح الحطاب مع حاشية المواق، دار الكتب العلمية",
+          "publisher": "دار الكتب العلمية"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "halabi",
+          "stance": "recommend",
+          "who": "هشام فاروق ابو عمر",
+          "source": "ahl-hadith",
+          "post": 1516,
+          "thread": "31617/47082",
+          "date": "20 - 10 - 10, 12:02 ص",
+          "line": "طبعة الحلبي افضل الطبعات",
+          "url": "https://al-maktaba.org/book/31617/47082"
+        },
+        {
+          "edition": "halabi",
+          "stance": "recommend",
+          "who": "ابن النقاش",
+          "source": "ahl-hadith",
+          "post": 1517,
+          "thread": "31617/47082",
+          "date": "20 - 10 - 10, 02:26 ص",
+          "line": "طبعة الحلبي جيدة",
+          "url": "https://al-maktaba.org/book/31617/47082"
+        },
+        {
+          "edition": "madar",
+          "stance": "recommend",
+          "who": "ابن النقاش",
+          "source": "ahl-hadith",
+          "post": 1517,
+          "thread": "31617/47082",
+          "date": "20 - 10 - 10, 02:26 ص",
+          "line": "وهي ممتازة",
+          "url": "https://al-maktaba.org/book/31617/47082"
+        },
+        {
+          "edition": "madar",
+          "stance": "criticize",
+          "who": "أبوعياض",
+          "source": "ahl-hadith",
+          "post": 1520,
+          "thread": "31617/47082",
+          "date": "11 - 11 - 10, 10:41 م",
+          "line": "احذر كذلك من طبعات دار المدار الإسلامي",
+          "url": "https://al-maktaba.org/book/31617/47082"
+        },
+        {
+          "edition": "hattab",
+          "stance": "recommend",
+          "who": "محمّد محمّد الزّواوي",
+          "source": "ahl-hadith",
+          "post": 1082,
+          "thread": "31617/39493",
+          "date": "03 - 01 - 08, 10:07 م",
+          "line": "حاشية الموَّاق",
+          "url": "https://al-maktaba.org/book/31617/39493"
+        }
+      ],
+      "researched": "2026-12-13",
+      "matn": true
+    },
+    {
+      "id": "b34",
+      "n": 34,
+      "title": "الرسالة",
+      "author": "ابن أبي زيد القيرواني",
+      "fanRaw": "الفقه المالكي",
+      "fans": [
+        "الفقه المالكي"
+      ],
+      "recommendedBy": [
+        "b"
+      ],
+      "editions": [
+        {
+          "id": "gharb",
+          "label": "طبعة دار الغرب",
+          "publisher": "دار الغرب"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "gharb",
+          "stance": "recommend",
+          "who": "أبو عبدالله الفوزان",
+          "source": "saaid-fawzan-350",
+          "line": "متن الرسالة لابن أبي زيد القيرواني (  ط. دار الغرب )",
+          "url": "https://saaid.org/book/14/5814.doc"
+        }
+      ],
+      "researched": "2026-12-14",
+      "matn": true
+    },
+    {
+      "id": "b35",
+      "n": 35,
+      "title": "حاشية الدسوقي على الشرح الكبير",
+      "author": "محمد بن أحمد الدسوقي",
+      "fanRaw": "الفقه المالكي",
+      "fans": [
+        "الفقه المالكي"
+      ],
+      "recommendedBy": [
+        "b"
+      ],
+      "editions": [],
+      "opinions": [],
+      "searched": "2026-12-14"
+    },
+    {
+      "id": "b36",
+      "n": 36,
+      "title": "التمهيد لما في الموطأ من المعاني والأسانيد",
+      "author": "ابن عبد البر",
+      "fanRaw": "الحديث والفقه المالكي",
+      "fans": [
+        "الحديث",
+        "الفقه المالكي"
+      ],
+      "recommendedBy": [
+        "b"
+      ],
+      "editions": [
+        {
+          "id": "faruq",
+          "label": "طبعة دار الفاروق",
+          "publisher": "دار الفاروق"
+        },
+        {
+          "id": "turki-hajr",
+          "label": "ضمن موسوعة شروح الموطأ، تحقيق التركي، دار هجر",
+          "editors": "عبدالله التركي",
+          "publisher": "دار هجر"
+        },
+        {
+          "id": "morocco",
+          "label": "طبعة وزارة الأوقاف المغربية",
+          "publisher": "وزارة الأوقاف المغربية"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "faruq",
+          "stance": "recommend",
+          "who": "ابن يونس",
+          "source": "ahl-hadith",
+          "post": 726,
+          "thread": "31617/37255",
+          "date": "19 - 03 - 07, 02:08 م",
+          "line": "أفضل طبعات التمهيد هى طبعة الفاروق",
+          "url": "https://al-maktaba.org/book/31617/37255"
+        },
+        {
+          "edition": "faruq",
+          "stance": "recommend",
+          "who": "عثمان السلفي",
+          "source": "ahl-hadith",
+          "post": 801,
+          "thread": "31617/37478",
+          "date": "20 - 08 - 10, 10:42 م",
+          "line": "طبعة الفاروق احسن طبعات الكتاب",
+          "url": "https://al-maktaba.org/book/31617/37478"
+        },
+        {
+          "edition": "faruq",
+          "stance": "criticize",
+          "who": "مجدي فياض",
+          "source": "ahl-hadith",
+          "post": 728,
+          "thread": "31617/37255",
+          "date": "19 - 03 - 07, 04:16 م",
+          "line": "وكان بها تصحيفات",
+          "url": "https://al-maktaba.org/book/31617/37255"
+        },
+        {
+          "edition": "turki-hajr",
+          "stance": "recommend",
+          "who": "مجدي فياض",
+          "source": "ahl-hadith",
+          "post": 728,
+          "thread": "31617/37255",
+          "date": "19 - 03 - 07, 04:16 م",
+          "line": "موسوعة شروح الموطأ طبعة هجر",
+          "url": "https://al-maktaba.org/book/31617/37255"
+        },
+        {
+          "edition": "turki-hajr",
+          "stance": "recommend",
+          "who": "أبو أويس المغربي",
+          "source": "ahl-hadith",
+          "post": 732,
+          "thread": "31617/37255",
+          "date": "19 - 03 - 07, 05:05 م",
+          "line": "وعليك بها",
+          "url": "https://al-maktaba.org/book/31617/37255"
+        },
+        {
+          "edition": "turki-hajr",
+          "stance": "recommend",
+          "who": "ابن الأعجمي",
+          "source": "ahl-hadith",
+          "post": 798,
+          "thread": "31617/37478",
+          "date": "13 - 04 - 07, 02:59 م",
+          "line": "اشتريت طبعة التركي وهي جيدة",
+          "url": "https://al-maktaba.org/book/31617/37478"
+        },
+        {
+          "edition": "turki-hajr",
+          "stance": "criticize",
+          "who": "ابن يونس",
+          "source": "ahl-hadith",
+          "post": 736,
+          "thread": "31617/37255",
+          "date": "19 - 03 - 07, 08:47 م",
+          "line": "طبعة التركى قد تصرف فيها محققوها",
+          "url": "https://al-maktaba.org/book/31617/37255"
+        },
+        {
+          "edition": "morocco",
+          "stance": "recommend",
+          "who": "عبد الرؤوف السلفي",
+          "source": "ahl-hadith",
+          "post": 800,
+          "thread": "31617/37478",
+          "date": "17 - 08 - 10, 04:21 م",
+          "line": "طبعة وزارة الأوقاف المغربية",
+          "url": "https://al-maktaba.org/book/31617/37478"
+        },
+        {
+          "edition": "morocco",
+          "stance": "criticize",
+          "who": "عثمان السلفي",
+          "source": "ahl-hadith",
+          "post": 801,
+          "thread": "31617/37478",
+          "date": "20 - 08 - 10, 10:42 م",
+          "line": "الطبعة المغربية بها سقط",
+          "url": "https://al-maktaba.org/book/31617/37478"
+        }
+      ],
+      "researched": "2026-12-13"
+    },
+    {
+      "id": "b37",
+      "n": 37,
+      "title": "متن أبي شجاع (غاية الاختصار)",
+      "author": "أحمد بن الحسين الأصفهاني",
+      "fanRaw": "الفقه الشافعي",
+      "fans": [
+        "الفقه الشافعي"
+      ],
+      "recommendedBy": [
+        "a",
+        "b"
+      ],
+      "editions": [
+        {
+          "id": "minhaj",
+          "label": "طبعة دار المنهج (كذا في المصدر)",
+          "publisher": "دار المنهج"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "minhaj",
+          "stance": "recommend",
+          "who": "أبو عبدالله الفوزان",
+          "source": "saaid-fawzan-350",
+          "line": "أومختصر أبي شجاع والتقريب متن الغاية (ط.دار المنهج)",
+          "url": "https://saaid.org/book/14/5814.doc"
+        }
+      ],
+      "researched": "2026-12-14",
+      "matn": true
+    },
+    {
+      "id": "b38",
+      "n": 38,
+      "title": "المهذب",
+      "author": "أبو إسحاق الشيرازي",
+      "fanRaw": "الفقه الشافعي",
+      "fans": [
+        "الفقه الشافعي"
+      ],
+      "recommendedBy": [
+        "a"
+      ],
+      "editions": [],
+      "opinions": [],
+      "searched": "2026-12-14"
+    },
+    {
+      "id": "b39",
+      "n": 39,
+      "title": "عمدة السالك وعدة الناسك",
+      "author": "ابن النقيب المصري",
+      "fanRaw": "الفقه الشافعي",
+      "fans": [
+        "الفقه الشافعي"
+      ],
+      "recommendedBy": [
+        "b"
+      ],
+      "editions": [],
+      "opinions": [],
+      "matn": true,
+      "searched": "2026-12-14"
+    },
+    {
+      "id": "b40",
+      "n": 40,
+      "title": "المجموع شرح المهذب",
+      "author": "الإمام النووي",
+      "fanRaw": "الفقه الشافعي",
+      "fans": [
+        "الفقه الشافعي"
+      ],
+      "recommendedBy": [
+        "b"
+      ],
+      "editions": [
+        {
+          "id": "irshad",
+          "label": "طبعة مكتبة الإرشاد",
+          "publisher": "مكتبة الإرشاد"
+        },
+        {
+          "id": "alam-kutub",
+          "label": "طبعة دار عالم الكتب",
+          "publisher": "دار عالم الكتب"
+        },
+        {
+          "id": "ilmiyya",
+          "label": "تحقيق علي معوض وعادل عبدالموجود، دار الكتب العلمية",
+          "editors": "علي معوض، عادل عبدالموجود",
+          "publisher": "دار الكتب العلمية"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "irshad",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "المجموع للنووي .. طبعة مكتبة الإرشاد أو دار عالم الكتب.",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "alam-kutub",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "المجموع للنووي .. طبعة مكتبة الإرشاد أو دار عالم الكتب.",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "irshad",
+          "stance": "recommend",
+          "who": "أبو عبيدالله",
+          "source": "ahl-hadith",
+          "post": 981,
+          "thread": "31617/38971",
+          "date": "31 - 10 - 07, 11:50 ص",
+          "line": "مكتبة الإرشاد بجدة",
+          "url": "https://al-maktaba.org/book/31617/38971"
+        },
+        {
+          "edition": "irshad",
+          "stance": "recommend",
+          "who": "المستفيد7",
+          "source": "ahl-hadith",
+          "post": 1862,
+          "thread": "31621/6402",
+          "date": "21 - 04 - 03, 11:28 م",
+          "line": "طبعة مكتبة الارشاد في جدة",
+          "url": "https://al-maktaba.org/book/31621/6402"
+        },
+        {
+          "edition": "irshad",
+          "stance": "recommend",
+          "who": "ابن أبي حاتم",
+          "source": "ahl-hadith",
+          "post": 1865,
+          "thread": "31621/6402",
+          "date": "23 - 04 - 03, 04:06 م",
+          "line": "فأحسن طبعة له هي طبعة التي بتحقيق وإكمال محمد نجيب المطيعي",
+          "url": "https://al-maktaba.org/book/31621/6402"
+        },
+        {
+          "edition": "alam-kutub",
+          "stance": "recommend",
+          "who": "أبو داود الكناني",
+          "source": "ahl-hadith",
+          "post": 1887,
+          "thread": "31621/6404",
+          "date": "07 - 12 - 04, 03:29 م",
+          "line": "هي أجود الطبعات",
+          "url": "https://al-maktaba.org/book/31621/6404"
+        },
+        {
+          "edition": "ilmiyya",
+          "stance": "recommend",
+          "who": "أبو محمد الإفريقي",
+          "source": "ahl-hadith",
+          "post": 991,
+          "thread": "31617/39023",
+          "date": "15 - 11 - 07, 03:17 م",
+          "line": "مثل المجموع للنووي",
+          "url": "https://al-maktaba.org/book/31617/39023"
+        }
+      ],
+      "researched": "2026-12-13"
+    },
+    {
+      "id": "b41",
+      "n": 41,
+      "title": "آداب المشي إلى الصلاة",
+      "author": "محمد بن عبد الوهاب",
+      "fanRaw": "فقه العبادات",
+      "fans": [
+        "فقه العبادات"
+      ],
+      "recommendedBy": [
+        "b"
+      ],
+      "editions": [],
+      "opinions": [],
+      "matn": true,
+      "searched": "2026-12-14"
+    },
+    {
+      "id": "b42",
+      "n": 42,
+      "title": "المنظومة الرحبية",
+      "author": "موفق الدين الرحبي",
+      "fanRaw": "الفرائض",
+      "fans": [
+        "الفرائض"
+      ],
+      "recommendedBy": [
+        "a"
+      ],
+      "editions": [],
+      "opinions": [],
+      "matn": true,
+      "searched": "2026-12-14"
+    },
+    {
+      "id": "b43",
+      "n": 43,
+      "title": "المقدمة الآجرومية",
+      "author": "ابن آجروم",
+      "fanRaw": "النحو",
+      "fans": [
+        "النحو"
+      ],
+      "recommendedBy": [
+        "a",
+        "b"
+      ],
+      "editions": [
+        {
+          "id": "nabhan",
+          "label": "تحقيق حايف النبهان",
+          "editors": "حايف النبهان"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "nabhan",
+          "stance": "recommend",
+          "who": "عبدالله البدري",
+          "source": "ahl-hadith",
+          "post": 109,
+          "thread": "31616/68803",
+          "date": "19 - 12 - 10, 07:51 م",
+          "line": "حايف النبهان",
+          "url": "https://al-maktaba.org/book/31616/68803"
+        }
+      ],
+      "researched": "2026-12-13",
+      "matn": true
+    },
+    {
+      "id": "b44",
+      "n": 44,
+      "title": "ألفية ابن مالك",
+      "author": "محمد بن مالك",
+      "fanRaw": "النحو",
+      "fans": [
+        "النحو"
+      ],
+      "recommendedBy": [
+        "a",
+        "b"
+      ],
+      "editions": [
+        {
+          "id": "asriyya",
+          "label": "طبعة المكتبة العصرية",
+          "publisher": "المكتبة العصرية"
+        },
+        {
+          "id": "fadila",
+          "label": "طبعة دار الفضيلة",
+          "publisher": "دار الفضيلة"
+        },
+        {
+          "id": "khatib-uruba",
+          "label": "طبعة الخطيب، دار العروبة",
+          "publisher": "دار العروبة"
+        },
+        {
+          "id": "mustaqbal",
+          "label": "طبعة دار المستقبل ودار الإمام مالك",
+          "publisher": "دار المستقبل، دار الإمام مالك"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "asriyya",
+          "stance": "recommend",
+          "who": "أبو أسامة القحطاني",
+          "source": "ahl-hadith",
+          "post": 858,
+          "thread": "31617/38109",
+          "date": "26 - 06 - 07, 10:34 ص",
+          "line": "جيدة نوعاً ما",
+          "url": "https://al-maktaba.org/book/31617/38109"
+        },
+        {
+          "edition": "fadila",
+          "stance": "recommend",
+          "who": "أبوصخر",
+          "source": "ahl-hadith",
+          "post": 859,
+          "thread": "31617/38109",
+          "date": "26 - 06 - 07, 10:52 ص",
+          "line": "طبعة دار الفضيلة من أفضل الطبعات",
+          "url": "https://al-maktaba.org/book/31617/38109"
+        },
+        {
+          "edition": "khatib-uruba",
+          "stance": "recommend",
+          "who": "حمد بن صفران",
+          "source": "ahl-hadith",
+          "post": 861,
+          "thread": "31617/38109",
+          "date": "27 - 06 - 07, 12:35 م",
+          "line": "وهي ممتازة",
+          "url": "https://al-maktaba.org/book/31617/38109"
+        },
+        {
+          "edition": "mustaqbal",
+          "stance": "criticize",
+          "who": "أبو الفرج المنصوري",
+          "source": "ahl-hadith",
+          "post": 620,
+          "thread": "31617/36121",
+          "date": "04 - 12 - 06, 04:10 ص",
+          "line": "وفي أول أبياتها أخطاء",
+          "url": "https://al-maktaba.org/book/31617/36121"
+        }
+      ],
+      "researched": "2026-12-13",
+      "matn": true
+    },
+    {
+      "id": "b45",
+      "n": 45,
+      "title": "ملحة الإعراب",
+      "author": "القاسم الحريري",
+      "fanRaw": "النحو",
+      "fans": [
+        "النحو"
+      ],
+      "recommendedBy": [
+        "b"
+      ],
+      "editions": [],
+      "opinions": [],
+      "matn": true,
+      "searched": "2026-12-14"
+    },
+    {
+      "id": "b46",
+      "n": 46,
+      "title": "قطر الندى وبل الصدى",
+      "author": "ابن هشام الأنصاري",
+      "fanRaw": "النحو",
+      "fans": [
+        "النحو"
+      ],
+      "recommendedBy": [
+        "b"
+      ],
+      "editions": [
+        {
+          "id": "muhyiddin",
+          "label": "بشرح وتحقيق محمد محيي الدين عبدالحميد",
+          "editors": "محمد محيي الدين عبدالحميد"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "muhyiddin",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "قطر الندى وشذورالذهب كلاهما لابن هشام مع شرح وتحقيق محمد محي الدين عبدالحميد عليهما.",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "muhyiddin",
+          "stance": "recommend",
+          "who": "محمد بن يوسف",
+          "source": "ahl-hadith",
+          "post": 836,
+          "thread": "31617/37871",
+          "date": "17 - 05 - 07, 04:37 م",
+          "line": "محمد محيي الدين عبدالحميد",
+          "url": "https://al-maktaba.org/book/31617/37871"
+        }
+      ],
+      "researched": "2026-12-13",
+      "matn": true
+    },
+    {
+      "id": "b47",
+      "n": 47,
+      "title": "شرح ابن عقيل على ألفية ابن مالك",
+      "author": "بهاء الدين ابن عقيل",
+      "fanRaw": "النحو",
+      "fans": [
+        "النحو"
+      ],
+      "recommendedBy": [
+        "b"
+      ],
+      "editions": [
+        {
+          "id": "muhyiddin",
+          "label": "تحقيق محمد محيي الدين عبدالحميد",
+          "editors": "محمد محيي الدين عبدالحميد"
+        },
+        {
+          "id": "muhyiddin-saada",
+          "label": "تحقيق محيي الدين عبدالحميد، مطبعة السعادة والمكتبة التجارية الكبرى",
+          "editors": "محمد محيي الدين عبدالحميد",
+          "publisher": "مطبعة السعادة، المكتبة التجارية الكبرى"
+        },
+        {
+          "id": "muhyiddin-asriyya",
+          "label": "تحقيق محيي الدين عبدالحميد، المكتبة العصرية",
+          "editors": "محمد محيي الدين عبدالحميد",
+          "publisher": "المكتبة العصرية"
+        },
+        {
+          "id": "maahid",
+          "label": "طبعة المعاهد العلمية (جامعة الإمام)",
+          "publisher": "جامعة الإمام محمد بن سعود"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "muhyiddin",
+          "stance": "recommend",
+          "who": "عبدالعزيز المغربي",
+          "source": "ahl-hadith",
+          "post": 45,
+          "thread": "31616/59009",
+          "date": "09 - 10 - 05, 01:21 ص",
+          "line": "شرح ابن عقيل تحقيق محمد محي الدين",
+          "url": "https://al-maktaba.org/book/31616/59009"
+        },
+        {
+          "edition": "muhyiddin-saada",
+          "stance": "recommend",
+          "who": "أبو فهر السلفي",
+          "source": "ahl-hadith",
+          "post": 595,
+          "thread": "31617/35594",
+          "date": "27 - 09 - 06, 11:32 م",
+          "line": "فقد فزت",
+          "url": "https://al-maktaba.org/book/31617/35594"
+        },
+        {
+          "edition": "muhyiddin-asriyya",
+          "stance": "criticize",
+          "who": "أبو فهر السلفي",
+          "source": "ahl-hadith",
+          "post": 595,
+          "thread": "31617/35594",
+          "date": "27 - 09 - 06, 11:32 م",
+          "line": "فر من طبعات العصرية",
+          "url": "https://al-maktaba.org/book/31617/35594"
+        },
+        {
+          "edition": "muhyiddin-asriyya",
+          "stance": "criticize",
+          "who": "أبو محمد الإفريقي",
+          "source": "ahl-hadith",
+          "post": 591,
+          "thread": "31617/35594",
+          "date": "20 - 09 - 06, 12:26 م",
+          "line": "ولكنه طبعة سيئة",
+          "url": "https://al-maktaba.org/book/31617/35594"
+        },
+        {
+          "edition": "maahid",
+          "stance": "recommend",
+          "who": "أبوهند التميمي",
+          "source": "ahl-hadith",
+          "post": 54,
+          "thread": "31616/62661",
+          "date": "15 - 08 - 07, 01:58 م",
+          "line": "من أفضل الطبعات",
+          "url": "https://al-maktaba.org/book/31616/62661"
+        }
+      ],
+      "researched": "2026-12-13"
+    },
+    {
+      "id": "b48",
+      "n": 48,
+      "title": "تحفة الأطفال",
+      "author": "سليمان الجمزوري",
+      "fanRaw": "التجويد",
+      "fans": [
+        "التجويد"
+      ],
+      "recommendedBy": [
+        "a"
+      ],
+      "editions": [],
+      "opinions": [],
+      "matn": true,
+      "searched": "2026-12-14"
+    },
+    {
+      "id": "b49",
+      "n": 49,
+      "title": "عنوان الحكم (نونية البستي)",
+      "author": "أبو الفتح البستي",
+      "fanRaw": "الأدب",
+      "fans": [
+        "الأدب"
+      ],
+      "recommendedBy": [
+        "a"
+      ],
+      "editions": [],
+      "opinions": [],
+      "matn": true,
+      "searched": "2026-12-14"
+    },
+    {
+      "id": "b50",
+      "n": 50,
+      "title": "تائية الإلبيري",
+      "author": "أبو إسحاق الإلبيري",
+      "fanRaw": "الأدب",
+      "fans": [
+        "الأدب"
+      ],
+      "recommendedBy": [
+        "a"
+      ],
+      "editions": [],
+      "opinions": [],
+      "matn": true,
+      "searched": "2026-12-14"
+    },
+    {
+      "id": "b51",
+      "n": 51,
+      "title": "جامع العلوم والحكم",
+      "author": "ابن رجب الحنبلي",
+      "fanRaw": "التزكية والحديث",
+      "fans": [
+        "التزكية والسلوك",
+        "الحديث"
+      ],
+      "recommendedBy": [
+        "a"
+      ],
+      "editions": [
+        {
+          "id": "awadallah-jawzi",
+          "label": "تحقيق طارق عوض الله، دار ابن الجوزي",
+          "editors": "طارق عوض الله",
+          "publisher": "دار ابن الجوزي"
+        },
+        {
+          "id": "bajis-arnaut",
+          "label": "تحقيق إبراهيم باجس وشعيب الأرناؤوط",
+          "editors": "إبراهيم باجس، شعيب الأرناؤوط"
+        },
+        {
+          "id": "hilali-jawzi",
+          "label": "تحقيق سليم الهلالي، دار ابن الجوزي",
+          "editors": "سليم الهلالي",
+          "publisher": "دار ابن الجوزي"
+        },
+        {
+          "id": "abunur",
+          "label": "تحقيق محمد الأحمدي أبو النور (وزارة الأوقاف المصرية)",
+          "editors": "محمد الأحمدي أبو النور"
+        },
+        {
+          "id": "safa",
+          "label": "طبعة مكتبة الصفا، تحقيق وليد سلامة",
+          "editors": "وليد سلامة",
+          "publisher": "مكتبة الصفا"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "awadallah-jawzi",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "جامع العلوم والحكم .. تحقيق طارق عوض الله , نشر دار ابن الجوزي أوتحقيق إبراهيم باجس وشعيب الأرناؤوط.",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "bajis-arnaut",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "جامع العلوم والحكم .. تحقيق طارق عوض الله , نشر دار ابن الجوزي أوتحقيق إبراهيم باجس وشعيب الأرناؤوط.",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "bajis-arnaut",
+          "stance": "recommend",
+          "who": "عبدالله المزروع",
+          "source": "ahl-hadith",
+          "post": 161,
+          "thread": "31617/28290",
+          "date": "03 - 01 - 04, 10:56 ص",
+          "line": "بتحقيق الأرنؤوط و باجس جيدة",
+          "url": "https://al-maktaba.org/book/31617/28290"
+        },
+        {
+          "edition": "awadallah-jawzi",
+          "stance": "recommend",
+          "who": "عبدالله المزروع",
+          "source": "ahl-hadith",
+          "post": 161,
+          "thread": "31617/28290",
+          "date": "03 - 01 - 04, 10:56 ص",
+          "line": "وكذلك طارق عوض الله",
+          "url": "https://al-maktaba.org/book/31617/28290"
+        },
+        {
+          "edition": "hilali-jawzi",
+          "stance": "recommend",
+          "who": "الأثرية السلفية",
+          "source": "ahl-hadith",
+          "post": 165,
+          "thread": "31617/28290",
+          "date": "10 - 01 - 04, 12:18 م",
+          "line": "سليم الهلالي",
+          "url": "https://al-maktaba.org/book/31617/28290"
+        },
+        {
+          "edition": "bajis-arnaut",
+          "stance": "recommend",
+          "who": "الحنبلي السلفي",
+          "source": "ahl-hadith",
+          "post": 300,
+          "thread": "31617/30786",
+          "date": "28 - 02 - 05, 11:17 م",
+          "line": "بتحقيق شعيب الأرناؤوط جيدة",
+          "url": "https://al-maktaba.org/book/31617/30786"
+        },
+        {
+          "edition": "abunur",
+          "stance": "recommend",
+          "who": "الحنبلي السلفي",
+          "source": "ahl-hadith",
+          "post": 300,
+          "thread": "31617/30786",
+          "date": "28 - 02 - 05, 11:17 م",
+          "line": "لاباس بها",
+          "url": "https://al-maktaba.org/book/31617/30786"
+        },
+        {
+          "edition": "awadallah-jawzi",
+          "stance": "recommend",
+          "who": "الحنبلي السلفي",
+          "source": "ahl-hadith",
+          "post": 300,
+          "thread": "31617/30786",
+          "date": "28 - 02 - 05, 11:17 م",
+          "line": "بتحقيق شيخنا طارق بن عوض الله",
+          "url": "https://al-maktaba.org/book/31617/30786"
+        },
+        {
+          "edition": "abunur",
+          "stance": "recommend",
+          "who": "الأجهوري",
+          "source": "ahl-hadith",
+          "post": 302,
+          "thread": "31617/30786",
+          "date": "01 - 03 - 05, 04:08 ص",
+          "line": "أحسن هذه الطبعات",
+          "url": "https://al-maktaba.org/book/31617/30786"
+        },
+        {
+          "edition": "awadallah-jawzi",
+          "stance": "recommend",
+          "who": "أبو أنس الأزدي",
+          "source": "ahl-hadith",
+          "post": 310,
+          "thread": "31617/30786",
+          "date": "13 - 04 - 05, 01:15 ص",
+          "line": "أفضل الطبعات طبعتي طارق عوض الله و الرسالة",
+          "url": "https://al-maktaba.org/book/31617/30786"
+        },
+        {
+          "edition": "bajis-arnaut",
+          "stance": "recommend",
+          "who": "أبو أنس الأزدي",
+          "source": "ahl-hadith",
+          "post": 310,
+          "thread": "31617/30786",
+          "date": "13 - 04 - 05, 01:15 ص",
+          "line": "أفضل الطبعات طبعتي طارق عوض الله و الرسالة",
+          "url": "https://al-maktaba.org/book/31617/30786"
+        },
+        {
+          "edition": "bajis-arnaut",
+          "stance": "recommend",
+          "who": "عبد القوي",
+          "source": "ahl-hadith",
+          "post": 1065,
+          "thread": "31617/39077",
+          "date": "27 - 12 - 07, 05:34 م",
+          "line": "تحقيق الشيخ شعيب الأرناؤوط وإبراهيم",
+          "url": "https://al-maktaba.org/book/31617/39077"
+        },
+        {
+          "edition": "safa",
+          "stance": "criticize",
+          "who": "محمد محمود الشنقيطى",
+          "source": "ahl-hadith",
+          "post": 299,
+          "thread": "31617/30786",
+          "date": "28 - 02 - 05, 11:06 م",
+          "line": "كثيرة الأخطاء",
+          "url": "https://al-maktaba.org/book/31617/30786"
+        },
+        {
+          "edition": "safa",
+          "stance": "criticize",
+          "who": "أبو المقداد",
+          "source": "ahl-hadith",
+          "post": 301,
+          "thread": "31617/30786",
+          "date": "01 - 03 - 05, 01:22 ص",
+          "line": "دار الصفا هذه عليهم من الله ما يستحقون",
+          "url": "https://al-maktaba.org/book/31617/30786"
+        },
+        {
+          "edition": "bajis-arnaut",
+          "stance": "recommend",
+          "who": "أبو عبدالله الفوزان",
+          "source": "saaid-fawzan-350",
+          "line": "جامع العلوم والحكم ط الرسالة",
+          "url": "https://saaid.org/book/14/5814.doc"
+        }
+      ],
+      "researched": "2026-12-14"
+    },
+    {
+      "id": "b52",
+      "n": 52,
+      "title": "سير أعلام النبلاء",
+      "author": "شمس الدين الذهبي",
+      "fanRaw": "السير والتراجم",
+      "fans": [
+        "السير والتراجم"
+      ],
+      "recommendedBy": [
+        "a"
+      ],
+      "editions": [
+        {
+          "id": "risala",
+          "label": "طبعة مؤسسة الرسالة",
+          "publisher": "مؤسسة الرسالة"
+        },
+        {
+          "id": "fikr",
+          "label": "طبعة دار الفكر (بيروت)، تحقيق عمر العمروي، كاملة بالجزء المفقود",
+          "editors": "عمر بن غرامة العمروي",
+          "publisher": "دار الفكر"
+        },
+        {
+          "id": "ilmiyya",
+          "label": "طبعة دار الكتب العلمية",
+          "publisher": "دار الكتب العلمية"
+        },
+        {
+          "id": "tawfiqiyya",
+          "label": "طبعة المكتبة التوفيقية",
+          "publisher": "المكتبة التوفيقية"
+        },
+        {
+          "id": "hadith",
+          "label": "طبعة دار الحديث",
+          "publisher": "دار الحديث"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "risala",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "سير أعلام النبلاء للذهبي .. طبعة مؤسسة الرسالة .",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "risala",
+          "stance": "recommend",
+          "who": "الحنبلي السلفي",
+          "source": "ahl-hadith",
+          "post": 286,
+          "thread": "31617/30194",
+          "date": "12 - 12 - 04, 11:19 م",
+          "line": "عليك يا أخي بطبعة الرسالة",
+          "url": "https://al-maktaba.org/book/31617/30194"
+        },
+        {
+          "edition": "ilmiyya",
+          "stance": "criticize",
+          "who": "الحنبلي السلفي",
+          "source": "ahl-hadith",
+          "post": 286,
+          "thread": "31617/30194",
+          "date": "12 - 12 - 04, 11:19 م",
+          "line": "أعني دار الكتب العلمية",
+          "url": "https://al-maktaba.org/book/31617/30194"
+        },
+        {
+          "edition": "risala",
+          "stance": "recommend",
+          "who": "راشدالآثري",
+          "source": "ahl-hadith",
+          "post": 477,
+          "thread": "31617/34287",
+          "date": "16 - 02 - 06, 08:58 ص",
+          "line": "السير الرسالة أفضلها",
+          "url": "https://al-maktaba.org/book/31617/34287"
+        },
+        {
+          "edition": "risala",
+          "stance": "recommend",
+          "who": "الطيب وشنان",
+          "source": "ahl-hadith",
+          "post": 478,
+          "thread": "31617/34287",
+          "date": "16 - 02 - 06, 01:16 م",
+          "line": "طبعة الرسالة أجود الطبعات",
+          "url": "https://al-maktaba.org/book/31617/34287"
+        },
+        {
+          "edition": "risala",
+          "stance": "recommend",
+          "who": "محمد خاطر",
+          "source": "ahl-hadith",
+          "post": 1160,
+          "thread": "31617/41548",
+          "date": "01 - 10 - 08, 11:43 ص",
+          "line": "بلا منازع الرسالة",
+          "url": "https://al-maktaba.org/book/31617/41548"
+        },
+        {
+          "edition": "risala",
+          "stance": "recommend",
+          "who": "هيثم العبيدي",
+          "source": "ahl-hadith",
+          "post": 1297,
+          "thread": "31617/44076",
+          "date": "29 - 08 - 09, 06:04 ص",
+          "line": "افضل الطبعات هي طبعة دار الرسالة",
+          "url": "https://al-maktaba.org/book/31617/44076"
+        },
+        {
+          "edition": "risala",
+          "stance": "recommend",
+          "who": "السنهورى",
+          "source": "ahl-hadith",
+          "post": 1298,
+          "thread": "31617/44076",
+          "date": "29 - 08 - 09, 06:16 ص",
+          "line": "فهى ارقى الطبعات",
+          "url": "https://al-maktaba.org/book/31617/44076"
+        },
+        {
+          "edition": "risala",
+          "stance": "recommend",
+          "who": "أحمد بن العبد",
+          "source": "ahl-hadith",
+          "post": 1381,
+          "thread": "31617/44674",
+          "date": "04 - 12 - 09, 12:46 ص",
+          "line": "وهى عند مؤسسة الرسالة",
+          "url": "https://al-maktaba.org/book/31617/44674"
+        },
+        {
+          "edition": "risala",
+          "stance": "recommend",
+          "who": "أبو زارع المدني",
+          "source": "ahl-hadith",
+          "post": 1683,
+          "thread": "31618/24027",
+          "date": "01 - 11 - 07, 02:29 م",
+          "line": "طبعة الرسالة أقوى الطبعات بلا منافس",
+          "url": "https://al-maktaba.org/book/31618/24027"
+        },
+        {
+          "edition": "fikr",
+          "stance": "recommend",
+          "who": "السنهورى",
+          "source": "ahl-hadith",
+          "post": 1292,
+          "thread": "31617/44076",
+          "date": "28 - 08 - 09, 04:50 ص",
+          "line": "افضل طبعات السير هى طبعه دار الفكر بيروت",
+          "url": "https://al-maktaba.org/book/31617/44076"
+        },
+        {
+          "edition": "tawfiqiyya",
+          "stance": "criticize",
+          "who": "أحمد بن العبد",
+          "source": "ahl-hadith",
+          "post": 1381,
+          "thread": "31617/44674",
+          "date": "04 - 12 - 09, 12:46 ص",
+          "line": "لا تشترهما",
+          "url": "https://al-maktaba.org/book/31617/44674"
+        },
+        {
+          "edition": "hadith",
+          "stance": "criticize",
+          "who": "السنهورى",
+          "source": "ahl-hadith",
+          "post": 1307,
+          "thread": "31617/44076",
+          "date": "05 - 09 - 09, 02:31 ص",
+          "line": "لا تستحق حتى التعل",
+          "url": "https://al-maktaba.org/book/31617/44076"
+        },
+        {
+          "edition": "risala",
+          "stance": "recommend",
+          "who": "أبو عبدالله الفوزان",
+          "source": "saaid-fawzan-350",
+          "line": "سير أعلام النبلاء للذهبي. (ط. الرسالة )",
+          "url": "https://saaid.org/book/14/5814.doc"
+        }
+      ],
+      "researched": "2026-12-14"
+    },
+    {
+      "id": "b53",
+      "n": 53,
+      "title": "طريق الهجرتين وباب السعادتين",
+      "author": "ابن قيم الجوزية",
+      "fanRaw": "التزكية والسلوك",
+      "fans": [
+        "التزكية والسلوك"
+      ],
+      "recommendedBy": [
+        "a"
+      ],
+      "editions": [
+        {
+          "id": "muniriyya",
+          "label": "طبعة إدارة الطباعة المنيرية",
+          "publisher": "إدارة الطباعة المنيرية"
+        },
+        {
+          "id": "salafiyya",
+          "label": "طبعة المكتبة السلفية",
+          "publisher": "المكتبة السلفية"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "muniriyya",
+          "stance": "recommend",
+          "who": "محمدحجازي",
+          "source": "ahl-hadith",
+          "post": 722,
+          "thread": "31617/37160",
+          "date": "12 - 03 - 07, 08:30 ص",
+          "line": "أراها جيدة",
+          "url": "https://al-maktaba.org/book/31617/37160"
+        },
+        {
+          "edition": "muniriyya",
+          "stance": "recommend",
+          "who": "الشيخ عبدالكريم الخضير",
+          "source": "ahl-hadith",
+          "post": 1103,
+          "thread": "31617/40154",
+          "date": "27 - 02 - 08, 10:06 م",
+          "line": "الطبعة المنيرية أنها فاخرة",
+          "url": "https://al-maktaba.org/book/31617/40154"
+        },
+        {
+          "edition": "salafiyya",
+          "stance": "recommend",
+          "who": "الشيخ عبدالكريم الخضير",
+          "source": "ahl-hadith",
+          "post": 1103,
+          "thread": "31617/40154",
+          "date": "27 - 02 - 08, 10:06 م",
+          "line": "المكتبة السلفية أنها جيدة",
+          "url": "https://al-maktaba.org/book/31617/40154"
+        }
+      ],
+      "researched": "2026-12-13"
+    },
+    {
+      "id": "b54",
+      "n": 54,
+      "title": "الجواب الكافي لمن سأل عن الدواء الشافي (الداء والدواء)",
+      "author": "ابن قيم الجوزية",
+      "fanRaw": "التزكية والسلوك",
+      "fans": [
+        "التزكية والسلوك"
+      ],
+      "recommendedBy": [
+        "a"
+      ],
+      "editions": [
+        {
+          "id": "alam-fawaid",
+          "label": "تحقيق محمد أجمل الإصلاحي، دار عالم الفوائد",
+          "editors": "محمد أجمل الإصلاحي",
+          "publisher": "دار عالم الفوائد"
+        },
+        {
+          "id": "ali-hasan",
+          "label": "تحقيق علي حسن عبدالحميد",
+          "editors": "علي حسن عبدالحميد"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "ali-hasan",
+          "stance": "recommend",
+          "who": "أبو الحسن الأثري",
+          "source": "ahl-hadith",
+          "post": 458,
+          "thread": "31617/33381",
+          "date": "17 - 12 - 05, 12:23 ص",
+          "line": "وهي جيدة",
+          "url": "https://al-maktaba.org/book/31617/33381"
+        },
+        {
+          "edition": "alam-fawaid",
+          "stance": "recommend",
+          "who": "أبو زارع المدني",
+          "source": "ahl-hadith",
+          "post": 1128,
+          "thread": "31617/40760",
+          "date": "11 - 07 - 08, 03:24 ص",
+          "line": "وجدتها جيدة جدا",
+          "url": "https://al-maktaba.org/book/31617/40760"
+        },
+        {
+          "edition": "alam-fawaid",
+          "stance": "recommend",
+          "who": "الرايه",
+          "source": "ahl-hadith",
+          "post": 1130,
+          "thread": "31617/40760",
+          "date": "11 - 07 - 08, 11:45 ص",
+          "line": "مع تفضيلي لطبعات دار عالم الفوائد",
+          "url": "https://al-maktaba.org/book/31617/40760"
+        },
+        {
+          "edition": "alam-fawaid",
+          "stance": "recommend",
+          "who": "ابو الأشبال الدرعمي",
+          "source": "ahl-hadith",
+          "post": 1219,
+          "thread": "31617/42304",
+          "date": "14 - 01 - 09, 03:01 ص",
+          "line": "فأقوم طبعاته ما صدرت عن دار عالم الفوائد",
+          "url": "https://al-maktaba.org/book/31617/42304"
+        },
+        {
+          "edition": "alam-fawaid",
+          "stance": "recommend",
+          "who": "محمد براء",
+          "source": "ahl-hadith",
+          "post": 1503,
+          "thread": "31617/46997",
+          "date": "12 - 10 - 10, 10:29 م",
+          "line": "بل طبعة دار عالم الفوائد",
+          "url": "https://al-maktaba.org/book/31617/46997"
+        },
+        {
+          "edition": "alam-fawaid",
+          "stance": "recommend",
+          "who": "خليل الفائدة",
+          "source": "ahl-hadith",
+          "post": 1254,
+          "thread": "31617/43232",
+          "date": "14 - 04 - 09, 12:12 ص",
+          "line": "المتميِّزة",
+          "url": "https://al-maktaba.org/book/31617/43232"
+        }
+      ],
+      "researched": "2026-12-13"
+    },
+    {
+      "id": "b55",
+      "n": 55,
+      "title": "الوابل الصيب من الكلم الطيب",
+      "author": "ابن قيم الجوزية",
+      "fanRaw": "التزكية والسلوك",
+      "fans": [
+        "التزكية والسلوك"
+      ],
+      "recommendedBy": [
+        "a"
+      ],
+      "editions": [
+        {
+          "id": "hilali",
+          "label": "تحقيق سليم الهلالي",
+          "editors": "سليم الهلالي"
+        },
+        {
+          "id": "qaid",
+          "label": "تحقيق عبدالرحمن قائد، بإشراف بكر أبو زيد",
+          "editors": "عبدالرحمن قائد"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "hilali",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "الوابل الصيب لابن القيم ..(تحقيق سليم الهلالي ) أو (عبدالرحمن قائد بإشراف الشيخ بكر أبو زيد رحمه الله )",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "qaid",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "الوابل الصيب لابن القيم ..(تحقيق سليم الهلالي ) أو (عبدالرحمن قائد بإشراف الشيخ بكر أبو زيد رحمه الله )",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "qaid",
+          "stance": "recommend",
+          "who": "أبو عبدالله الفوزان",
+          "source": "saaid-fawzan-350",
+          "line": "الوابل الصيب ورافع الكلم الطيب (ط. عبد الرحمن بن قائد)",
+          "url": "https://saaid.org/book/14/5814.doc"
+        }
+      ],
+      "researched": "2026-12-14"
+    },
+    {
+      "id": "b56",
+      "n": 56,
+      "title": "مجموع الفتاوى (المجلدان العاشر والحادي عشر)",
+      "author": "ابن تيمية",
+      "fanRaw": "التزكية والسلوك",
+      "fans": [
+        "التزكية والسلوك"
+      ],
+      "recommendedBy": [
+        "a"
+      ],
+      "editions": [
+        {
+          "id": "qasim",
+          "label": "طبعة بإشراف القاسم"
+        },
+        {
+          "id": "kfc",
+          "label": "طبعة مجمع الملك فهد لطباعة المصحف الشريف",
+          "publisher": "مجمع الملك فهد لطباعة المصحف الشريف"
+        },
+        {
+          "id": "wafa",
+          "label": "طبعة دار الوفاء، بتحقيق أنور الباز",
+          "editors": "أنور الباز",
+          "publisher": "دار الوفاء"
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "qasim",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "فتاوى شيخ الإسلام .. طبعة بإشراف القاسم أو طبعة مجمع الملك فهد لطباعة المصحف .",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "kfc",
+          "stance": "recommend",
+          "who": "محمد عبدالله آل سنه",
+          "source": "saaid-63",
+          "line": "فتاوى شيخ الإسلام .. طبعة بإشراف القاسم أو طبعة مجمع الملك فهد لطباعة المصحف .",
+          "url": "https://saaid.org/mktarat/alalm/63.htm",
+          "summary": "رشّحها في مقاله."
+        },
+        {
+          "edition": "wafa",
+          "stance": "recommend",
+          "who": "محمد أفندي",
+          "source": "ahl-hadith",
+          "post": 350,
+          "thread": "31617/31948",
+          "date": "10 - 12 - 05, 03:49 ص",
+          "line": "طبعة دار الوفاء",
+          "url": "https://al-maktaba.org/book/31617/31948"
+        },
+        {
+          "edition": "qasim",
+          "stance": "recommend",
+          "who": "أبو عبيدالله",
+          "source": "ahl-hadith",
+          "post": 353,
+          "thread": "31617/31948",
+          "date": "28 - 03 - 06, 10:12 ص",
+          "line": "ولا أقدم على ابن قاسم أي طبعة",
+          "url": "https://al-maktaba.org/book/31617/31948"
+        },
+        {
+          "edition": "wafa",
+          "stance": "recommend",
+          "who": "هيثم ابن أبي حُسبان",
+          "source": "ahl-hadith",
+          "post": 622,
+          "thread": "31617/36182",
+          "date": "12 - 12 - 06, 05:08 م",
+          "line": "طبعة الوفاء أفضل من القديمة",
+          "url": "https://al-maktaba.org/book/31617/36182"
+        },
+        {
+          "edition": "wafa",
+          "stance": "recommend",
+          "who": "أبو الفرج المنصوري",
+          "source": "ahl-hadith",
+          "post": 625,
+          "thread": "31617/36182",
+          "date": "15 - 12 - 06, 04:39 ص",
+          "line": "بالفعل طبعة الوفاء أفضل",
+          "url": "https://al-maktaba.org/book/31617/36182"
+        },
+        {
+          "edition": "wafa",
+          "stance": "recommend",
+          "who": "فيصل التميمي",
+          "source": "ahl-hadith",
+          "post": 627,
+          "thread": "31617/36182",
+          "date": "15 - 12 - 06, 10:02 ص",
+          "line": "أنا أفضل طبعة الوفاء",
+          "url": "https://al-maktaba.org/book/31617/36182"
+        },
+        {
+          "edition": "wafa",
+          "stance": "recommend",
+          "who": "أنس المغربي",
+          "source": "ahl-hadith",
+          "post": 1073,
+          "thread": "31617/39114",
+          "date": "26 - 11 - 07, 06:38 م",
+          "line": "أحسن وأجود طبعة موجودة",
+          "url": "https://al-maktaba.org/book/31617/39114"
+        }
+      ],
+      "researched": "2026-12-13"
+    },
+    {
+      "id": "usd-al-ghaba",
+      "title": "أُسْد الغابة في معرفة الصحابة",
+      "author": "عز الدين ابن الأثير",
+      "died": "٦٣٠ هـ",
+      "researched": "2026-12-13",
+      "searched": [
+        "المكتبة الشاملة: صفحة المؤلف وبطاقات طبعات الكتاب",
+        "أرشيف ملتقى أهل الحديث (منشور في المكتبة الشاملة الحديثة)",
+        "مواقع فهرسة الكتب والمكتبات الرقمية (الوقفية، الورّاق، مشكاة)",
+        "منصة إكس (تويتر): لم نصل إلى نتائجها؛ البحث فيها يتطلب تسجيل الدخول ولا تظهر تغريداتها في محركات البحث العامة"
+      ],
+      "usedIn": {
+        "project": "khair-alnas",
+        "edition": "ilmiyya",
+        "why": "نصها في المكتبة الشاملة وأرقام صفحاتها موافقة للمطبوع، فيمكن للقارئ التحقق من كل إحالة. هذا اختيار عملي، لا حكم بأنها الأفضل."
+      },
+      "editions": [
+        {
+          "id": "wahbiyya",
+          "label": "المطبعة الوهبية",
+          "publisher": "جمعية المعارف المصرية، المطبعة الوهبية",
+          "place": "القاهرة",
+          "year": "1285–1286 هـ",
+          "volumes": "5",
+          "notes": [
+            "أول طبعة للكتاب.",
+            "اعتمدت عليها طبعة دار الشعب لاحقًا."
+          ],
+          "sources": [
+            {
+              "title": "المكتبة الشاملة: كتب المؤلف",
+              "url": "https://shamela.ws/author/244"
+            },
+            {
+              "title": "الورّاق: بطاقة الكتاب",
+              "url": "https://www.alwaraq.net/books/142"
+            }
+          ]
+        },
+        {
+          "id": "shaab",
+          "label": "طبعة دار الشعب",
+          "editors": "محمد إبراهيم البنا، محمد أحمد عاشور، محمود عبد الوهاب فايد",
+          "publisher": "كتاب الشعب",
+          "place": "القاهرة",
+          "year": "1390–1393 هـ / 1970–1973 م",
+          "volumes": "7",
+          "notes": [
+            "اعتمد محققوها على طبعة الوهبية وعلى نسخة خطية، بحسب بطاقة الكتاب في موقع الورّاق."
+          ],
+          "sources": [
+            {
+              "title": "المكتبة الشاملة: كتب المؤلف",
+              "url": "https://shamela.ws/author/244"
+            },
+            {
+              "title": "الورّاق: بطاقة الكتاب",
+              "url": "https://www.alwaraq.net/books/142"
+            }
+          ]
+        },
+        {
+          "id": "fikr",
+          "label": "طبعة دار الفكر",
+          "editors": "محمد إبراهيم البنا، محمد أحمد عاشور، محمود عبد الوهاب فايد",
+          "publisher": "دار الفكر",
+          "place": "بيروت",
+          "year": "1409 هـ / 1989 م",
+          "volumes": "6",
+          "notes": [
+            "بتحقيق محققي طبعة دار الشعب أنفسهم."
+          ],
+          "sources": [
+            {
+              "title": "المكتبة الشاملة: كتب المؤلف",
+              "url": "https://shamela.ws/author/244"
+            }
+          ]
+        },
+        {
+          "id": "ilmiyya",
+          "label": "طبعة دار الكتب العلمية",
+          "editors": "علي محمد معوض، عادل أحمد عبد الموجود",
+          "publisher": "دار الكتب العلمية",
+          "place": "بيروت",
+          "year": "الأولى، 1415 هـ / 1994 م",
+          "volumes": "7، وصدر لها مجلد فهارس لاحقًا",
+          "notes": [
+            "نصها في المكتبة الشاملة (الكتاب ١١١٠)، وترقيمه موافق للمطبوع."
+          ],
+          "sources": [
+            {
+              "title": "المكتبة الشاملة: كتب المؤلف",
+              "url": "https://shamela.ws/author/244"
+            },
+            {
+              "title": "المكتبة الشاملة: بطاقة الكتاب",
+              "url": "https://shamela.ws/book/1110"
+            }
+          ]
+        },
+        {
+          "id": "ihya",
+          "label": "طبعة دار إحياء التراث العربي",
+          "editors": "عادل أحمد الرفاعي (اعتنى بتصحيحها)",
+          "publisher": "دار إحياء التراث العربي",
+          "place": "بيروت",
+          "year": "الأولى، 1417 هـ / 1996 م",
+          "volumes": "8 (7 ومجلد فهارس)",
+          "sources": [
+            {
+              "title": "المكتبة الشاملة: كتب المؤلف",
+              "url": "https://shamela.ws/author/244"
+            }
+          ]
+        },
+        {
+          "id": "ibnhazm",
+          "label": "طبعة دار ابن حزم",
+          "publisher": "دار ابن حزم",
+          "place": "بيروت",
+          "year": "الأولى، 1433 هـ / 2012 م",
+          "volumes": "مجلد واحد (1656 صفحة)",
+          "notes": [
+            "في مجلد واحد.",
+            "وصفها أحد باعة الكتب بأنها «مشكولة قليلًا جدًا»."
+          ],
+          "sources": [
+            {
+              "title": "المكتبة الوقفية: بطاقة الطبعة",
+              "url": "https://waqfeya.net/book.php?bid=8801"
+            },
+            {
+              "title": "مكتبة سفينة النجاة: صفحة البيع",
+              "url": "https://safinatulnajat.com/shop/%D8%A3%D9%8F%D8%B3%D8%AF%D9%8F-%D8%A7%D9%84%D8%BA%D8%A7%D8%A8%D8%A9-%D9%81%D9%8A-%D9%85%D8%B9%D8%B1%D9%81%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D8%A7%D8%A8%D8%A9/"
+            }
+          ]
+        },
+        {
+          "id": "marifa",
+          "label": "طبعة دار المعرفة",
+          "publisher": "دار المعرفة",
+          "missing": "لم نجد بياناتها (المحقق، السنة، الأجزاء). ورد ذكرها في رأي واحد أدناه."
+        }
+      ],
+      "opinions": [
+        {
+          "edition": "shaab",
+          "stance": "recommend",
+          "who": "خليل بن محمد",
+          "whoDesc": "مشارك في ملتقى أهل الحديث",
+          "date": "2002-07-05",
+          "platform": "ملتقى أهل الحديث",
+          "summary": "أجاب عن سؤال «ما أفضل طبعة لأسد الغابة؟» بأنها طبعة دار الشعب، وذكر أنها في ستة أجزاء.",
+          "url": "https://al-maktaba.org/book/31621/1145"
+        },
+        {
+          "edition": "ihya",
+          "also": [
+            "marifa"
+          ],
+          "stance": "recommend",
+          "criterion": "الإخراج والشكل",
+          "who": "ابن فهيد",
+          "whoDesc": "مشارك في ملتقى أهل الحديث",
+          "date": "2002-07-06",
+          "platform": "ملتقى أهل الحديث",
+          "quote": "أجمل ما رأيت طبعة دار إحياء التراث أو دار المعرفة",
+          "summary": "فضّلهما من جهة الجمال، ولم يذكر التحقيق.",
+          "url": "https://al-maktaba.org/book/31621/1145"
+        }
+      ],
+      "fanRaw": "السير والتراجم",
+      "fans": [
+        "السير والتراجم"
+      ],
+      "recommendedBy": [],
+      "pilot": true
+    }
+  ],
+  "groups": [
+    {
+      "id": "aqeedah",
+      "title": "العقيدة",
+      "fans": [
+        "العقيدة"
+      ]
+    },
+    {
+      "id": "quran",
+      "title": "القرآن وعلومه",
+      "fans": [
+        "التفسير",
+        "التجويد"
+      ]
+    },
+    {
+      "id": "hadith",
+      "title": "الحديث وعلومه",
+      "fans": [
+        "الحديث",
+        "مصطلح الحديث"
+      ]
+    },
+    {
+      "id": "fiqh",
+      "title": "الفقه",
+      "fans": [
+        "فقه العبادات",
+        "الفقه الحنبلي",
+        "الفقه الحنفي",
+        "الفقه المالكي",
+        "الفقه الشافعي",
+        "الفرائض"
+      ]
+    },
+    {
+      "id": "usul",
+      "title": "أصول الفقه",
+      "fans": [
+        "أصول الفقه"
+      ]
+    },
+    {
+      "id": "arabic",
+      "title": "اللغة العربية",
+      "fans": [
+        "النحو",
+        "الأدب"
+      ]
+    },
+    {
+      "id": "tazkiya",
+      "title": "التزكية والسلوك",
+      "fans": [
+        "التزكية والسلوك"
+      ]
+    },
+    {
+      "id": "siyar",
+      "title": "السير والتراجم",
+      "fans": [
+        "السير والتراجم"
+      ]
+    }
+  ],
+  "bookSources": [
+    {
+      "id": "a",
+      "code": "أ",
+      "title": "الشيخ الدكتور عبدالمحسن القاسم",
+      "fileLabel": "مقطع اليوتيوب الأول – التفريغ المرسل",
+      "url": "https://www.youtube.com/watch?v=tdmFfGxdzTg"
+    },
+    {
+      "id": "b",
+      "code": "ب",
+      "title": "الشيخ عثمان الخميس",
+      "fileLabel": "مقطع اليوتيوب الثاني – التفريغ المرسل",
+      "url": "https://www.youtube.com/watch?v=1Iy9vcnoiSs"
+    },
+    {
+      "id": "c",
+      "code": "ج",
+      "title": "الشيخ عبدالعزيز بن باز",
+      "fileLabel": "فتوى الشيخ عبد العزيز بن باز",
+      "url": "https://binbaz.org.sa/fatwas/20842/ما-الكتب-التي-ينصح-بها-طالب-العلم-المبتدى"
+    }
+  ],
+  "recSources": [
+    {
+      "id": "saaid-63",
+      "title": "دليلك إلى أفضل الطبعات لأمهات الكتب",
+      "author": "محمد عبدالله آل سنه",
+      "site": "صيد الفوائد",
+      "url": "https://saaid.org/mktarat/alalm/63.htm",
+      "archived": "2026-12-13",
+      "file": "sources/tabaat/archive/saaid-63.txt"
+    },
+    {
+      "id": "khudair-alukah",
+      "title": "اللباب في الكلام على الكتب والطبعات للشيخ عبدالكريم الخضير",
+      "author": "الشيخ عبدالكريم الخضير",
+      "site": "المجلس العلمي",
+      "url": "https://majles.alukah.net/archive/index.php/t-106338.html",
+      "archived": "2026-12-13",
+      "file": "sources/tabaat/archive/alukah-t106338-khudair.txt"
+    },
+    {
+      "id": "ahl-hadith",
+      "title": "أرشيف ملتقى أهل الحديث",
+      "site": "ملتقى أهل الحديث (المكتبة الشاملة الحديثة)",
+      "url": "https://al-maktaba.org/book/31617",
+      "archived": "2026-12-13",
+      "file": "sources/tabaat/archive/ahl-hadith/threads.json"
+    },
+    {
+      "id": "saaid-fawzan-350",
+      "title": "دليلك إلى أكثر من 350 كتاب مع الطبعات الحديثة",
+      "author": "أبو عبدالله الفوزان",
+      "site": "صيد الفوائد",
+      "url": "https://saaid.org/book/14/5814.doc",
+      "archived": "2026-12-14",
+      "file": "sources/tabaat/archive/saaid-5814-fawzan.txt"
+    }
+  ]
+}
