@@ -167,10 +167,9 @@ P_BY['uthman']['parents'] = ['arwa-kurayz']
 # ---- ترتيب الزوجات على سياق الكتاب («ثم»)، والأولاد على ترتيب ذكرهم، وأزواج البنات على ترتيب زواجهم ----
 for i, w in enumerate(['khadija', 'sawda', 'aisha', 'hafsa', 'zaynab-khuzayma', 'umm-salama', 'zaynab-jahsh', 'umm-habiba', 'juwayriya', 'maymuna', 'safiyya'], 1):
     P_BY[w]['kw']['n'] = i
-for i, d_ in enumerate(['zaynab', 'ruqayya', 'ummkulthum', 'fatima'], 1): P_BY[d_]['kw']['n'] = i
-P_BY['zaynab']['kw']['badge'] = 'الكبرى'
-for i, s_ in enumerate(['qasim', 'abdullah-son'], 1): P_BY[s_]['kw']['n'] = i
-P_BY['harith']['kw']['badge'] = 'الأكبر'
+# إذا لم يُذكر إلا الأكبر: يأخذ رقم 1 وحده، ولا يُرقَّم الباقون
+P_BY['zaynab']['kw']['n'] = 1    # «وأكبرهن زينب بلا خلاف»
+P_BY['harith']['kw']['n'] = 1    # «والحارث وهو أكبر ولد عبد المطلب»
 P_BY['ruqayya']['spouses'] = ['utba', 'uthman']
 P_BY['ummkulthum']['spouses'] = ['utayba', 'uthman']
 # أزواج زوجاته قبله، كما ذكرهم الكتاب (معرّف إن كان في الشجرة، وإلا الاسم)
