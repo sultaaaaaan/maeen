@@ -232,6 +232,8 @@ def name_re(names):
 def render(t, rx=None):
     t = html.escape(t, quote=False)
     t = re.sub(r'\s*[⟪⟫]\s*', ' ', t)
+    # الآيات في نص الشاملة بين قوسين معكوسين ) ... ( : تُعرض بين قوسي المصحف
+    t = re.sub(r'\)\s*([^()]+?)\s*\(', lambda m: ' <span class="hl-ayah">﴿' + m.group(1) + '﴾</span> ', t)
     if rx: t = rx.sub(lambda m: (m.group(1) or '') + '<mark class="nm">' + m.group(2) + '</mark>', t)
     t = re.sub(r'^\s*[\d١-٩]+\s*[\d١-٩]*\s*-\s*', '', t)
     return re.sub(r'\s+([،.؛:])', r'\1', re.sub(r'[ \u00a0]{2,}', ' ', t)).strip()
