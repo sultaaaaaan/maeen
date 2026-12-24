@@ -23,6 +23,8 @@ ROUTES = {
     "edition-book": "#/project/tabaat/b/usd-al-ghaba",
     "mustalah": "#/project/mustalah",
     "mustalah-term": "#/project/mustalah/t/mursal",
+    "nasab": "#/project/nasab",
+    "nasab-person": "#/project/nasab/p/abbas",
     "settings": "#/settings",
     "about": "#/about",
     "missing": "#/nope",

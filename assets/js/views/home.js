@@ -8,6 +8,7 @@ import { getPeopleData } from '../core/people.js';
 import { projectCard } from './parts.js';
 import { getEditionsData } from './editions.js';
 import { getTermsData } from './mustalah.js';
+import { getNasab } from './nasab.js';
 
 export async function home() {
   const [cfg, projects, books] = await Promise.all([getConfig(), getProjects(), getBooks()]);
@@ -23,6 +24,10 @@ export async function home() {
     if (p.datasets?.includes('terms')) {
       const d = await getTermsData(p.id).catch(() => null);
       return d ? { n: d.terms.length, label: 'مصطلحًا' } : null;
+    }
+    if (p.datasets?.includes('nasab')) {
+      const d = await getNasab(p.id).catch(() => null);
+      return d ? { n: d.people.length, label: 'اسمًا' } : null;
     }
     return { n: books.filter((b) => b.project === p.id).length, label: 'مصدرًا' };
   }));

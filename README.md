@@ -1,6 +1,4 @@
-# مَعين — مشاريع وأدوات معرفية لطلبة العلم الشرعي
-
-المشاريع الحالية: «خير الناس» (الصحابة في أُسْد الغابة)، و«دليل الطبعات»، و«مصطلح الحديث» (كتاب ابن عثيمين).
+# المعرفة — منصة معرفية إسلامية
 
 موقع ثابت (Static) عربي أولًا، بلا اعتماديات برمجية ولا خطوة بناء. يعمل على أي استضافة ثابتة: GitHub Pages أو Netlify أو Cloudflare Pages أو Nginx.
 
@@ -9,6 +7,7 @@
 يجب تشغيل الموقع عبر خادم ويب، لأن فتح `index.html` مباشرة يمنع المتصفح من تحميل ملفات المحتوى:
 
 ```bash
+cd site
 python3 -m http.server 8000
 # ثم افتح http://localhost:8000
 ```
@@ -34,8 +33,7 @@ docs/                   التوثيق والقرارات وسجل التعدي�
 ```bash
 node scripts/validate-content.mjs          # بنية المحتوى + مطابقة النصوص للمصدر
 python3 tests/smoke.py http://localhost:8000          # كل الصفحات × جوال/حاسوب × فاتح/داكن
-python3 tests/interactions.py http://localhost:8000   # 88 اختبارًا للوظائف التفاعلية
-python3 scripts/mustalah/verify.py                     # مطابقة نصوص «مصطلح الحديث» للكتاب
+python3 tests/interactions.py http://localhost:8000   # 44 اختبارًا للوظائف التفاعلية
 ```
 
 تحتاج الاختبارات إلى `pip install playwright` ومتصفح Chrome.

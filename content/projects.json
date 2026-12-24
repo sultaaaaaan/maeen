@@ -42,6 +42,20 @@
         "terms"
       ],
       "art": "chain"
+    },
+    {
+      "id": "nasab",
+      "title": "شجرة النسب",
+      "subtitle": "نسب النبي ﷺ وأهل بيته",
+      "description": "شجرة عائلة النبي ﷺ: آباؤه وأعمامه وزوجاته وأولاده وأزواج بناته، وما قاله المصدر عن كل اسم بنصه.",
+      "color": "purple",
+      "icon": "tree",
+      "status": "تجريبي",
+      "order": 4,
+      "datasets": [
+        "nasab"
+      ],
+      "art": "family"
     }
   ]
 }

@@ -14,6 +14,7 @@ import { settings } from './views/settings.js';
 import { about } from './views/about.js';
 import { editionsIndex, bookEditions } from './views/editions.js';
 import { termsHome, termView } from './views/mustalah.js';
+import { nasabHome, nasabPerson } from './views/nasab.js';
 import { peopleIndex, personView, tribesView, compareView, treeView } from './views/people.js';
 
 route('/', home);
@@ -22,6 +23,7 @@ route('/project/:id', async (ctx) => {
   if (p?.datasets?.includes('people')) return peopleIndex(ctx);
   if (p?.datasets?.includes('editions')) return editionsIndex(ctx);
   if (p?.datasets?.includes('terms')) return termsHome(ctx);
+  if (p?.datasets?.includes('nasab')) return nasabHome(ctx);
   return projectView(ctx);
 });
 route('/book/:id', bookView);
@@ -36,13 +38,14 @@ route('/project/:id/tree', treeView);
 route('/project/:id/mine', mineView);
 route('/project/:id/b/:book', bookEditions);
 route('/project/:id/t/:term', termView);
+route('/project/:id/p/:person', nasabPerson);
 
 const TABS = [
   { path: '/', label: 'المشاريع', icon: 'project', match: (p) => p === '/' || p.startsWith('/project') || p.startsWith('/book') || p.startsWith('/read') },
   { path: '/settings', label: 'الإعدادات', icon: 'gear', match: (p) => p.startsWith('/settings') || p.startsWith('/about') },
 ];
 // عمق كل مسار لتحديد اتجاه حركة الانتقال (دخول أو رجوع)
-const depth = (p) => (p.startsWith('/read') || /\/person\//.test(p) ? 3 : p.startsWith('/book') || /\/(tribes|compare|tree|mine|t|b)\//.test(p + '/') ? 2 : p.startsWith('/project') || p.startsWith('/about') ? 1 : 0);
+const depth = (p) => (p.startsWith('/read') || /\/person\//.test(p) ? 3 : p.startsWith('/book') || /\/(tribes|compare|tree|mine|t|b|p)\//.test(p + '/') ? 2 : p.startsWith('/project') || p.startsWith('/about') ? 1 : 0);
 
 function shell(cfg) {
   document.getElementById('app').innerHTML = `
