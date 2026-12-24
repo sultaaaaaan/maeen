@@ -68,7 +68,9 @@ function famCard(me, spouses = [], kids = [], { single = 'أولاده' } = {}) 
   return `<div class="nb-card">
     <div class="nb-card-me">${me}</div>
     ${spouses.map((sp) => `<div class="nb-sp">${RINGS}${sp.html}${kidsHTML(sp.kids || [], sp.kids?.length > 1 ? 'أولادهما' : 'ولدهما')}</div>`).join('')}
-    ${kidsHTML(kids, single)}
+    ${spouses.length && kids.length
+      ? `<div class="nb-sp nb-rest-kids"><span class="nb-down-cap">${single}</span><div class="nb-kids">${kids.join('')}</div></div>`
+      : kidsHTML(kids, single)}
   </div>`;
 }
 
@@ -231,14 +233,39 @@ function method(d) {
 const mark = `<svg class="nb-mark" viewBox="0 0 120 44" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M60 12V22M24 22H96M24 22V32M60 22V32M96 22V32"/></g><circle cx="60" cy="8" r="6" fill="currentColor"/>${[24, 60, 96].map((x) => `<circle cx="${x}" cy="36" r="5" fill="var(--bg)" stroke="currentColor" stroke-width="2"/>`).join('')}</svg>`;
 
 const MODE_KEY = 'maeen.nasab.full';
-const getFull = () => { try { return localStorage.getItem(MODE_KEY) === '1'; } catch { return false; } };
-const setFull = (v) => { try { localStorage.setItem(MODE_KEY, v ? '1' : '0'); } catch { /* لا شيء */ } };
+// العرض: '0' الأساسية، '1' الكاملة، 'c' شجرة الخلفاء
+const getView = () => { try { const v = localStorage.getItem(MODE_KEY); return v === '1' || v === 'c' ? v : '0'; } catch { return '0'; } };
+const setView = (v) => { try { localStorage.setItem(MODE_KEY, v); } catch { /* لا شيء */ } };
+
+// ---------- شجرة الخلفاء الأربعة ----------
+function cNode(x, extra = '') {
+  const cls = x.cls === 'prophet' ? ' self' : x.cls === 'caliph' ? ' caliph' : x.wife ? ' wife' : '';
+  return `<span class="nb-node${cls}${extra}">${x.n ? `<span class="nb-n">${x.n}</span>` : ''}${esc(x.name)}${x.note && !x.kids ? `<small class="nb-note2">${esc(x.note)}</small>` : ''}</span>`;
+}
+function ocTree(x) {
+  // الأبناء يُعكسون لأن الشجرة تُرسم من اليسار، فيظهر الأول في اليمين
+  const kids = x.kids ? `<ul>${[...x.kids].reverse().map(ocTree).join('')}</ul>` : '';
+  return `<li><div class="oc-cell">${cNode(x)}${x.note && x.kids ? `<small class="oc-note">${esc(x.note)}</small>` : ''}</div>${kids}</li>`;
+}
+function caliphsHTML(d) {
+  const c = d.caliphs;
+  const fam = (f) => famCard(cNode({ name: f.name, cls: 'caliph' }),
+    f.spouses.map((sp) => ({ html: cNode(sp), kids: (sp.kids || []).map((k) => cNode(k, ' sm')) })),
+    (f.kids || []).map((k) => cNode(k, ' sm')), { single: 'وأولاد آخرون' });
+  return `<section class="nb-caliphs" aria-label="شجرة الخلفاء الأربعة">
+    <div class="oc-scroll"><div class="oc"><ul>${ocTree(c.tree)}</ul></div></div>
+    <p class="nb-famnote"><span class="lg-c"></span>الخلفاء الأربعة <span class="lg-p"></span>النبي ﷺ. السلاسل كما ذكرها الكتاب في أول باب كل خليفة، ونسب عمر على أول ما ذكره فيه.</p>
+    <h2 class="mt-h2 nb-c-h">أسرهم</h2>
+    <div class="nb-cards nb-c-fams">${c.families.map(fam).join('')}</div>
+    <p class="nb-famnote">الأزواج هنا من نص الكتاب على أنهن أمهات أولاد بأعيانهم، ثم «أولاد آخرون» لم يُسمِّ الكتاب أمهاتهم في هذا الموضع. الرقم في أزواج عثمان ترتيب نص عليه الكتاب، والذهبي لزوجات النبي ﷺ.</p>
+  </section>`;
+}
 
 export async function nasabHome(ctx) {
   const pid = ctx.params.id;
   const [project, d] = await Promise.all([getProject(pid), getNasab(pid)]);
   if (!project) return null;
-  const full = getFull();
+  const view = getView();
   return {
     title: project.title,
     back: { href: href('/'), label: 'الرئيسية' },
@@ -249,11 +276,13 @@ export async function nasabHome(ctx) {
         <p class="nb-tag">اضغط على أي اسم ليتضح أقاربه وصلته بالنبي ﷺ، ثم افتح صفحته لتقرأ ترجمته.</p>
         <button class="guide-btn" type="button" data-guide>${icon('info')}<span>المصدر والمنهج</span></button>
         <div class="mt-seg nb-seg" role="radiogroup" aria-label="تفصيل الشجرة">
-          <button type="button" role="radio" data-full="0" aria-checked="${!full}">الشجرة الأساسية</button>
-          <button type="button" role="radio" data-full="1" aria-checked="${full}">الشجرة كاملة</button>
+          <button type="button" role="radio" data-full="0" aria-checked="${view === '0'}"><span class="w">الشجرة </span>الأساسية</button>
+          <button type="button" role="radio" data-full="1" aria-checked="${view === '1'}"><span class="w">الشجرة </span>كاملة</button>
+          <button type="button" role="radio" data-full="c" aria-checked="${view === 'c'}">الخلفاء الأربعة</button>
         </div>
       </section>
-      <div class="nb-scroll${full ? ' is-full' : ''}" data-scroll>${treeHTML(d)}</div>
+      <div class="nb-scroll${view === '1' ? ' is-full' : ''}" data-scroll${view === 'c' ? ' hidden' : ''}>${treeHTML(d)}</div>
+      <div data-caliphs${view === 'c' ? '' : ' hidden'}>${caliphsHTML(d)}</div>
       <div class="nb-panel glass" data-panel hidden></div>`,
     mount(root) {
       const scroll = root.querySelector('[data-scroll]');
@@ -266,12 +295,21 @@ export async function nasabHome(ctx) {
       ro.observe(tree);
       document.fonts?.ready.then(redraw);
 
+      const centerOc = () => requestAnimationFrame(() => {
+        const sc = root.querySelector('.oc-scroll');
+        if (!sc || sc.scrollWidth <= sc.clientWidth) return;
+        sc.scrollLeft = (getComputedStyle(sc).direction === 'rtl' ? -1 : 1) * (sc.scrollWidth - sc.clientWidth) / 2;
+      });
+      if (view === 'c') centerOc();
       root.querySelector('[data-guide]').addEventListener('click', () => sheet({ title: 'المصدر والمنهج', body: method(d) }));
       root.querySelector('.nb-seg').addEventListener('click', (e) => {
         const b = e.target.closest('button'); if (!b) return;
-        const on = b.dataset.full === '1';
-        setFull(on);
-        scroll.classList.toggle('is-full', on);
+        const v = b.dataset.full;
+        setView(v);
+        scroll.hidden = v === 'c';
+        root.querySelector('[data-caliphs]').hidden = v !== 'c';
+        scroll.classList.toggle('is-full', v === '1');
+        if (v === 'c') { clear(); centerOc(); }
         root.querySelectorAll('.nb-seg button').forEach((x) => x.setAttribute('aria-checked', String(x === b)));
         redraw();
       });

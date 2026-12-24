@@ -203,7 +203,7 @@ NAMES = {
 # ---- أشجار الأسر في صفحات الأشخاص (scripts/nasab/families.py) ----
 import sys
 sys.path.insert(0, os.path.dirname(__file__))
-from families import FAMILY, walk
+from families import FAMILY, walk, CALIPH_TREE, CALIPH_TREE_PARAS, CALIPH_FAMILIES, walk_tree, walk_caliph
 P_BY['juwayriya']['paras'].append(3576)   # أختها عمرة، تتمة ترجمتها
 P_BY['maymuna']['paras'].insert(1, 3578)   # أختها سلمى بنت عميس، تتمة ترجمتها
 WIVES_IDS = {'khadija', 'sawda', 'aisha', 'hafsa', 'zaynab-khuzayma', 'umm-salama', 'zaynab-jahsh', 'umm-habiba', 'juwayriya', 'maymuna', 'safiyya', 'mariya'}
@@ -214,6 +214,16 @@ for pid_, fam in FAMILY.items():
         assert nz(x['key'].replace('ﷺ', '')).strip() in blob, (pid_, x['key'])   # كل اسم في الشجرة مذكور في ترجمته
         x.pop('key')
         if x.get('id') in WIVES_IDS and not x.get('self'): x['wife'] = True
+
+def _check(names, paras, label):
+    blob = re.sub(r'[⟪⟫]', '', nz(' '.join(B[k]['t'] for k in paras)))
+    for x in names:
+        assert nz(x['key'].replace('ﷺ', '')).strip() in blob, (label, x['key'])
+        x.pop('key')
+        if x.get('id') in WIVES_IDS: x['wife'] = True
+_check(list(walk_tree(CALIPH_TREE)), CALIPH_TREE_PARAS, 'شجرة الخلفاء')
+for f in CALIPH_FAMILIES:
+    _check(list(walk_caliph(f)), f.pop('paras'), f['name'])
 
 # ---------- العرض ----------
 DIA = '[\u064B-\u0652\u0670]*'
@@ -297,7 +307,7 @@ for x in people:
 
 meta = {'book': {'title': 'الجوهرة في نسب النبي وأصحابه العشرة', 'author': 'محمد بن أبي بكر الأنصاري التلمساني المعروف بالبُرّي', 'died': 'بعد 645هـ',
                  'editor': 'د. محمد التونجي', 'publisher': 'دار الرفاعي، الرياض', 'edition': 'الأولى، 1403هـ - 1983م', 'shamela': 'https://shamela.ws/book/26484'},
-        'chain': [c for c, _ in CHAIN], 'people': people}
+        'chain': [c for c, _ in CHAIN], 'caliphs': {'tree': CALIPH_TREE, 'families': CALIPH_FAMILIES}, 'people': people}
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 json.dump(meta, open(OUT, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print(len(people), 'شخصًا،', sum(len(x.get('text', [])) for x in people), 'فقرة')

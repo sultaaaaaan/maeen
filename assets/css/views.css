@@ -824,3 +824,39 @@
 }
 
 .pbuh { font-size: .5em; vertical-align: .35em; margin-inline-start: .12em; }
+
+/* شجرة الخلفاء: مخطط هرمي بخطوط موحّدة */
+.nb-caliphs { --c: #8944ab; --oc: color-mix(in srgb, var(--c) 45%, transparent); padding-bottom: 120px; }
+:root[data-theme="dark"] .nb-caliphs { --c: #c99ae6; }
+.oc-scroll { overflow-x: auto; margin-inline: calc(var(--s-4) * -1); padding: var(--s-5) var(--s-4) var(--s-3); }
+.oc { direction: ltr; display: flex; justify-content: center; min-width: max-content; margin: 0 auto; }
+.oc ul { display: flex; justify-content: center; padding: 18px 0 0; margin: 0; position: relative; }
+.oc > ul { padding-top: 0; }
+.oc li { list-style: none; position: relative; padding: 18px 5px 0; display: flex; flex-direction: column; align-items: center; }
+.oc > ul > li { padding-top: 0; }
+.oc li::before, .oc li::after { content: ''; position: absolute; top: 0; width: 50%; height: 18px; border-top: 1.6px solid var(--oc); }
+.oc li::before { right: 50%; }
+.oc li::after { left: 50%; border-left: 1.6px solid var(--oc); }
+.oc li:only-child::before, .oc li:only-child::after { border-top: 0; }
+.oc li:only-child::before { display: none; }
+.oc li:first-child::before, .oc li:last-child::after { border: 0 none; }
+.oc li:last-child::before { border-right: 1.6px solid var(--oc); border-radius: 0 8px 0 0; }
+.oc li:first-child::after { border-radius: 8px 0 0 0; }
+.oc li:only-child::after { border-radius: 0; }
+.oc ul ul::before { content: ''; position: absolute; top: 0; left: 50%; height: 18px; border-left: 1.6px solid var(--oc); }
+.oc > ul > li::before, .oc > ul > li::after { display: none; }
+.oc-cell { direction: rtl; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.oc-cell .nb-node { cursor: default; }
+.oc-note { font-size: 10.5px; font-weight: 700; color: var(--c); white-space: nowrap; }
+.nb-node.caliph { border: 2px solid #248a3d; background: color-mix(in srgb, #248a3d 12%, var(--bg-2)); color: #1d6f31; font-weight: 800; }
+:root[data-theme="dark"] .nb-node.caliph { border-color: #4cd964; color: #7ee28f; background: color-mix(in srgb, #4cd964 12%, var(--bg-2)); }
+.nb-caliphs .nb-node.self { font-size: var(--t-subhead); padding: 8px 16px; border-radius: 14px; }
+.lg-c, .lg-p { display: inline-block; width: 14px; height: 10px; border-radius: 4px; vertical-align: -1px; margin-inline: 4px 4px; }
+.lg-c { border: 2px solid #248a3d; background: color-mix(in srgb, #248a3d 15%, transparent); }
+.lg-p { background: var(--c); margin-inline-start: 10px; }
+.nb-c-h { margin-top: var(--s-8); }
+.nb-c-fams { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.nb-c-fams .nb-card > .nb-card-me .nb-node { cursor: default; }
+@media (max-width: 760px) { .nb-c-fams { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 460px) { .nb-c-fams { grid-template-columns: 1fr; } }
+@media (max-width: 460px) { .nb-seg .w { display: none; } }
