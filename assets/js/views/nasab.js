@@ -1,6 +1,6 @@
 // مشروع «شجرة النسب»: شجرة عائلة النبي ﷺ من كتاب «الجوهرة في نسب النبي وأصحابه العشرة» للبُرّي.
 // الشجرة الأساسية: الأقارب إلى الدرجة الثالثة، والزوجات، والأولاد، وأزواج البنات، والأحفاد.
-// الشجرة الكاملة تضيف عمود النسب إلى عدنان، وأمهات الأعمام. وفي صفحة كل اسم: ما قاله الكتاب عنه بنصه.
+// الشجرة الكاملة تضيف عمود النسب إلى عدنان وأمهات الأعمام وأبناء العمومة. وفي صفحة كل اسم: ترجمته بنص الكتاب.
 // الصلات المكتوبة (عمّه، جدّه…) وترتيب الشجرة من عملنا، ولا نعرض أرقام صفحات الكتاب (بطلب صاحب المشروع).
 import { icon } from '../core/icons.js';
 import { esc } from '../core/util.js';
@@ -31,6 +31,7 @@ const BY_MOTHER = [
   [null, ['zubayr-am']],
 ];
 const DAUGHTERS = ['zaynab', 'ruqayya', 'ummkulthum', 'fatima'];
+const COUSIN_PARENTS = ['abutalib', 'abbas', 'hamza', 'harith', 'abulahab', 'atika', 'umayma', 'bayda', 'barra-am', 'safiyya-am', 'arwa'];
 const pHref = (pid, id) => href(`/project/${pid}/p/${id}`);
 const plain = (h) => h.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/&quot;/g, '"');
 
@@ -51,9 +52,11 @@ function pathTo(d, from, to = 'prophet') {
 }
 
 // ---------- عُقد الشجرة ----------
-function node(d, id, cls = '') {
+function node(d, id, cls = '', n = d.byId.get(id).n) {
   const p = d.byId.get(id);
-  return `<button type="button" class="nb-node${p.f ? ' f' : ''}${cls ? ' ' + cls : ''}" data-id="${id}" aria-label="${esc(p.full)}، ${esc(p.rel || '')}">${esc(p.short)}</button>`;
+  const num = n ? `<span class="nb-n" aria-hidden="true">${n}</span>` : '';
+  const badge = p.badge ? `<small class="nb-badge">${esc(p.badge)}</small>` : '';
+  return `<button type="button" class="nb-node${p.f ? ' f' : ''}${cls ? ' ' + cls : ''}" data-id="${id}" aria-label="${n ? `${n}. ` : ''}${esc(p.full)}، ${esc(p.rel || '')}${p.badge ? '، ' + esc(p.badge) : ''}">${num}${esc(p.short)}${badge}</button>`;
 }
 const couple = (d, a, b, anchor, extra = '') => `<div class="nb-couple" data-a="${anchor}">${node(d, a)}<span class="nb-ring" aria-hidden="true"></span>${node(d, b)}${extra}</div>`;
 
@@ -66,7 +69,7 @@ function treeHTML(d) {
     const hs = dg.spouses || [];
     const gk = (dg.children || []);
     return `<div class="nb-fam" data-a="fam-${id}">
-      <div class="nb-fam-top">${node(d, id)}<span class="nb-ring" aria-hidden="true"></span><span class="nb-hus">${hs.map((h) => node(d, h, h === 'utba' || h === 'utayba' ? 'prev' : '')).join('')}</span></div>
+      <div class="nb-fam-top">${node(d, id)}<span class="nb-ring" aria-hidden="true"></span><span class="nb-hus">${hs.map((h, i) => node(d, h, h === 'utba' || h === 'utayba' ? 'prev' : '', hs.length > 1 ? i + 1 : null)).join('')}</span></div>
       ${gk.length ? `<div class="nb-fam-kids">${gk.map((g) => node(d, g, 'sm')).join('')}</div>` : ''}
     </div>`;
   };
@@ -107,12 +110,20 @@ function treeHTML(d) {
     </div>
 
     <div class="nb-row nb-kids">
-      <div class="nb-box" data-a="kids-khadija"><span class="nb-cap">أولاده من خديجة</span><div class="nb-wrap">${of('khadija').map((k) => node(d, k)).join('')}</div></div>
+      <div class="nb-box" data-a="kids-khadija"><span class="nb-cap">أولاده من خديجة</span>
+        <div class="nb-kidrows"><div><span class="nb-sub">بنوه</span><div class="nb-wrap">${of('khadija').filter((k) => !d.byId.get(k).f).map((k) => node(d, k)).join('')}</div></div>
+        <div><span class="nb-sub">بناته</span><div class="nb-wrap">${of('khadija').filter((k) => d.byId.get(k).f).map((k) => node(d, k)).join('')}</div></div></div></div>
       <div class="nb-box" data-a="kids-mariya"><span class="nb-cap">ومن مارية</span><div class="nb-wrap">${of('mariya').map((k) => node(d, k)).join('')}</div></div>
     </div>
 
     <div class="nb-row nb-fams" aria-label="بناته وأزواجهن وأولادهن">
       <div class="nb-fams-grid" data-a="fams">${DAUGHTERS.map(daughterCard).join('')}</div>
+    </div>
+    <div class="nb-row full-only">
+      <div class="nb-box nb-cousins" data-a="cousins">
+        <span class="nb-cap">أبناء عمومته وعمّاته</span>
+        <div class="nb-cgrid">${COUSIN_PARENTS.map((pa) => `<div class="nb-cfam">${node(d, pa, 'sm par')}<div class="nb-wrap">${(d.byId.get(pa).children || []).map((k) => node(d, k, 'sm')).join('')}</div></div>`).join('')}</div>
+      </div>
     </div>
   </div>`;
 }
@@ -132,6 +143,7 @@ function drawLines(tree) {
     return tree.querySelector(`[data-a="${k}"]`);
   };
   const vis = (e) => e && e.offsetParent !== null;
+  const narrow = box.width < 620;
   const rect = (k) => {
     if (k.startsWith('pair:')) {
       const [, a, b] = k.split(':');
@@ -139,17 +151,17 @@ function drawLines(tree) {
       if (!vis(A) || !vis(Bn)) return null;
       const ra = A.getBoundingClientRect(), rb = Bn.getBoundingClientRect();
       const x = (ra.left + ra.right + rb.left + rb.right) / 4, y = (ra.top + ra.bottom) / 2;
-      return { left: x, right: x, width: 0, top: y, bottom: y };
+      return { r: { left: x, right: x, width: 0, top: y, bottom: y }, row: A.closest('.nb-row') };
     }
     const e = el(k);
-    return vis(e) ? e.getBoundingClientRect() : null;
+    return vis(e) ? { r: e.getBoundingClientRect(), row: e.closest('.nb-row') } : null;
   };
-  const narrow = box.width < 620;
   let out = '';
   for (const [a, b, kind] of EDGES) {
-    const ra = rect(a), rb = rect(b);
-    if (!ra || !rb) continue;
+    const A = rect(a), Bq = rect(b);
+    if (!A || !Bq) continue;
     if (b === 'kin' && narrow) continue; // في الشاشة الضيقة يأتي صندوق الأعمام تحت الوالدين
+    const ra = A.r, rb = Bq.r;
     if (kind === 'h') { // رابط الزواج بين عنصرين متجاورين
       const [r1, r2] = ra.left < rb.left ? [ra, rb] : [rb, ra];
       const y = (ra.top + ra.bottom) / 2 - box.top;
@@ -158,7 +170,9 @@ function drawLines(tree) {
     }
     const x1 = ra.left + ra.width / 2 - box.left, y1 = ra.bottom - box.top;
     const x2 = rb.left + rb.width / 2 - box.left, y2 = rb.top - box.top;
-    const ym = Math.min(y1 + 16, (y1 + y2) / 2);
+    // ينعطف الخط في الفراغ بين الصفين، لا تحت العنصر مباشرة، حتى لا يمر بصندوق مجاور
+    const rowB = A.row && A.row !== Bq.row ? A.row.getBoundingClientRect().bottom - box.top : null;
+    const ym = rowB != null && y2 > rowB + 6 ? rowB + (y2 - rowB) / 2 : Math.min(y1 + 16, (y1 + y2) / 2);
     const r = Math.max(0, Math.min(8, Math.abs(x2 - x1) / 2, (y2 - ym) / 2, (ym - y1)));
     const s = Math.sign(x2 - x1);
     out += Math.abs(x2 - x1) < 1
@@ -170,22 +184,23 @@ function drawLines(tree) {
   svg.innerHTML = out;
 }
 
-// ---------- لوحة الاسم المختار ----------
+// ---------- لوحة الاسم المختار (صغيرة) ----------
 function panelHTML(d, pid, id) {
   const p = d.byId.get(id);
   const path = id === 'prophet' ? [] : pathTo(d, id);
-  const first = p.text?.[0] ? plain(p.text[0].html) : '';
-  const cut = first.length > 170 ? first.slice(0, 170).replace(/\s+\S*$/, '') + ' …' : first;
   return `<div class="nb-panel-in">
-    <div class="nb-panel-head">
-      <div><h2>${esc(p.full)}</h2>${p.rel ? `<span class="nb-rel">${esc(p.rel)}</span>` : ''}</div>
-      <button class="sheet-close" type="button" data-clear aria-label="إلغاء الاختيار">${icon('close')}</button>
+    <div class="nb-panel-row">
+      <b>${esc(p.short)}</b>${p.rel ? `<span class="nb-rel">${esc(p.rel)}</span>` : ''}
+      <a class="nb-go" href="${pHref(pid, id)}">التفاصيل ${icon('chevronNext')}</a>
+      <button class="nb-x" type="button" data-clear aria-label="إلغاء الاختيار">${icon('close')}</button>
     </div>
-    ${path.length > 1 ? `<p class="nb-path" aria-label="الصلة">${path.map((x) => `<span>${esc(d.byId.get(x).short)}</span>`).join('<i aria-hidden="true">←</i>')}</p>` : ''}
-    ${cut ? `<p class="nb-snip">${esc(cut)}</p>` : ''}
-    <a class="nb-more" href="${pHref(pid, id)}">ما قاله الكتاب عنه ${icon('chevronNext')}</a>
+    ${path.length > 2 ? `<p class="nb-path" aria-label="الصلة">${path.map((x) => `<span>${esc(d.byId.get(x).short)}</span>`).join('<i aria-hidden="true">←</i>')}</p>` : ''}
+    <p class="nb-legend"><span class="lg kin"></span>أقاربه المباشرون <span class="lg path"></span>طريق صلته بالنبي ﷺ</p>
   </div>`;
 }
+// وسم القرابة فوق كل قريب مباشر، بالنسبة إلى الاسم المختار
+const tagOf = (p, kin, sel) => (sel.parents || []).includes(kin.id) ? (kin.f ? 'أمه' : 'أبوه')
+  : (sel.spouses || []).includes(kin.id) ? (kin.f ? 'زوجته' : 'زوجها') : (kin.f ? 'بنته' : 'ابنه');
 
 function method(d) {
   const b = d.book;
@@ -195,9 +210,11 @@ function method(d) {
     <h3>كيف بنينا الشجرة؟</h3>
     <ul class="guide-bullets">
       <li>الأسماء والقرابات مأخوذة مما ذكره الكتاب. أما ترتيب الشجرة وعبارات الصلة مثل «عمّه» و«جدّه الرابع» فمن عملنا للتوضيح.</li>
-      <li>الشجرة الأساسية تعرض الأقارب إلى الدرجة الثالثة، والزوجات، والأولاد، وأزواج البنات، والأحفاد. والشجرة الكاملة تضيف عمود النسب إلى عدنان وأمهات الأعمام.</li>
-      <li>في صفحة كل اسم ننقل ما قاله الكتاب عنه بنصه، ونتحقق آليًا من مطابقة كل فقرة لنص الكتاب. وإذا اقتطعنا من فقرة وضعنا «…» موضع المحذوف.</li>
-      <li>لا نعرض ما في الكتاب عن الموالي والخدم والخيل، ولا ما خرج عن شجرة العائلة.</li>
+      <li>الشجرة الأساسية تعرض الأقارب إلى الدرجة الثالثة، والزوجات، والأولاد، وأزواج البنات، والأحفاد. والشجرة الكاملة تضيف عمود النسب إلى عدنان، وأمهات الأعمام، وأبناء العمومة.</li>
+      <li>في صفحة كل اسم ننقل ما في الكتاب عنه بنصه، ونتحقق آليًا من مطابقة كل فقرة لنص الكتاب، ونلوّن اسم صاحب الصفحة حيث ورد.</li>
+      <li>الأرقام الصغيرة في الدوائر ترتيب من عندنا مبني على الكتاب: الزوجات على سياقه (خديجة، ثم سودة، ثم عائشة…)، وأزواج البنات على ترتيب زواجهم، وأولاد أبي طالب على ما نص عليه من أعمارهم. وأولاد النبي ﷺ على ترتيب ذكرهم فيه: الكتاب نص على أن زينب أكبر البنات، ولم ينص على ترتيب الباقين ولا على ترتيب البنين بين البنات.</li>
+      <li>نعرض أبناء العمومة (الدرجة الرابعة) في «الشجرة كاملة».</li>
+      <li>لا نعرض ما في الكتاب عن الخيل، ولا ما خرج عن شجرة العائلة.</li>
       <li>الشجرة تكتب الاسم مختصرًا، والاسم الكامل في صفحته.</li>
     </ul>
   </div>`;
@@ -221,7 +238,7 @@ export async function nasabHome(ctx) {
       <section class="nb-hero">
         ${mark}
         <h1 class="nb-title" data-collapse>${esc(project.title)}</h1>
-        <p class="nb-tag">اضغط على أي اسم لترى صلته بالنبي ﷺ، ثم افتح صفحته لتقرأ ما قاله الكتاب عنه.</p>
+        <p class="nb-tag">اضغط على أي اسم ليتضح أقاربه وصلته بالنبي ﷺ، ثم افتح صفحته لتقرأ ترجمته.</p>
         <button class="guide-btn" type="button" data-guide>${icon('info')}<span>المصدر والمنهج</span></button>
         <div class="mt-seg nb-seg" role="radiogroup" aria-label="تفصيل الشجرة">
           <button type="button" role="radio" data-full="0" aria-checked="${!full}">الشجرة الأساسية</button>
@@ -253,7 +270,7 @@ export async function nasabHome(ctx) {
 
       const clear = () => {
         tree.classList.remove('has-sel');
-        tree.querySelectorAll('.nb-node').forEach((n) => n.classList.remove('sel', 'kin', 'onpath'));
+        tree.querySelectorAll('.nb-node').forEach((n) => { n.classList.remove('sel', 'kin', 'onpath'); delete n.dataset.tag; });
         panel.hidden = true;
       };
       const select = (id) => {
@@ -265,10 +282,16 @@ export async function nasabHome(ctx) {
           const x = n.dataset.id;
           n.classList.toggle('sel', x === id);
           n.classList.toggle('kin', kin.has(x));
-          n.classList.toggle('onpath', path.has(x) && x !== id);
+          n.classList.toggle('onpath', path.has(x) && x !== id && !kin.has(x));
+          if (kin.has(x)) n.dataset.tag = tagOf(null, d.byId.get(x), p); else delete n.dataset.tag;
         });
+
         panel.innerHTML = panelHTML(d, pid, id);
         panel.hidden = false;
+        // إن غطّت اللوحة الاسم المختار، مرّر الصفحة حتى يظهر فوقها
+        const r = [...tree.querySelectorAll('.nb-node.sel')].find((n) => n.offsetParent)?.getBoundingClientRect();
+        const limit = panel.getBoundingClientRect().top - 24;
+        if (r && (r.bottom > limit || r.top < 70)) window.scrollBy({ top: r.top - Math.max(90, (limit - r.height) / 2), behavior: 'smooth' });
       };
       tree.addEventListener('click', (e) => {
         const n = e.target.closest('.nb-node');
@@ -289,11 +312,21 @@ export async function nasabPerson(ctx) {
   const [project, d] = await Promise.all([getProject(pid), getNasab(pid)]);
   const p = d.byId.get(ctx.params.person);
   if (!project || !p) return null;
-  const chips = (ids) => ids.map((x) => { const o = d.byId.get(x); return `<a class="nb-chip${o.f ? ' f' : ''}" href="${pHref(pid, x)}">${esc(o.short)}</a>`; }).join('');
-  const rels = [
-    ['والداه', p.parents], [p.f ? 'زوجها' : 'زوجاته', p.spouses], ['أولاده', p.children],
-  ].filter(([, v]) => v?.length);
-  if (p.id === 'prophet') rels[1] = ['زوجاته', [...p.spouses, 'mariya']];
+  const chips = (ids, num) => ids.map((x, i) => {
+    if (!d.byId.has(x)) return `<span class="nb-chip plain">${esc(x)}</span>`;
+    const o = d.byId.get(x);
+    const n = num ? (ids.length > 1 ? i + 1 : null) : o.n;
+    return `<a class="nb-chip${o.f ? ' f' : ''}" href="${pHref(pid, x)}">${n ? `<span class="nb-n">${n}</span>` : ''}${esc(o.short)}</a>`;
+  }).join('');
+  const isWife = p.tier === 'wife';
+  const kids = p.children || [];
+  const rels = [];
+  if (p.parents?.length) rels.push(['والداه', chips(p.parents)]);
+  if (p.id === 'prophet') rels.push(['زوجاته', chips([...p.spouses, 'mariya'])]);
+  else if (p.spouses?.length) rels.push([p.f ? (p.spouses.length > 1 ? 'أزواجها' : 'زوجها') : (p.spouses.length > 1 ? 'زوجاته' : 'زوجته'), chips(p.spouses, p.f)]);
+  if (isWife && p.id !== 'mariya') rels.push(['أزواجها قبله ﷺ', p.before ? chips(p.before) : `<span class="nb-none">${esc(p.beforeNote || 'لم يذكر الكتاب لها زوجًا قبله')}</span>`]);
+  if (isWife) rels.push(['أولادها منه ﷺ', kids.length ? chips(kids) : '<span class="nb-none">لم يكن لها منه ولد</span>']);
+  else if (kids.length) rels.push([p.f ? 'أولادها' : 'أولاده', chips(kids)]);
   const path = p.id === 'prophet' ? [] : pathTo(d, p.id);
   const body = (p.text || []).map((t) => `<p class="${t.poem ? 'nb-poem' : ''}">${t.html}</p>`).join('');
   return {
@@ -306,11 +339,11 @@ export async function nasabPerson(ctx) {
         ${p.rel ? `<span class="nb-rel big">${esc(p.rel)}</span>` : ''}
         ${path.length > 1 ? `<p class="nb-path" aria-label="الصلة">${path.map((x) => x === p.id ? `<span>${esc(d.byId.get(x).short)}</span>` : `<a href="${pHref(pid, x)}">${esc(d.byId.get(x).short)}</a>`).join('<i aria-hidden="true">←</i>')}</p>` : ''}
       </header>
-      ${rels.length ? `<section class="nb-rels">${rels.map(([l, ids]) => `<div><span class="nb-cap">${l}</span><div class="nb-wrap">${chips(ids)}</div></div>`).join('')}</section>` : ''}
+      ${rels.length ? `<section class="nb-rels">${rels.map(([l, h]) => `<div><span class="nb-cap">${l}</span><div class="nb-wrap">${h}</div></div>`).join('')}</section>` : ''}
       ${p.note ? `<p class="nb-note"><span class="mt-tags">تلخيص</span>${esc(p.note)}</p>` : ''}
       <section aria-labelledby="h-said">
-        <h2 id="h-said" class="mt-h2">ما قاله الكتاب</h2>
-        <blockquote class="nb-said prose"><span class="mt-tagv">نص الكتاب</span>${body}</blockquote>
+        <h2 id="h-said" class="mt-h2">${p.f ? 'ترجمتها' : 'ترجمته'}</h2>
+        <blockquote class="nb-said prose"><span class="mt-tagv">نص منقول</span>${body}</blockquote>
       </section>`,
   };
 }

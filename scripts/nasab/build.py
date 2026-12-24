@@ -11,13 +11,13 @@ OUT = 'content/projects/nasab/tree.json'
 
 def nz(s): return re.sub(r'[\u064B-\u0652]', '', s)
 
-AMINA_DEATH = (3503, [(None, 'فتوفيت وهو معها،'), ('فكفله', None)])
+AMINA_DEATH = 3503
 ORD = 'الأول الثاني الثالث الرابع الخامس السادس السابع الثامن التاسع العاشر'.split()
 ORD += ['الحادي عشر'] + [o + ' عشر' for o in ORD[1:9]] + ['العشرون']
 # (id, اسم الشجرة, الاسم الكامل, الصلة, الطبقة, الآباء, الأزواج, الفقرات, كلمة يجب أن ترد في نصه)
 P = []
-def p(id, short, full, rel, tier, parents=(), spouses=(), paras=(), key=None, note=None):
-    P.append(dict(id=id, short=short, full=full, rel=rel, tier=tier, parents=list(parents), spouses=list(spouses), paras=list(paras), key=key or short, note=note))
+def p(id, short, full, rel, tier, parents=(), spouses=(), paras=(), key=None, note=None, names=(), **kw):
+    P.append(dict(id=id, short=short, full=full, rel=rel, tier=tier, parents=list(parents), spouses=list(spouses), paras=list(paras), key=key or short, note=note, names=list(names), kw=kw))
 
 # ---- سلسلة الآباء (من عبد مناف إلى عدنان) ----
 CHAIN = [('adnan', 'عدنان'), ('maad', 'معد'), ('nizar', 'نزار'), ('mudar', 'مضر'), ('ilyas', 'إلياس'), ('mudrika', 'مدركة'),
@@ -56,7 +56,7 @@ p('harith', 'الحارث', 'الحارث بن عبد المطلب', 'عمّه',
 p('zubayr-am', 'الزبير', 'الزبير بن عبد المطلب', 'عمّه', 'g1', AM, [], [3186, 3476], 'الزبير')
 p('abutalib', 'أبو طالب', 'أبو طالب عبد مناف بن عبد المطلب', 'عمّه', 'g1', AM + ['fatima-amr'], [], list(range(3385, 3406)) + [3197, 3198, 3505, 3509, 3510], 'أبو طالب')
 p('hamza', 'حمزة', 'حمزة بن عبد المطلب', 'عمّه', 'g1', AM + ['hala'], [], list(range(3206, 3227)) + [3199], 'حمزة')
-p('abbas', 'العباس', 'العباس بن عبد المطلب', 'عمّه', 'g1', AM + ['nutayla'], [], list(range(3227, 3250)) + [3251, 3252, 3200, 3201], 'العباس')
+p('abbas', 'العباس', 'العباس بن عبد المطلب', 'عمّه', 'g1', AM + ['nutayla'], [], list(range(3227, 3253)) + [3200, 3201], 'العباس')
 p('dirar', 'ضرار', 'ضرار بن عبد المطلب', 'عمّه', 'g1', AM + ['nutayla'], [], [3439, 3186, 3200], 'ضرار')
 p('muqawwim', 'المقوّم', 'المقوّم بن عبد المطلب', 'عمّه', 'g1', AM + ['hala'], [], [3440, 3199], 'المقوَّم')
 p('abulahab', 'أبو لهب', 'أبو لهب عبد العزى بن عبد المطلب', 'عمّه', 'g1', AM + ['lubna'], [], [3441, 3442, 3203, 3186], 'أبو لهب')
@@ -80,20 +80,20 @@ p('prophet', 'محمد ﷺ', 'محمد رسول الله ﷺ', '', 'self', ['abd
 WIVES = [
   ('khadija', 'خديجة', 'خديجة بنت خويلد', [3523, 3524, 3525, 3526, 3527, 3528, 3506]),
   ('sawda', 'سودة', 'سودة بنت زمعة', [3529, 3530, 3531]),
-  ('aisha', 'عائشة', 'عائشة بنت أبي بكر الصديق', [3532, 3533, 3534, 3535, 3536, 3537, 3538, 3539, 3540]),
+  ('aisha', 'عائشة', 'عائشة بنت أبي بكر الصديق', [3532, 3533, 3534, 3535, 3536, 3537, 3538, 3539, 3540, 3541]),
   ('hafsa', 'حفصة', 'حفصة بنت عمر بن الخطاب', [3542, 3543, 3544]),
   ('zaynab-khuzayma', 'زينب بنت خزيمة', 'زينب بنت خزيمة الهلالية', [3545, 3579, 3587]),
-  ('umm-salama', 'أم سلمة', 'أم سلمة هند بنت أبي أمية', [3546, 3550, 3551, 3552, 3553, 3554, 3555, 3556, 3557]),
+  ('umm-salama', 'أم سلمة', 'أم سلمة هند بنت أبي أمية', [3546, 3550, 3551, 3552, 3553, 3554, 3555, 3556, 3557, 3558]),
   ('zaynab-jahsh', 'زينب بنت جحش', 'زينب بنت جحش', [3559, 3561, 3563, 3564, 3565, 3566, 3481]),
   ('umm-habiba', 'أم حبيبة', 'أم حبيبة رملة بنت أبي سفيان', [3567, 3568, 3569, 3570, 3571]),
   ('juwayriya', 'جويرية', 'جويرية بنت الحارث', [3572, 3573, 3574, 3575]),
-  ('maymuna', 'ميمونة', 'ميمونة بنت الحارث الهلالية', [3577, 3579, 3580, 3581]),
+  ('maymuna', 'ميمونة', 'ميمونة بنت الحارث الهلالية', [3577, 3579, 3580, 3581, 3582]),
   ('safiyya', 'صفية', 'صفية بنت حيي بن أخطب', [3583, 3584, 3585, 3586]),
 ]
 KEYW = {'zaynab-khuzayma': 'زينب بنت خزيمة', 'umm-salama': 'أم سلمة', 'zaynab-jahsh': 'زينب بنت جحش', 'umm-habiba': 'أم حبيبة', 'juwayriya': 'جوير'}
 for id, sh, full, k in WIVES:
     p(id, sh, full, 'زوجته', 'wife', [], ['prophet'], k, KEYW.get(id, sh))
-p('mariya', 'مارية', 'مارية القبطية', 'سُرّيّته، أم ابنه إبراهيم', 'wife', [], ['prophet'], [3593, (3594, [('أهداها', 'سيرين.'), ('وأمسك', 'إبراهيم،')]), 3596, 3526], 'مارية')
+p('mariya', 'مارية', 'مارية القبطية', 'سُرّيّته، أم ابنه إبراهيم', 'wife', [], ['prophet'], [3593, 3594, 3596, 3526], 'مارية')
 
 # ---- الأولاد ----
 p('qasim', 'القاسم', 'القاسم ابن رسول الله ﷺ', 'ابنه', 'child', ['prophet', 'khadija'], [], [3527, 3524], 'القاسم')
@@ -103,7 +103,7 @@ p('zaynab', 'زينب', 'زينب بنت رسول الله ﷺ', 'ابنته', '
 p('ruqayya', 'رقية', 'رقية بنت رسول الله ﷺ', 'ابنته', 'child', ['prophet', 'khadija'], ['uthman', 'utba'], [3526, 3443, 4144, 4150, 4041], 'رق')
 p('ummkulthum', 'أم كلثوم', 'أم كلثوم بنت رسول الله ﷺ', 'ابنته', 'child', ['prophet', 'khadija'], ['uthman', 'utayba'], [3526, 3448, 4041], 'كلثوم')
 p('fatima', 'فاطمة', 'فاطمة بنت رسول الله ﷺ', 'ابنته', 'child', ['prophet', 'khadija'], ['ali'], [3526, 3524] + list(range(4208, 4225)), 'فاطمة')
-p('ibrahim', 'إبراهيم', 'إبراهيم ابن رسول الله ﷺ', 'ابنه', 'child', ['prophet', 'mariya'], [], [3526, (3594, [('وأمسك', 'إبراهيم،'), ('ولما مات', None)]), (3595, [('ما رأيت أحدا كان أرحم', None)])], 'إبراهيم')
+p('ibrahim', 'إبراهيم', 'إبراهيم ابن رسول الله ﷺ', 'ابنه', 'child', ['prophet', 'mariya'], [], [3526, 3594, 3595], 'إبراهيم')
 
 # ---- أزواج البنات ----
 p('abulas', 'أبو العاص', 'أبو العاص بن الربيع', 'زوج ابنته زينب', 'inlaw', [], ['zaynab'], [255, 256, 257], 'أبو العاصي')
@@ -121,14 +121,104 @@ p('muhsin', 'محسّن', 'محسّن بن علي', 'حفيده من فاطمة'
 p('ummkulthum-ali', 'أم كلثوم', 'أم كلثوم الكبرى بنت علي', 'حفيدته من فاطمة', 'grand', ['ali', 'fatima'], [], [4223, 4227], 'أمَّ كلثوم')
 p('zaynab-ali', 'زينب', 'زينب الكبرى بنت علي', 'حفيدته من فاطمة', 'grand', ['ali', 'fatima'], [], [4224, 4227], 'زينب')
 
-F = {'salma', 'fatima-amr', 'barra-uzza', 'amina', 'atika', 'umayma', 'bayda', 'barra-am', 'arwa', 'safiyya-am', 'hala', 'nutayla', 'samra', 'lubna',
+# ---- أبناء عمومته وعماته (الدرجة الرابعة) ----
+def c(id, short, full, parent, paras, key=None, f=False, names=(), **kw):
+    aunt = parent in ('atika', 'umayma', 'bayda', 'barra-am', 'safiyya-am', 'arwa')
+    rel = ('بنت ' if f else 'ابن ') + ('عمّته ' if aunt else 'عمّه ') + P_BY[parent]['short']
+    p(id, short, full, rel, 'cousin', [parent], [], paras, key, names=names, **kw)
+    if f: F.add(id)
+P_BY = {x['id']: x for x in P}
+F = set()
+c('talib', 'طالب', 'طالب بن أبي طالب', 'abutalib', [3403, 3404, 3405, 3406, 3407, 3408, 3409, 3410], n=1)
+c('aqil', 'عقيل', 'عقيل بن أبي طالب', 'abutalib', [3414, 3415, 3416, 3417, 3418, 3419, 3404], n=2)
+c('jafar', 'جعفر', 'جعفر بن أبي طالب', 'abutalib', [3420, 3436, 3404], n=3)
+c('ummhani', 'أم هانئ', 'أم هانئ بنت أبي طالب', 'abutalib', [3438, 3404], 'هانئ', f=True)
+c('fadl', 'الفضل', 'الفضل بن العباس', 'abbas', [3260, 3261, 3262, 3251])
+c('ibnabbas', 'عبد الله', 'عبد الله بن عباس', 'abbas', list(range(3263, 3314)) + [3251], 'عبد الله بن عباس', names=['عبد الله بن عباس', 'ابن عباس'])
+c('ubaydullah-abbas', 'عبيد الله', 'عبيد الله بن عباس', 'abbas', list(range(3351, 3367)) + [3251], 'عبيد الله')
+c('qutham', 'قثم', 'قثم بن عباس', 'abbas', list(range(3367, 3373)) + [3251], 'قُثَمْ', names=['قثم'])
+c('abdrahman-abbas', 'عبد الرحمن', 'عبد الرحمن بن عباس', 'abbas', [3373, 3251], 'عبد الرحمن')
+c('mabad', 'معبد', 'معبد بن العباس', 'abbas', [3373, 3251], 'معبد')
+c('umama-hamza', 'أمامة', 'أمامة بنت حمزة (أم أبيها)', 'hamza', [3226], 'أُمامة', f=True, names=['أمامة', 'أم أبيها'])
+c('abusufyan-h', 'أبو سفيان', 'أبو سفيان بن الحارث', 'harith', list(range(3451, 3467)) + [3450], 'أبو سفيان', names=['أبو سفيان', 'أبي سفيان', 'أبا سفيان'])
+c('nawfal', 'نوفل', 'نوفل بن الحارث', 'harith', list(range(3467, 3474)) + [3450], 'نوفل')
+c('rabia', 'ربيعة', 'ربيعة بن الحارث', 'harith', [3475, 3476, 3477, 3450], 'ربيعة')
+c('abdshams-h', 'عبد شمس', 'عبد شمس (عبد الله) بن الحارث', 'harith', [3474, 3450], 'عبد شمس')
+c('arwa-h', 'أروى', 'أروى بنت الحارث', 'harith', [3450], 'أروى', f=True)
+c('muattib', 'معتّب', 'معتّب بن أبي لهب', 'abulahab', [3447, 3442], 'معتِّب', names=['معتب'])
+c('abdullah-abiumayya', 'عبد الله', 'عبد الله بن أبي أمية', 'atika', [3547, 3548, 3480], 'عبد الله بن أبي أمية', names=['عبد الله بن أبي أمية'])
+c('zuhayr', 'زهير', 'زهير بن أبي أمية', 'atika', [3547, 3480], 'زهير')
+c('muhajir', 'المهاجر', 'المهاجر بن أبي أمية', 'atika', [3547, 3480], 'المهاجر')
+c('abdullah-jahsh', 'عبد الله', 'عبد الله بن جحش', 'umayma', [3481, 3545], 'عبد الله بن جحش', names=['عبد الله بن جحش', 'عبد الله'])
+c('abuahmad', 'أبو أحمد', 'أبو أحمد بن جحش', 'umayma', [3481], 'أبي أحمد', names=['أبي أحمد', 'أبو أحمد'])
+c('ubaydullah-jahsh', 'عبيد الله', 'عبيد الله بن جحش', 'umayma', [3481, 3567], 'عبيد الله')
+c('arwa-kurayz', 'أروى', 'أروى بنت كريز', 'bayda', [3482, 4040], 'أروى', f=True)
+c('abusalama', 'أبو سلمة', 'أبو سلمة بن عبد الأسد', 'barra-am', [3551, 3550, 3483], 'أبا سلمة', names=['أبو سلمة', 'أبي سلمة', 'أبا سلمة'])
+c('abusabra', 'أبو سبرة', 'أبو سبرة بن أبي رهم', 'barra-am', [3483], 'سَبرة', names=['أبا سبرة', 'أبو سبرة'])
+c('zubayr-awwam', 'الزبير', 'الزبير بن العوام', 'safiyya-am', [3484, 307], 'الزُّبير', names=['الزبير'])
+c('tulayb', 'طليب', 'طليب بن عمير', 'arwa', [3485], 'طُليب', names=['طليب', 'طليبا'])
+# من هم في الشجرة أصلًا ويُعدّون من أبناء العمومة أيضًا
+P_BY = {x['id']: x for x in P}
+P_BY['ali']['kw']['n'] = 4
+P_BY['zaynab-jahsh']['parents'] = ['umayma']
+P_BY['utba']['parents'] = P_BY['utayba']['parents'] = ['abulahab']
+P_BY['uthman']['parents'] = ['arwa-kurayz']
+
+# ---- ترتيب الزوجات على سياق الكتاب («ثم»)، والأولاد على ترتيب ذكرهم، وأزواج البنات على ترتيب زواجهم ----
+for i, w in enumerate(['khadija', 'sawda', 'aisha', 'hafsa', 'zaynab-khuzayma', 'umm-salama', 'zaynab-jahsh', 'umm-habiba', 'juwayriya', 'maymuna', 'safiyya'], 1):
+    P_BY[w]['kw']['n'] = i
+for i, d_ in enumerate(['zaynab', 'ruqayya', 'ummkulthum', 'fatima'], 1): P_BY[d_]['kw']['n'] = i
+P_BY['zaynab']['kw']['badge'] = 'الكبرى'
+for i, s_ in enumerate(['qasim', 'abdullah-son'], 1): P_BY[s_]['kw']['n'] = i
+P_BY['harith']['kw']['badge'] = 'الأكبر'
+P_BY['ruqayya']['spouses'] = ['utba', 'uthman']
+P_BY['ummkulthum']['spouses'] = ['utayba', 'uthman']
+# أزواج زوجاته قبله، كما ذكرهم الكتاب (معرّف إن كان في الشجرة، وإلا الاسم)
+BEFORE = {
+  'khadija': ['أبو هالة زرارة بن تباش التميمي', 'عتيق بن عائذ المخزومي'],
+  'sawda': ['السكران بن عمرو'],
+  'hafsa': ['خنيس بن حذافة السهمي'],
+  'zaynab-khuzayma': ['abdullah-jahsh', 'وقيل: الطفيل بن الحارث ثم أخوه عبيدة بن الحارث'],
+  'umm-salama': ['abusalama'],
+  'zaynab-jahsh': ['زيد بن حارثة'],
+  'umm-habiba': ['ubaydullah-jahsh'],
+  'juwayriya': ['مسافع بن صفوان المصطلقي'],
+  'maymuna': ['أبو رهم بن عبد العزى'],
+  'safiyya': ['كنانة بن أبي الحقيق'],
+}
+BEFORE_NOTE = {'aisha': 'لم يتزوج ﷺ بكرًا غيرها'}
+for w, v in BEFORE.items(): P_BY[w]['kw']['before'] = v
+for w, v in BEFORE_NOTE.items(): P_BY[w]['kw']['beforeNote'] = v
+
+F |= {'salma', 'fatima-amr', 'barra-uzza', 'amina', 'atika', 'umayma', 'bayda', 'barra-am', 'arwa', 'safiyya-am', 'hala', 'nutayla', 'samra', 'lubna',
      'khadija', 'sawda', 'aisha', 'hafsa', 'zaynab-khuzayma', 'umm-salama', 'zaynab-jahsh', 'umm-habiba', 'juwayriya', 'maymuna', 'safiyya', 'mariya',
      'zaynab', 'ruqayya', 'ummkulthum', 'fatima', 'umama', 'ummkulthum-ali', 'zaynab-ali'}
+# أسماء إضافية تُلوَّن في النص
+NAMES = {
+  'prophet': ['رسول الله', 'محمد'], 'abutalib': ['أبو طالب', 'أبي طالب', 'أبا طالب'], 'abulahab': ['أبو لهب', 'أبي لهب', 'أبا لهب'],
+  'abulas': ['أبو العاصي', 'أبي العاصي', 'أبا العاصي'], 'abdullah-son': ['عبد الله', 'الطيب', 'الطاهر'], 'juwayriya': ['جويرة', 'جويرية'],
+  'zaynab-jahsh': ['زينب'], 'zaynab-khuzayma': ['زينب'], 'hasan': ['حسن'], 'husayn': ['حسين'], 'muhsin': ['محسنا', 'محسن'],
+  'fatima-amr': ['فاطمة بنت عمرو'], 'barra-uzza': ['برة'], 'barra-am': ['برة'], 'muqawwim': ['المقوم'], 'ghaydaq': ['الغيداق', 'حجل'],
+  'umama': ['أمامة'], 'abdullah-uthman': ['عبد الله الأصغر'], 'safiyya-am': ['صفية'], 'utayba': ['عتيبة'],
+}
 # ---------- العرض ----------
-def render(t):
+DIA = '[\u064B-\u0652\u0670]*'
+def name_re(names):
+    alts = []
+    for n in sorted({nz(x).replace('ﷺ', '').strip() for x in names if x}, key=len, reverse=True):
+        pat = ''
+        for ch in n:
+            if ch == ' ': pat += '\\s+'
+            elif ch in 'اأإآ': pat += '[اأإآ]' + DIA
+            elif ch in 'ةه': pat += '[ةه]' + DIA
+            else: pat += re.escape(ch) + DIA
+        alts.append(pat + '(?:ا' + DIA + ')?')
+    return re.compile('(?<!أبو )(?<!أبي )(?<!أبا )(?<![\u0621-\u064A\u064B-\u0652])([وفبلك]' + DIA + ')?(' + '|'.join(alts) + ')(?![\u0621-\u064A])')
+
+def render(t, rx=None):
     t = html.escape(t, quote=False)
-    t = re.sub(r'⟪\s*(.*?)\s*⟫', lambda m: f' <b class="lead">{m.group(1).strip()}</b> ' if len(m.group(1)) <= 40 else f' {m.group(1)} ', t)
-    t = t.replace('⟪', '').replace('⟫', '')
+    t = re.sub(r'\s*[⟪⟫]\s*', ' ', t)
+    if rx: t = rx.sub(lambda m: (m.group(1) or '') + '<mark class="nm">' + m.group(2) + '</mark>', t)
     t = re.sub(r'^\s*[\d١-٩]+\s*[\d١-٩]*\s*-\s*', '', t)
     return re.sub(r'\s+([،.؛:])', r'\1', re.sub(r'[ \u00a0]{2,}', ' ', t)).strip()
 
@@ -154,26 +244,30 @@ for x in P:
         return (' … '.join(out)) + (' …' if cuts[-1][1] is not None else '')
     blob = nz(' '.join(piece(k) for k in ks))
     assert nz(x['key']) in blob, (x['id'], x['key'])
-    for k in ks:
-        assert not re.match(r'^⟪?\s*و?من موالي', B[k]['t']), (x['id'], k)
+    rx = name_re([x['short']] + x['names'] + NAMES.get(x['id'], []))
     body = []
     for k in ks:
         t = piece(k)
         if t.startswith('['): continue
         if k == 83: t = '⟪محمد رسول الله⟫ ' + t   # تتمة العنوان الذي قبله في الكتاب
-        item = {'html': render(t), 'k': k}
+        # الفقرة المقطوعة بحدّ صفحة في الشاملة تُوصل بما بعدها
+        if body and body[-1]['k'] + 1 == k and not re.search(r'[.!؟?"»\)]\s*$', B[body[-1]['k']]['t']) and not poem(t) and not body[-1].get('poem'):
+            body[-1]['html'] += ' ' + render(t, rx); body[-1]['k'] = k; continue
+        item = {'html': render(t, rx), 'k': k}
         if spec[k]: item['cut'] = True
         if poem(t): item['poem'] = True
         body.append(item)
     people.append({k: v for k, v in dict(id=x['id'], f=(x['id'] in F) or None, short=x['short'], full=x['full'], rel=x['rel'], tier=x['tier'],
-                   parents=x['parents'], spouses=x['spouses'], note=x['note'], text=body).items() if v not in (None, [])})
+                   parents=x['parents'], spouses=x['spouses'], note=x['note'], text=body, **x['kw']).items() if v not in (None, [])})
 
 # الأولاد يُحسبون من الآباء
 kids = {}
 for x in people:
     for pa in x.get('parents', []): kids.setdefault(pa, []).append(x['id'])
 for x in people:
-    if x['id'] in kids: x['children'] = kids[x['id']]
+    if x['id'] in kids:
+        byid = {y['id']: y for y in people}
+        x['children'] = sorted(kids[x['id']], key=lambda k: (byid[k].get('n') or 99, kids[x['id']].index(k)))
 
 meta = {'book': {'title': 'الجوهرة في نسب النبي وأصحابه العشرة', 'author': 'محمد بن أبي بكر الأنصاري التلمساني المعروف بالبُرّي', 'died': 'بعد 645هـ',
                  'editor': 'د. محمد التونجي', 'publisher': 'دار الرفاعي، الرياض', 'edition': 'الأولى، 1403هـ - 1983م', 'shamela': 'https://shamela.ws/book/26484'},
