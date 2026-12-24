@@ -200,43 +200,20 @@ NAMES = {
   'fatima-amr': ['فاطمة بنت عمرو'], 'barra-uzza': ['برة'], 'barra-am': ['برة'], 'muqawwim': ['المقوم'], 'ghaydaq': ['الغيداق', 'حجل'],
   'umama': ['أمامة'], 'abdullah-uthman': ['عبد الله الأصغر'], 'safiyya-am': ['صفية'], 'utayba': ['عتيبة'],
 }
-# ---- أسرة ميمونة كما في ترجمتها (تجربة: شجرة خاصة في صفحة الشخص) ----
-def m(name, id=None, key=None, n=None, **kw):
-    return {k: v for k, v in dict(name=name, id=id, key=key or name, n=n, **kw).items() if v is not None}
-FAMILY = {'maymuna': {
-  'paras': [3577, 3578, 3579, 3581],
-  'mother': m('هند بنت عوف', key='هند بنت عوف'),
-  'motherNote': 'أمّهن كلّهن',
-  'groups': [
-    {'label': 'أخواتها لأبيها وأمها', 'father': m('الحارث بن حزن'), 'members': [
-      m('ميمونة', 'maymuna', self=True, spouses=[m('محمد ﷺ', 'prophet', key='رسول الله')]),
-      m('لبابة الكبرى', spouses=[m('العباس', 'abbas', key='العباس بن عبد المطلب')], kids=[m('عبد الله بن عباس', 'ibnabbas', key='خالة عبد الله بن عباس')]),
-      m('لبابة الصغرى', spouses=[m('الوليد بن المغيرة')], kids=[m('خالد بن الوليد', key='أم خالد')]),
-      m('عصماء', spouses=[m('أبي بن خلف')], kids=[m('أبو أبي', key='أبا أبي')]),
-      m('عزة', spouses=[m('زياد بن عبد الله الهلالي', key='زياد بن عبد الله بن مالك الهلالي')]),
-    ]},
-    {'label': 'أختاها لأمها', 'father': m('عميس', key='بنت عميس'), 'members': [
-      m('أسماء', key='أسماء بنت عميس', spouses=[m('جعفر', 'jafar', key='جعفر بن أبي طالب', n=1), m('أبو بكر', key='أبو بكر الصديق', n=2), m('علي', 'ali', key='علي بن أبي طالب', n=3)]),
-      m('سلمى', key='سلمى بنت عميس', spouses=[m('حمزة', 'hamza', key='حمزة بن عبد المطلب', n=1), m('شداد بن الهادي', n=2)], kids=[m('عبد العزيز بن شداد', key='فولدت له عبد العزيز')]),
-    ]},
-    {'label': 'أختها لأمها', 'father': m('خزيمة', key='زينب بنت خزيمة'), 'members': [
-      m('زينب بنت خزيمة', 'zaynab-khuzayma', spouses=[m('محمد ﷺ', 'prophet', key='رسول الله')]),
-    ]},
-  ],
-  'extra': {'label': 'من بني أخواتها الذين دخلوا قبرها', 'people': [m('ابن عباس', 'ibnabbas'), m('يزيد بن الأشم'), m('عبد الله بن شداد بن الهادي')]},
-}}
-def _all(fam):
-    yield fam['mother']
-    for g in fam['groups']:
-        yield g['father']
-        for x in g['members']:
-            yield x; yield from x.get('spouses', []); yield from x.get('kids', [])
-    yield from fam['extra']['people']
+# ---- أشجار الأسر في صفحات الأشخاص (scripts/nasab/families.py) ----
+import sys
+sys.path.insert(0, os.path.dirname(__file__))
+from families import FAMILY, walk
+P_BY['juwayriya']['paras'].append(3576)   # أختها عمرة، تتمة ترجمتها
+P_BY['maymuna']['paras'].insert(1, 3578)   # أختها سلمى بنت عميس، تتمة ترجمتها
+WIVES_IDS = {'khadija', 'sawda', 'aisha', 'hafsa', 'zaynab-khuzayma', 'umm-salama', 'zaynab-jahsh', 'umm-habiba', 'juwayriya', 'maymuna', 'safiyya', 'mariya'}
 for pid_, fam in FAMILY.items():
-    blob = nz(' '.join(B[k]['t'] for k in fam['paras'])).replace('ُ', '')
-    for x in _all(fam):
-        assert nz(x['key'].replace('ﷺ', '')).strip() in blob, (pid_, x['key'])   # كل اسم في الشجرة مذكور في ترجمتها
+    ks = [e if isinstance(e, int) else e[0] for e in P_BY[pid_]['paras']]
+    blob = nz(' '.join(B[k]['t'] for k in ks))
+    for x in walk(fam):
+        assert nz(x['key'].replace('ﷺ', '')).strip() in blob, (pid_, x['key'])   # كل اسم في الشجرة مذكور في ترجمته
         x.pop('key')
+        if x.get('id') in WIVES_IDS and not x.get('self'): x['wife'] = True
 
 # ---------- العرض ----------
 DIA = '[\u064B-\u0652\u0670]*'

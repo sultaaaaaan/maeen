@@ -779,3 +779,48 @@
 .nb-node.self-sm { background: var(--c); color: #fff; border-color: var(--c); }
 .nb-fextra { text-align: center; }
 .nb-famnote { margin-top: var(--s-3); font-size: var(--t-footnote); color: var(--label-2); text-align: center; }
+
+/* بطاقة الأسرة: الشخص ← زوجه ← أولادهما */
+.nb-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: var(--s-3); width: 100%; align-items: stretch; }
+.nb-daughters { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.nb-card { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: var(--s-3) var(--s-2); border-radius: 18px; background: var(--bg-2);
+  border: 1px solid color-mix(in srgb, var(--label) 7%, transparent); min-width: 0; }
+.nb-card .nb-node { white-space: normal; max-width: 100%; text-align: center; }
+.nb-card-me, .nb-sp { display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%; }
+.nb-sp + .nb-sp { margin-top: 4px; padding-top: 8px; border-top: 1px solid color-mix(in srgb, var(--label) 6%, transparent); }
+.nb-tie { width: 22px; height: 12px; flex: none; fill: none; stroke: color-mix(in srgb, var(--c, #8944ab) 60%, transparent); stroke-width: 1.6; }
+.nb-couple > .nb-tie { margin: 0 2px; }
+.nb-down { display: block; line-height: 0; margin-top: 2px; }
+.nb-down svg { width: 12px; height: 18px; fill: none; stroke: var(--c, #8944ab); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.nb-down-cap { font-size: 10.5px; font-weight: 700; color: var(--label-2); margin-top: -2px; }
+.nb-kids { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px; padding: 6px; border-radius: 12px; background: color-mix(in srgb, var(--c, #8944ab) 6%, transparent); width: 100%; }
+.nb-kids-row, .nb-kids { box-sizing: border-box; }
+.nb-row.nb-kids { background: none; padding: 0; border-radius: 0; flex-wrap: nowrap; align-items: stretch; gap: var(--s-3); max-width: 1000px; }
+.nb-row.nb-kids > .nb-box { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.nb-row.nb-kids > .nb-box:first-child { flex: 1 1 auto; max-width: none; }
+.nb-kids-side { flex: 0 0 170px; }
+.nb-kids-side .nb-cards { grid-template-columns: 1fr; flex: 1; align-content: center; }
+.nb-sub { margin-top: 6px; }
+.nb-mgroup .nb-cards { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
+.nb-rest { justify-content: flex-start !important; margin-top: 6px; }
+.nb-scroll.is-full [data-a="kin"] { max-width: none; width: min(780px, 58vw); }
+.nb-kin-cards { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-bottom: var(--s-3); }
+.nb-mom-note { font-size: 10.5px; color: var(--label-2); font-weight: 600; }
+@media (max-width: 700px) { .nb-kin-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 700px) { .nb-scroll.is-full [data-a="kin"] { width: auto; } }
+.nb-scroll.is-full .nb-bymother { grid-template-columns: 1fr; }
+/* أشجار الصفحات */
+.nb-fgroups { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: var(--s-3); align-items: stretch; width: 100%; }
+.nb-fgroup.wide { grid-column: span 2; }
+.nb-fgroup .nb-cards { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); }
+.nb-node.wife { border: 1.5px solid #b7791f; background: color-mix(in srgb, #d69e2e 14%, var(--bg-2)); color: #8a5a12; }
+:root[data-theme="dark"] .nb-node.wife { border-color: #f6c26b; color: #f6c26b; background: color-mix(in srgb, #f6c26b 12%, var(--bg-2)); }
+.nb-note2 { display: block; font-size: 10px; font-weight: 600; color: var(--label-2); margin-top: 1px; }
+@media (max-width: 760px) {
+  .nb-fgroup.wide { grid-column: auto; }
+  .nb-daughters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .nb-row.nb-kids { flex-direction: column; }
+  .nb-kids-side { flex: none; }
+}
+
+.pbuh { font-size: .5em; vertical-align: .35em; margin-inline-start: .12em; }
