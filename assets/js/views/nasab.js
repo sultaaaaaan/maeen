@@ -119,11 +119,12 @@ function treeHTML(d) {
     <div class="nb-row nb-fams" aria-label="بناته وأزواجهن وأولادهن">
       <div class="nb-fams-grid" data-a="fams">${DAUGHTERS.map(daughterCard).join('')}</div>
     </div>
-    <div class="nb-row full-only">
-      <div class="nb-box nb-cousins" data-a="cousins">
-        <span class="nb-cap">أبناء عمومته وعمّاته</span>
-        <div class="nb-cgrid">${COUSIN_PARENTS.map((pa) => `<div class="nb-cfam">${node(d, pa, 'sm par')}<div class="nb-wrap">${(d.byId.get(pa).children || []).map((k) => node(d, k, 'sm')).join('')}</div></div>`).join('')}</div>
-      </div>
+    <div class="nb-row full-only nb-cousin-rows">
+      ${[['أبناء أعمامه', COUSIN_PARENTS.slice(0, 5)], ['أبناء عمّاته', COUSIN_PARENTS.slice(5)]].map(([cap, ps]) => `
+      <div class="nb-box nb-cousins">
+        <span class="nb-cap">${cap}</span>
+        <div class="nb-cgrid">${ps.map((pa) => `<div class="nb-cfam">${node(d, pa, 'sm par')}<div class="nb-wrap">${(d.byId.get(pa).children || []).map((k) => node(d, k, 'sm')).join('')}</div></div>`).join('')}</div>
+      </div>`).join('')}
     </div>
   </div>`;
 }
@@ -187,15 +188,12 @@ function drawLines(tree) {
 // ---------- لوحة الاسم المختار (صغيرة) ----------
 function panelHTML(d, pid, id) {
   const p = d.byId.get(id);
-  const path = id === 'prophet' ? [] : pathTo(d, id);
   return `<div class="nb-panel-in">
     <div class="nb-panel-row">
       <b>${esc(p.short)}</b>${p.rel ? `<span class="nb-rel">${esc(p.rel)}</span>` : ''}
       <a class="nb-go" href="${pHref(pid, id)}">التفاصيل ${icon('chevronNext')}</a>
       <button class="nb-x" type="button" data-clear aria-label="إلغاء الاختيار">${icon('close')}</button>
     </div>
-    ${path.length > 2 ? `<p class="nb-path" aria-label="الصلة">${path.map((x) => `<span>${esc(d.byId.get(x).short)}</span>`).join('<i aria-hidden="true">←</i>')}</p>` : ''}
-    <p class="nb-legend"><span class="lg kin"></span>أقاربه المباشرون <span class="lg path"></span>طريق صلته بالنبي ﷺ</p>
   </div>`;
 }
 // وسم القرابة فوق كل قريب مباشر، بالنسبة إلى الاسم المختار
@@ -306,6 +304,53 @@ export async function nasabHome(ctx) {
   };
 }
 
+// ---------- شجرة أسرة الشخص كما في ترجمته (تجربة على ميمونة) ----------
+function familyHTML(d, pid, fam) {
+  const one = (x, cls = '') => {
+    const inner = `${x.n ? `<span class="nb-n">${x.n}</span>` : ''}${esc(x.name)}`;
+    const c = `nb-node${cls ? ' ' + cls : ''}${x.self ? ' self-sm' : ''}`;
+    return x.id && !x.self ? `<a class="${c} link" href="${pHref(pid, x.id)}">${inner}</a>` : `<span class="${c}">${inner}</span>`;
+  };
+  return `<section class="nb-famtree" aria-labelledby="h-fam">
+    <h2 id="h-fam" class="mt-h2">أسرتها</h2>
+    <div class="nb-tree nb-mini" data-tree>
+      <svg class="nb-lines" aria-hidden="true"></svg>
+      <div class="nb-row"><div data-a="mother" class="nb-mom">${one(fam.mother, 'f')}<span class="nb-cap">${esc(fam.motherNote)}</span></div></div>
+      <div class="nb-row nb-fgroups">${fam.groups.map((g, gi) => `
+        <div class="nb-box nb-fgroup" data-a="g${gi}">
+          <div class="nb-fhead">${one(g.father, 'par')}<span class="nb-cap">${esc(g.label)}</span></div>
+          <div class="nb-fmembers">${g.members.map((x) => `<div class="nb-fam">
+            <div class="nb-fam-top">${one(x, 'f')}${x.spouses ? `<span class="nb-ring" aria-hidden="true"></span><span class="nb-hus">${x.spouses.map((h) => one(h)).join('')}</span>` : ''}</div>
+            ${x.kids ? `<div class="nb-fam-kids">${x.kids.map((k) => one(k, 'sm')).join('')}</div>` : ''}
+          </div>`).join('')}</div>
+        </div>`).join('')}
+      </div>
+      <div class="nb-row"><div class="nb-box nb-fextra"><span class="nb-cap">${esc(fam.extra.label)}</span><div class="nb-wrap">${fam.extra.people.map((x) => one(x, 'sm')).join('')}</div></div></div>
+    </div>
+    <p class="nb-famnote">الأسماء والصلات من ترجمتها في الكتاب، والرسم من عملنا. الأرقام ترتيب أزواج الأخت كما ذكره الكتاب.</p>
+  </section>`;
+}
+function drawFamily(root, fam) {
+  const tree = root.querySelector('.nb-mini');
+  if (!tree) return () => {};
+  const draw = () => {
+    const svg = tree.querySelector('.nb-lines'), box = tree.getBoundingClientRect();
+    const mom = tree.querySelector('[data-a="mother"]').getBoundingClientRect();
+    const x1 = mom.left + mom.width / 2 - box.left, y1 = mom.bottom - box.top;
+    let out = '';
+    fam.groups.forEach((g, i) => {
+      const r = tree.querySelector(`[data-a="g${i}"]`).getBoundingClientRect();
+      const x2 = r.left + r.width / 2 - box.left, y2 = r.top - box.top, ym = (y1 + y2) / 2;
+      out += Math.abs(x2 - x1) < 1 ? `<path d="M${x1} ${y1}V${y2}"/>` : `<path d="M${x1} ${y1}V${ym}H${x2}V${y2}"/>`;
+    });
+    svg.setAttribute('width', box.width); svg.setAttribute('height', box.height); svg.innerHTML = out;
+  };
+  const ro = new ResizeObserver(() => requestAnimationFrame(draw));
+  ro.observe(tree);
+  document.fonts?.ready.then(draw);
+  return () => ro.disconnect();
+}
+
 // ---------- صفحة الاسم ----------
 export async function nasabPerson(ctx) {
   const pid = ctx.params.id;
@@ -340,10 +385,12 @@ export async function nasabPerson(ctx) {
         ${path.length > 1 ? `<p class="nb-path" aria-label="الصلة">${path.map((x) => x === p.id ? `<span>${esc(d.byId.get(x).short)}</span>` : `<a href="${pHref(pid, x)}">${esc(d.byId.get(x).short)}</a>`).join('<i aria-hidden="true">←</i>')}</p>` : ''}
       </header>
       ${rels.length ? `<section class="nb-rels">${rels.map(([l, h]) => `<div><span class="nb-cap">${l}</span><div class="nb-wrap">${h}</div></div>`).join('')}</section>` : ''}
+      ${p.family ? familyHTML(d, pid, p.family) : ''}
       ${p.note ? `<p class="nb-note"><span class="mt-tags">تلخيص</span>${esc(p.note)}</p>` : ''}
       <section aria-labelledby="h-said">
         <h2 id="h-said" class="mt-h2">${p.f ? 'ترجمتها' : 'ترجمته'}</h2>
         <blockquote class="nb-said prose"><span class="mt-tagv">نص منقول</span>${body}</blockquote>
       </section>`,
+    mount(root) { return p.family ? drawFamily(root, p.family) : undefined; },
   };
 }

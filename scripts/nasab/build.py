@@ -124,7 +124,7 @@ p('zaynab-ali', 'زينب', 'زينب الكبرى بنت علي', 'حفيدته
 # ---- أبناء عمومته وعماته (الدرجة الرابعة) ----
 def c(id, short, full, parent, paras, key=None, f=False, names=(), **kw):
     aunt = parent in ('atika', 'umayma', 'bayda', 'barra-am', 'safiyya-am', 'arwa')
-    rel = ('بنت ' if f else 'ابن ') + ('عمّته ' if aunt else 'عمّه ') + P_BY[parent]['short']
+    rel = ('بنت ' if f else 'ابن ') + ('عمّته ' if aunt else 'عمّه ') + P_BY[parent]['short'].replace('أبو ', 'أبي ')
     p(id, short, full, rel, 'cousin', [parent], [], paras, key, names=names, **kw)
     if f: F.add(id)
 P_BY = {x['id']: x for x in P}
@@ -200,6 +200,44 @@ NAMES = {
   'fatima-amr': ['فاطمة بنت عمرو'], 'barra-uzza': ['برة'], 'barra-am': ['برة'], 'muqawwim': ['المقوم'], 'ghaydaq': ['الغيداق', 'حجل'],
   'umama': ['أمامة'], 'abdullah-uthman': ['عبد الله الأصغر'], 'safiyya-am': ['صفية'], 'utayba': ['عتيبة'],
 }
+# ---- أسرة ميمونة كما في ترجمتها (تجربة: شجرة خاصة في صفحة الشخص) ----
+def m(name, id=None, key=None, n=None, **kw):
+    return {k: v for k, v in dict(name=name, id=id, key=key or name, n=n, **kw).items() if v is not None}
+FAMILY = {'maymuna': {
+  'paras': [3577, 3578, 3579, 3581],
+  'mother': m('هند بنت عوف', key='هند بنت عوف'),
+  'motherNote': 'أمّهن كلّهن',
+  'groups': [
+    {'label': 'أخواتها لأبيها وأمها', 'father': m('الحارث بن حزن'), 'members': [
+      m('ميمونة', 'maymuna', self=True, spouses=[m('محمد ﷺ', 'prophet', key='رسول الله')]),
+      m('لبابة الكبرى', spouses=[m('العباس', 'abbas', key='العباس بن عبد المطلب')], kids=[m('عبد الله بن عباس', 'ibnabbas', key='خالة عبد الله بن عباس')]),
+      m('لبابة الصغرى', spouses=[m('الوليد بن المغيرة')], kids=[m('خالد بن الوليد', key='أم خالد')]),
+      m('عصماء', spouses=[m('أبي بن خلف')], kids=[m('أبو أبي', key='أبا أبي')]),
+      m('عزة', spouses=[m('زياد بن عبد الله الهلالي', key='زياد بن عبد الله بن مالك الهلالي')]),
+    ]},
+    {'label': 'أختاها لأمها', 'father': m('عميس', key='بنت عميس'), 'members': [
+      m('أسماء', key='أسماء بنت عميس', spouses=[m('جعفر', 'jafar', key='جعفر بن أبي طالب', n=1), m('أبو بكر', key='أبو بكر الصديق', n=2), m('علي', 'ali', key='علي بن أبي طالب', n=3)]),
+      m('سلمى', key='سلمى بنت عميس', spouses=[m('حمزة', 'hamza', key='حمزة بن عبد المطلب', n=1), m('شداد بن الهادي', n=2)], kids=[m('عبد العزيز بن شداد', key='فولدت له عبد العزيز')]),
+    ]},
+    {'label': 'أختها لأمها', 'father': m('خزيمة', key='زينب بنت خزيمة'), 'members': [
+      m('زينب بنت خزيمة', 'zaynab-khuzayma', spouses=[m('محمد ﷺ', 'prophet', key='رسول الله')]),
+    ]},
+  ],
+  'extra': {'label': 'من بني أخواتها الذين دخلوا قبرها', 'people': [m('ابن عباس', 'ibnabbas'), m('يزيد بن الأشم'), m('عبد الله بن شداد بن الهادي')]},
+}}
+def _all(fam):
+    yield fam['mother']
+    for g in fam['groups']:
+        yield g['father']
+        for x in g['members']:
+            yield x; yield from x.get('spouses', []); yield from x.get('kids', [])
+    yield from fam['extra']['people']
+for pid_, fam in FAMILY.items():
+    blob = nz(' '.join(B[k]['t'] for k in fam['paras'])).replace('ُ', '')
+    for x in _all(fam):
+        assert nz(x['key'].replace('ﷺ', '')).strip() in blob, (pid_, x['key'])   # كل اسم في الشجرة مذكور في ترجمتها
+        x.pop('key')
+
 # ---------- العرض ----------
 DIA = '[\u064B-\u0652\u0670]*'
 def name_re(names):
@@ -224,6 +262,16 @@ def render(t, rx=None):
 def poem(t): return ' ... ' in t and len(t) < 140
 
 ids = {x['id'] for x in P}
+def rel_pbuh(r):
+    w = r.split(' ')
+    if len(w) < 2 or w[0] in ('جدّه', 'جدّته') or w[1].startswith('ل'): return r
+    for i, word in enumerate(w):
+        core = word.rstrip('،')
+        if core.endswith('ه') and core not in ('زوجة',):
+            w[i] = core + ' ﷺ' + word[len(core):]
+            return ' '.join(w)
+    return r
+for x in P: x['rel'] = rel_pbuh(x['rel'])
 people = []
 for x in P:
     for r in x['parents'] + x['spouses']: assert r in ids, (x['id'], r)
@@ -257,7 +305,7 @@ for x in P:
         if poem(t): item['poem'] = True
         body.append(item)
     people.append({k: v for k, v in dict(id=x['id'], f=(x['id'] in F) or None, short=x['short'], full=x['full'], rel=x['rel'], tier=x['tier'],
-                   parents=x['parents'], spouses=x['spouses'], note=x['note'], text=body, **x['kw']).items() if v not in (None, [])})
+                   parents=x['parents'], spouses=x['spouses'], note=x['note'], text=body, family=FAMILY.get(x['id']), **x['kw']).items() if v not in (None, [])})
 
 # الأولاد يُحسبون من الآباء
 kids = {}

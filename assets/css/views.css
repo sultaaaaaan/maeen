@@ -760,3 +760,22 @@
 .nb-none { color: var(--label-2); font-size: var(--t-subhead); }
 .nb-chip.plain { border-style: solid; border-color: var(--fill-2); color: var(--label-2); }
 .nb-chip .nb-n { margin-inline-end: 4px; }
+
+.nb-cousin-rows { flex-direction: column; align-items: center; gap: var(--s-4); }
+/* شجرة أسرة الشخص */
+.nb-famtree { --c: #8944ab; margin-bottom: var(--s-8); }
+:root[data-theme="dark"] .nb-famtree { --c: #c99ae6; }
+.nb-mini { min-width: 0; gap: 30px; }
+.nb-mom { display: flex; flex-direction: column; align-items: center; gap: 4px; }
+.nb-mom .nb-cap { margin: 0; }
+.nb-fgroups { display: grid; grid-template-columns: 2.4fr 1.3fr 1fr; gap: var(--s-3); align-items: stretch; }
+@media (max-width: 760px) { .nb-fgroups { grid-template-columns: 1fr; } .nb-mini .nb-lines { display: none; } }
+.nb-fgroup { display: flex; flex-direction: column; gap: var(--s-3); max-width: none; }
+.nb-fhead { display: flex; align-items: center; gap: 8px; }
+.nb-fhead .nb-cap { margin: 0; }
+.nb-fmembers { display: flex; flex-wrap: wrap; gap: var(--s-3); justify-content: center; }
+.nb-fmembers .nb-fam { min-width: 118px; flex: 1 1 118px; max-width: 190px; }
+.nb-node.link { text-decoration: none; display: inline-block; }
+.nb-node.self-sm { background: var(--c); color: #fff; border-color: var(--c); }
+.nb-fextra { text-align: center; }
+.nb-famnote { margin-top: var(--s-3); font-size: var(--t-footnote); color: var(--label-2); text-align: center; }
