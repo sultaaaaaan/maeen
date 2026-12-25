@@ -860,3 +860,19 @@
 @media (max-width: 760px) { .nb-c-fams { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 460px) { .nb-c-fams { grid-template-columns: 1fr; } }
 @media (max-width: 460px) { .nb-seg .w { display: none; } }
+
+/* المولد والوفاة في جدول الصفحة: عبارة الكتاب بلون مميز */
+.nb-rels .nb-bd { grid-column: 1 / -1; padding: var(--s-3) var(--s-4); border-radius: 14px; background: color-mix(in srgb, #0a84ff 8%, var(--bg)); border-inline-start: 3px solid #0a84ff; }
+:root[data-theme="dark"] .nb-rels .nb-bd { border-color: #64d2ff; background: color-mix(in srgb, #64d2ff 10%, var(--bg)); }
+.nb-bd .nb-cap { color: #0a6bd6; }
+:root[data-theme="dark"] .nb-bd .nb-cap { color: #64d2ff; }
+.nb-bd-q { margin: 2px 0 0; font-size: var(--t-subhead); line-height: 1.8; }
+.nb-bd-or { font-size: var(--t-caption); font-weight: 700; color: var(--label-2); margin-inline-end: 6px; }
+
+.nb-card.many { display: grid; grid-template-columns: repeat(var(--n, 2), minmax(0, 1fr)); gap: var(--s-3); align-items: start; }
+.nb-card.many > .nb-card-me { grid-column: 1 / -1; }
+.nb-card.many > .nb-sp { margin: 0; padding: var(--s-2); border-top: 0; border-radius: 14px; background: color-mix(in srgb, var(--label) 3%, transparent); height: 100%; }
+.nb-card.many > .nb-rest-kids { grid-column: 1 / -1; }
+.nb-fgroup.full { grid-column: 1 / -1; }
+.nb-cards:has(> .nb-card.many) { grid-template-columns: 1fr; }
+@media (max-width: 600px) { .nb-card.many { grid-template-columns: repeat(min(var(--n, 2), 2), minmax(0, 1fr)); } }

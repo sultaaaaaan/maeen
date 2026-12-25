@@ -13,4 +13,8 @@ for p in D['people']:
             tot += 1
             s2 = n(s.replace('محمد رسول الله', '', 1)) if t['k'] == 83 else n(s)
             if s2 not in book: bad += 1; print('✗', p['id'], t['k'], s[:80])
+for p in D['people']:
+    for b in p.get('bd', []):
+        tot += 1
+        if n(b['text']) not in book: bad += 1; print('✗ مولد/وفاة', p['id'], b['text'][:60])
 print(f'✓ شجرة النسب: {tot} مقطعًا منقولًا، المخالف {bad}')

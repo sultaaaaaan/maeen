@@ -63,9 +63,9 @@ const couple = (d, a, b, anchor, extra = '') => `<div class="nb-couple" data-a="
 const RINGS = '<svg class="nb-tie" viewBox="0 0 22 12" aria-hidden="true"><circle cx="8" cy="6" r="4.5"/><circle cx="14" cy="6" r="4.5"/></svg>';
 const down = (cap) => `<span class="nb-down" aria-hidden="true"><svg viewBox="0 0 12 18"><path d="M6 1v14M1.5 10.5 6 15l4.5-4.5"/></svg></span><span class="nb-down-cap">${cap}</span>`;
 /** me: HTML الشخص. spouses: [{html, kids:[html]}]. kids: أولاده إن لم يُنسبوا إلى زوج. */
-function famCard(me, spouses = [], kids = [], { single = 'أولاده' } = {}) {
+function famCard(me, spouses = [], kids = [], { single = 'أولاده', many = false } = {}) {
   const kidsHTML = (ks, cap) => ks.length ? `${down(cap)}<div class="nb-kids">${ks.join('')}</div>` : '';
-  return `<div class="nb-card">
+  return `<div class="nb-card${many ? ' many' : ''}"${many ? ` style="--n:${Math.min(spouses.length, 4)}"` : ''}>
     <div class="nb-card-me">${me}</div>
     ${spouses.map((sp) => `<div class="nb-sp">${RINGS}${sp.html}${kidsHTML(sp.kids || [], sp.kids?.length > 1 ? 'أولادهما' : 'ولدهما')}</div>`).join('')}
     ${spouses.length && kids.length
@@ -238,16 +238,19 @@ const getView = () => { try { const v = localStorage.getItem(MODE_KEY); return v
 const setView = (v) => { try { localStorage.setItem(MODE_KEY, v); } catch { /* لا شيء */ } };
 
 // ---------- شجرة الخلفاء الأربعة ----------
+let C_PID = '';
 function cNode(x, extra = '') {
   const cls = x.cls === 'prophet' ? ' self' : x.cls === 'caliph' ? ' caliph' : x.wife ? ' wife' : '';
-  return `<span class="nb-node${cls}${extra}">${x.n ? `<span class="nb-n">${x.n}</span>` : ''}${esc(x.name)}${x.note && !x.kids ? `<small class="nb-note2">${esc(x.note)}</small>` : ''}</span>`;
+  const inner = `${x.n ? `<span class="nb-n">${x.n}</span>` : ''}${esc(x.name)}${x.note && !x.kids ? `<small class="nb-note2">${esc(x.note)}</small>` : ''}`;
+  return x.id ? `<a class="nb-node link${cls}${extra}" href="${pHref(C_PID, x.id)}">${inner}</a>` : `<span class="nb-node${cls}${extra}">${inner}</span>`;
 }
 function ocTree(x) {
   // الأبناء يُعكسون لأن الشجرة تُرسم من اليسار، فيظهر الأول في اليمين
   const kids = x.kids ? `<ul>${[...x.kids].reverse().map(ocTree).join('')}</ul>` : '';
   return `<li><div class="oc-cell">${cNode(x)}${x.note && x.kids ? `<small class="oc-note">${esc(x.note)}</small>` : ''}</div>${kids}</li>`;
 }
-function caliphsHTML(d) {
+function caliphsHTML(d, pid) {
+  C_PID = pid;
   const c = d.caliphs;
   const fam = (f) => famCard(cNode({ name: f.name, cls: 'caliph' }),
     f.spouses.map((sp) => ({ html: cNode(sp), kids: (sp.kids || []).map((k) => cNode(k, ' sm')) })),
@@ -282,7 +285,7 @@ export async function nasabHome(ctx) {
         </div>
       </section>
       <div class="nb-scroll${view === '1' ? ' is-full' : ''}" data-scroll${view === 'c' ? ' hidden' : ''}>${treeHTML(d)}</div>
-      <div data-caliphs${view === 'c' ? '' : ' hidden'}>${caliphsHTML(d)}</div>
+      <div data-caliphs${view === 'c' ? '' : ' hidden'}>${caliphsHTML(d, pid)}</div>
       <div class="nb-panel glass" data-panel hidden></div>`,
     mount(root) {
       const scroll = root.querySelector('[data-scroll]');
@@ -363,7 +366,7 @@ function familyHTML(d, pid, p) {
     return x.id && !x.self ? `<a class="${c} link" href="${pHref(pid, x.id)}">${inner}</a>` : `<span class="${c}">${inner}</span>`;
   };
   const member = (x) => x.spouses || x.kids
-    ? famCard(one(x), (x.spouses || []).map((sp) => ({ html: one(sp), kids: (sp.kids || []).map((k) => one(k, 'sm')) })), (x.kids || []).map((k) => one(k, 'sm')))
+    ? famCard(one(x), (x.spouses || []).map((sp) => ({ html: one(sp), kids: (sp.kids || []).map((k) => one(k, 'sm')) })), (x.kids || []).map((k) => one(k, 'sm')), { single: x.kidsLabel || 'أولاده', many: (x.spouses || []).length >= 2 })
     : null;
   const top = fam.top.length === 2
     ? `<div class="nb-couple" data-a="top">${one(fam.top[0])}${RINGS}${one(fam.top[1])}</div>`
@@ -376,7 +379,8 @@ function familyHTML(d, pid, p) {
       <div class="nb-row nb-fgroups">${fam.groups.map((g, gi) => {
         const cards = g.members.map(member).filter(Boolean);
         const chips = g.members.filter((x) => !member(x)).map((x) => one(x));
-        return `<div class="nb-box nb-fgroup${cards.length >= 3 ? ' wide' : ''}" data-a="g${gi}"${g.nolink ? ' data-nolink' : ''}>
+        const many = g.members.some((x) => (x.spouses || []).length >= 2);
+        return `<div class="nb-box nb-fgroup${many ? ' full' : cards.length >= 3 ? ' wide' : ''}" data-a="g${gi}"${g.nolink ? ' data-nolink' : ''}>
           <div class="nb-fhead">${g.head ? one(g.head, 'par') : ''}<span class="nb-cap">${esc(g.label)}</span></div>
           ${cards.length ? `<div class="nb-cards">${cards.join('')}</div>` : ''}
           ${chips.length ? `<div class="nb-wrap">${chips.join('')}</div>` : ''}
@@ -417,10 +421,10 @@ export async function nasabPerson(ctx) {
   const [project, d] = await Promise.all([getProject(pid), getNasab(pid)]);
   const p = d.byId.get(ctx.params.person);
   if (!project || !p) return null;
-  const chips = (ids, num) => ids.map((x, i) => {
+  const chips = (ids, num, noWifeN) => ids.map((x, i) => {
     if (!d.byId.has(x)) return `<span class="nb-chip plain">${esc(x)}</span>`;
     const o = d.byId.get(x);
-    const n = num ? (ids.length > 1 ? i + 1 : null) : o.n;
+    const n = num ? (ids.length > 1 ? i + 1 : null) : (noWifeN && o.tier === 'wife' ? null : o.n);
     return `<a class="nb-chip${o.f ? ' f' : ''}" href="${pHref(pid, x)}">${n ? `<span class="nb-n">${n}</span>` : ''}${esc(o.short)}</a>`;
   }).join('');
   const isWife = p.tier === 'wife';
@@ -430,8 +434,14 @@ export async function nasabPerson(ctx) {
   if (p.id === 'prophet') rels.push(['زوجاته', chips([...p.spouses, 'mariya'])]);
   else if (p.spouses?.length) rels.push([p.f ? (p.spouses.length > 1 ? 'أزواجها' : 'زوجها') : (p.spouses.length > 1 ? 'زوجاته' : 'زوجته'), chips(p.spouses, p.f)]);
   if (isWife && p.id !== 'mariya') rels.push(['أزواجها قبله ﷺ', p.before ? chips(p.before) : `<span class="nb-none">${esc(p.beforeNote || 'لم يذكر الكتاب لها زوجًا قبله')}</span>`]);
-  if (isWife) rels.push(['أولادها منه ﷺ', kids.length ? chips(kids) : '<span class="nb-none">لم يكن لها منه ولد</span>']);
-  else if (kids.length) rels.push([p.f ? 'أولادها' : 'أولاده', chips(kids)]);
+  if (isWife) rels.push(['أولادها منه ﷺ', kids.length ? chips(kids, false, true) : '<span class="nb-none">لم يكن لها منه ولد</span>']);
+  else if (kids.length) rels.push([p.f ? 'أولادها' : 'أولاده', chips(kids, false, true)]);
+  const bdRow = (kind, label) => {
+    const xs = (p.bd || []).filter((b) => b.kind === kind);
+    if (xs.length) rels.push([label, xs.map((b) => `<p class="nb-bd-q">${b.alt ? '<span class="nb-bd-or">وقيل</span>' : ''}«${esc(b.text)}»</p>`).join(''), 'nb-bd']);
+  };
+  bdRow('b', p.f ? 'مولدها' : 'مولده');
+  bdRow('d', p.f ? 'وفاتها' : 'وفاته');
   const path = p.id === 'prophet' ? [] : pathTo(d, p.id);
   const body = (p.text || []).map((t) => `<p class="${t.poem ? 'nb-poem' : ''}">${t.html}</p>`).join('');
   return {
@@ -444,7 +454,7 @@ export async function nasabPerson(ctx) {
         ${p.rel ? `<span class="nb-rel big">${esc(p.rel)}</span>` : ''}
         ${path.length > 1 ? `<p class="nb-path" aria-label="الصلة">${path.map((x) => x === p.id ? `<span>${esc(d.byId.get(x).short)}</span>` : `<a href="${pHref(pid, x)}">${esc(d.byId.get(x).short)}</a>`).join('<i aria-hidden="true">←</i>')}</p>` : ''}
       </header>
-      ${rels.length ? `<section class="nb-rels">${rels.map(([l, h]) => `<div><span class="nb-cap">${l}</span><div class="nb-wrap">${h}</div></div>`).join('')}</section>` : ''}
+      ${rels.length ? `<section class="nb-rels">${rels.map(([l, h, cls]) => cls ? `<div class="${cls}"><span class="nb-cap">${l}</span>${h}</div>` : `<div><span class="nb-cap">${l}</span><div class="nb-wrap">${h}</div></div>`).join('')}</section>` : ''}
       ${p.family ? familyHTML(d, pid, p) : ''}
       ${p.note ? `<p class="nb-note"><span class="mt-tags">تلخيص</span>${esc(p.note)}</p>` : ''}
       <section aria-labelledby="h-said">

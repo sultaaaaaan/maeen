@@ -107,8 +107,8 @@ p('ibrahim', 'إبراهيم', 'إبراهيم ابن رسول الله ﷺ', '�
 
 # ---- أزواج البنات ----
 p('abulas', 'أبو العاص', 'أبو العاص بن الربيع', 'زوج ابنته زينب', 'inlaw', [], ['zaynab'], [255, 256, 257], 'أبو العاصي')
-p('uthman', 'عثمان', 'عثمان بن عفان', 'زوج ابنتيه رقية وأم كلثوم', 'inlaw', [], ['ruqayya', 'ummkulthum'], [4040, 4041, 4042, 4144, 4150, 3482], 'عثمان')
-p('ali', 'علي', 'علي بن أبي طالب', 'زوج ابنته فاطمة، وابن عمه', 'inlaw', ['abutalib'], ['fatima'], [4182, 4183, 4184, 4208, 4223, 4224, 3404], 'علي')
+p('uthman', 'عثمان', 'عثمان بن عفان', 'زوج ابنتيه رقية وأم كلثوم', 'inlaw', [], ['ruqayya', 'ummkulthum'], list(range(4040, 4150)) + [4150, 4163, 4164, 4165, 4166, 4167, 4168, 4169, 4170, 3482], 'عثمان')
+p('ali', 'علي', 'علي بن أبي طالب', 'زوج ابنته فاطمة، وابن عمه', 'inlaw', ['abutalib'], ['fatima'], list(range(4182, 4225)) + list(range(4402, 4525)) + [4381, 4399, 4400, 3404], 'علي')
 p('utba', 'عتبة', 'عتبة بن أبي لهب', 'زوج ابنته رقية قبل عثمان', 'inlaw', ['abulahab'], ['ruqayya'], [3442, 3443], 'عتبة')
 p('utayba', 'عتيبة', 'عتيبة بن أبي لهب', 'عقد على ابنته أم كلثوم ولم يدخل بها', 'inlaw', ['abulahab'], ['ummkulthum'], [3442, 3448], 'عتيبة')
 
@@ -164,6 +164,45 @@ P_BY['zaynab-jahsh']['parents'] = ['umayma']
 P_BY['utba']['parents'] = P_BY['utayba']['parents'] = ['abulahab']
 P_BY['uthman']['parents'] = ['arwa-kurayz']
 
+# ---- شجرة الخلفاء: من لهم ترجمة في الكتاب (صفحات بلا مكان في الشجرة الكبرى) ----
+p('abuquhafa', 'أبو قحافة', 'أبو قحافة عثمان بن عامر', 'والد أبي بكر', 'cal', [], [], [3832, 3748], 'أبي قحافة', names=['أبو قحافة', 'أبي قحافة', 'أبا قحافة'])
+p('abubakr', 'أبو بكر', 'أبو بكر الصديق عبد الله بن أبي قحافة', 'أبو زوجته عائشة، وخليفته الأول', 'cal', ['abuquhafa'], [],
+  list(range(3748, 3780)) + [3831] + list(range(3833, 3850)), 'أبو بكر', names=['أبو بكر', 'أبي بكر', 'أبا بكر', 'الصديق'])
+p('umar', 'عمر', 'عمر بن الخطاب', 'أبو زوجته حفصة، وخليفته الثاني', 'cal', [], [],
+  list(range(3851, 3906)) + list(range(3987, 4029)) + [4029, 4036], 'عمر بن الخطاب', names=['عمر', 'عمر بن الخطاب'])
+for id_, sh, full, par, ks, key, nm in [
+    ('abdrahman-abubakr', 'عبد الرحمن', 'عبد الرحمن بن أبي بكر', 'abubakr', [3780] + list(range(3787, 3801)), 'عبد الرحمن', ['عبد الرحمن']),
+    ('abdullah-abubakr', 'عبد الله', 'عبد الله بن أبي بكر', 'abubakr', list(range(3806, 3820)), 'عبد الله بن أبي بكر', ['عبد الله']),
+    ('muhammad-abubakr', 'محمد', 'محمد بن أبي بكر', 'abubakr', list(range(3820, 3828)), 'محمد بن أبي بكر', ['محمد بن أبي بكر', 'محمد']),
+    ('ummkulthum-abubakr', 'أم كلثوم', 'أم كلثوم بنت أبي بكر', 'abubakr', [3828, 3830], 'أم كلثوم', ['أم كلثوم']),
+    ('abdullah-umar', 'عبد الله', 'عبد الله بن عمر', 'umar', list(range(3907, 3942)), 'عبد الله بن عمر', ['عبد الله بن عمر', 'ابن عمر']),
+    ('abdrahman-akbar', 'عبد الرحمن الأكبر', 'عبد الرحمن الأكبر بن عمر', 'umar', [3942], 'عبد الرحمن بن عمر', ['عبد الرحمن']),
+    ('abdrahman-awsat', 'عبد الرحمن الأوسط', 'عبد الرحمن الأوسط بن عمر (أبو شحمة)', 'umar', [3943], 'عبد الرحمن بن عمر الأوسط', ['عبد الرحمن', 'أبو شحمة']),
+    ('abdrahman-asghar', 'عبد الرحمن الأصغر', 'عبد الرحمن الأصغر بن عمر', 'umar', [3944, 3945, 3946], 'عمر الأصغر', ['عبد الرحمن']),
+    ('ubaydullah-umar', 'عبيد الله', 'عبيد الله بن عمر', 'umar', list(range(3947, 3955)), 'عبيد الله بن عمر', ['عبيد الله']),
+    ('asim-umar', 'عاصم', 'عاصم بن عمر', 'umar', list(range(3955, 3971)), 'عاصم بن عمر', ['عاصم']),
+    ('zayd-umar', 'زيد', 'زيد بن عمر', 'umar', list(range(3971, 3986)), 'زيد بن عمر', ['زيد']),
+    ('zayd-khattab', 'زيد بن الخطاب', 'زيد بن الخطاب', None, list(range(4029, 4036)), 'زيد بن الخطاب', ['زيد بن الخطاب', 'زيد']),
+    ('fatima-khattab', 'فاطمة بنت الخطاب', 'فاطمة بنت الخطاب', None, [4036], 'فاطمة بنت الخطاب', ['فاطمة']),
+    ('amr-uthman', 'عمرو', 'عمرو بن عثمان', 'uthman', [4151, 4161], 'عمرو', ['عمرو']),
+    ('abdullah-akbar-uthman', 'عبد الله الأكبر', 'عبد الله الأكبر بن عثمان', 'uthman', [4152, 4153], 'عبد الله الأكبر', ['عبد الله']),
+    ('khalid-uthman', 'خالد', 'خالد بن عثمان', 'uthman', [4154], 'خالد', ['خالد']),
+    ('aban-uthman', 'أبان', 'أبان بن عثمان', 'uthman', [4162], 'أبان بن عثمان', ['أبان']),
+    ('ummaban-uthman', 'أم أبان', 'أم أبان بنت عثمان', 'uthman', [4171, 4172], 'أم أبان', ['أم أبان']),
+    ('ibnhanafiyya', 'محمد ابن الحنفية', 'أبو القاسم محمد بن علي ابن الحنفية', 'ali', list(range(4385, 4399)), 'ابن الحنفية', ['ابن الحنفية', 'محمد']),
+    ('abbas-ali', 'العباس', 'العباس بن علي', 'ali', [4384], 'العباس بن علي', ['العباس']),
+]:
+    rel = {'abubakr': 'ابن أبي بكر', 'umar': 'ابن عمر', 'uthman': 'ابن عثمان', 'ali': 'ابن علي', None: 'أخو عمر'}[par]
+    if sh.startswith('أم ') or sh.startswith('فاطمة'): rel = rel.replace('ابن', 'بنت').replace('أخو', 'أخت')
+    p(id_, sh, full, rel, 'cal', [par] if par else [], [], ks, key, names=nm)
+P_BY = {x['id']: x for x in P}
+P_BY['aisha']['parents'] = ['abubakr']
+P_BY['hafsa']['parents'] = ['umar']
+P_BY['zayd-umar']['parents'] = ['umar', 'ummkulthum-ali']
+P_BY['abdullah-uthman']['parents'] = ['uthman', 'ruqayya']
+for x in ('ibnhanafiyya', 'abbas-ali'): P_BY[x]['parents'] = ['ali']
+F |= {'ummkulthum-abubakr', 'ummaban-uthman', 'fatima-khattab'}
+
 # ---- ترتيب الزوجات على سياق الكتاب («ثم»)، والأولاد على ترتيب ذكرهم، وأزواج البنات على ترتيب زواجهم ----
 for i, w in enumerate(['khadija', 'sawda', 'aisha', 'hafsa', 'zaynab-khuzayma', 'umm-salama', 'zaynab-jahsh', 'umm-habiba', 'juwayriya', 'maymuna', 'safiyya'], 1):
     P_BY[w]['kw']['n'] = i
@@ -203,7 +242,24 @@ NAMES = {
 # ---- أشجار الأسر في صفحات الأشخاص (scripts/nasab/families.py) ----
 import sys
 sys.path.insert(0, os.path.dirname(__file__))
-from families import FAMILY, walk, CALIPH_TREE, CALIPH_TREE_PARAS, CALIPH_FAMILIES, walk_tree, walk_caliph
+from families import FAMILY, walk, CALIPH_TREE, CALIPH_TREE_PARAS, CALIPH_FAMILIES, walk_tree, walk_caliph, BD, CALIPH_PAGES
+# المولد والوفاة: الفقرة التي فيها العبارة تُضاف إلى نص الشخص إن لم تكن فيه، والعبارة تؤخذ من الكتاب بحركاتها
+def raw_snip(k, snip):
+    pat = ''
+    for ch in nz(snip):
+        if ch.isspace(): pat += r'[\s⟪⟫]+'
+        elif ch in '،.:؛': pat += r'[⟪⟫\s]*' + re.escape(ch) + r'[⟪⟫]*'
+        else: pat += re.escape(ch) + DIA0
+    m = re.search(pat, B[k]['t'])
+    assert m, (k, snip)
+    return re.sub(r'\s*[⟪⟫]\s*', ' ', m.group(0)).strip()
+DIA0 = '[\u064B-\u0652\u0670]*'
+BD_OUT = {}
+for pid_, items in BD.items():
+    ks = [e if isinstance(e, int) else e[0] for e in P_BY[pid_]['paras']]
+    for kind, k, snip, *alt in items:
+        if k not in ks: P_BY[pid_]['paras'].append(k); ks.append(k)
+        BD_OUT.setdefault(pid_, []).append({'kind': kind, 'text': raw_snip(k, snip), **({'alt': True} if alt else {})})
 P_BY['juwayriya']['paras'].append(3576)   # أختها عمرة، تتمة ترجمتها
 P_BY['maymuna']['paras'].insert(1, 3578)   # أختها سلمى بنت عميس، تتمة ترجمتها
 WIVES_IDS = {'khadija', 'sawda', 'aisha', 'hafsa', 'zaynab-khuzayma', 'umm-salama', 'zaynab-jahsh', 'umm-habiba', 'juwayriya', 'maymuna', 'safiyya', 'mariya'}
@@ -224,6 +280,17 @@ def _check(names, paras, label):
 _check(list(walk_tree(CALIPH_TREE)), CALIPH_TREE_PARAS, 'شجرة الخلفاء')
 for f in CALIPH_FAMILIES:
     _check(list(walk_caliph(f)), f.pop('paras'), f['name'])
+# شجرة الأسرة في صفحة كل خليفة
+for pid_, cp in CALIPH_PAGES.items():
+    _check(cp['top'] + cp.get('siblings', []), cp['paras'], pid_)
+    f = next(x for x in CALIPH_FAMILIES if x['name'] == cp['name'])
+    groups = []
+    if cp.get('siblings'): groups.append({'label': 'إخوته', 'members': cp['siblings']})
+    me = {'name': cp['name'], 'id': pid_, 'self': True, 'spouses': f['spouses']}
+    if f.get('kids'): me['kids'] = f['kids']; me['kidsLabel'] = 'وأولاد آخرون'
+    groups.append({'label': 'أزواجه وأولاده', 'members': [me]})
+    FAMILY_OUT = {'top': cp['top'], 'groups': groups}
+    FAMILY[pid_] = FAMILY_OUT
 
 # ---------- العرض ----------
 DIA = '[\u064B-\u0652\u0670]*'
@@ -294,7 +361,7 @@ for x in P:
         if poem(t): item['poem'] = True
         body.append(item)
     people.append({k: v for k, v in dict(id=x['id'], f=(x['id'] in F) or None, short=x['short'], full=x['full'], rel=x['rel'], tier=x['tier'],
-                   parents=x['parents'], spouses=x['spouses'], note=x['note'], text=body, family=FAMILY.get(x['id']), **x['kw']).items() if v not in (None, [])})
+                   parents=x['parents'], spouses=x['spouses'], note=x['note'], text=body, family=FAMILY.get(x['id']), bd=BD_OUT.get(x['id']), **x['kw']).items() if v not in (None, [])})
 
 # الأولاد يُحسبون من الآباء
 kids = {}
